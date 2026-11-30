@@ -100,6 +100,7 @@ a {
 }
 
 .lang {
+  min-height: 44px;
   font-family: var(--font-mono);
   font-size: var(--text-mono);
   line-height: var(--lh-mono);
@@ -122,6 +123,9 @@ a {
 }
 
 .site-nav a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
   display: inline-flex;
   align-items: center;
   min-height: var(--space-6);
@@ -210,7 +214,7 @@ a {
 }
 
 .btn-compact {
-  min-height: 2.5rem;
+  min-height: 3rem;
   padding: var(--space-2) var(--space-4);
   font-size: var(--text-small);
 }
@@ -280,6 +284,7 @@ a {
 }
 
 .hero h1 {
+  text-wrap: balance;
   margin: var(--space-3) 0 0;
   font-family: var(--font-display);
   font-size: var(--text-hero);
@@ -454,6 +459,7 @@ a {
 }
 
 .docket-body h2 {
+  text-wrap: balance;
   margin: 0;
   font-family: var(--font-display);
   font-size: var(--text-h2);
@@ -592,6 +598,7 @@ a {
   color: var(--ink);
 }
 
+.quote { margin: 0; }
 .quote p {
   margin: 0 0 var(--space-2);
   max-width: var(--measure);
@@ -755,4 +762,24 @@ a {
 
 .footer-inner a {
   color: var(--link);
+}
+
+/* --- Motion: decoration only, never required to read the page --- */
+@keyframes docket-enter {
+  from { opacity: .94; transform: translateY(5px); }
+  to   { opacity: 1; transform: none; }
+}
+.hero h1, .hero .lede, .hero .offer {
+  animation: docket-enter .85s cubic-bezier(.22,1,.36,1) both;
+}
+.hero .lede { animation-delay: .06s; }
+.hero .offer { animation-delay: .12s; }
+.work-row, .ledger-row[index] { transition: transform .18s ease; }
+.work-row:hover { transform: translateY(-2px); }
+.btn { transition: background .18s ease, color .18s ease, transform .15s ease; }
+.btn:hover { transform: translateY(-1px); }
+.btn:active { transform: translateY(1px) scale(.985); }
+@media (prefers-reduced-motion: reduce) {
+  .hero h1, .hero .lede, .hero .offer { animation: none; }
+  .work-row, .btn { transition: none; }
 }

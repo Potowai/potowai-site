@@ -217,7 +217,7 @@
 
 /* ==========================================================================
    Dark — real palette, not an inversion.
-   Two selectors cover OS preference and an explicit user toggle.
+   One explicit selector; the paper identity never flips automatically.
    Keep the two blocks in sync.
    ========================================================================== */
 
@@ -248,37 +248,6 @@
   --focus: #8db8f0;
   --focus-inner: #141619;    /* 6.43:1 against accent fill */
   --focus-outer: #f2f1ec;    /* 14.80:1 on surface */
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    color-scheme: dark;
-
-    --paper: #141619;
-    --surface: #1b1e21;
-    --surface-sunken: #101214;
-    --ink: #f2f1ec;
-    --ink-soft: #b9bec4;
-    --ink-faint: #9298a0;
-    --rule: #3a3e43;
-    --rule-strong: #6b7178;
-    --accent: #ff6b4a;
-    --accent-deep: #ff9b83;
-    --accent-hover: #ff8368;
-    --accent-active: #ff9b83;
-    --accent-wash: #2a1e1a;
-    --on-accent: #141619;
-    --done: #6fd2a4;
-    --done-wash: #182b22;
-    --link: #8db8f0;
-    --link-hover: #a9cbf7;
-    --link-wash: #1a2634;
-    --disabled-bg: #2a2d31;
-    --disabled-text: #9298a0;
-    --focus: #8db8f0;
-    --focus-inner: #141619;
-    --focus-outer: #f2f1ec;
-  }
 }
 
 /* ==========================================================================
