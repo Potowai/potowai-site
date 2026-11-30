@@ -1,85 +1,102 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Alexis Fiolleau — Sites web sur mesure pour artisans &amp; petites entreprises</title>
-<meta name="description" content="Portfolio d'Alexis Fiolleau : sites vitrines sur mesure, conçus pour être trouvés sur Google et par les assistants IA. Projets réels et avis clients vérifiés.">
-<meta property="og:title" content="Alexis Fiolleau — Création de sites web sur mesure">
-<meta property="og:description" content="Sites vitrines pour artisans et petites entreprises. Design sur mesure, SEO / GEO / AEO, et suivi dans le temps.">
+<title>Alexis Fiolleau — Bespoke websites for artisans &amp; small businesses</title>
+<meta name="description" content="Portfolio of Alexis Fiolleau: bespoke showcase websites, built to be found on Google and by AI assistants. Real projects and verified client reviews.">
+<link rel="alternate" hreflang="en" href="https://potowai.tech/?lang=en">
+<link rel="alternate" hreflang="fr" href="https://potowai.tech/?lang=fr">
+<meta property="og:title" content="Alexis Fiolleau — Bespoke websites">
+<meta property="og:description" content="Showcase websites made to be found — SEO, GEO, AEO, and someone who keeps the site alive.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Alexis Fiolleau","jobTitle":"Développeur web","description":"Création de sites vitrines sur mesure pour artisans et petites entreprises, à distance.","email":"fiolleaua@gmail.com","telephone":"+64273453686","url":"https://potowai.tech","sameAs":["https://atelier-fiolleau.fr","https://linkedin.com/in/alexis-fiolleau"]}
+{"@context":"https://schema.org","@type":"Person","name":"Alexis Fiolleau","jobTitle":"Web developer","description":"Bespoke showcase websites for artisans and small businesses, built remotely.","email":"fiolleaua@gmail.com","telephone":"+64273453686","url":"https://potowai.tech","sameAs":["https://atelier-fiolleau.fr","https://linkedin.com/in/alexis-fiolleau"]}
 </script>
+<script type="importmap">
+{"imports":{"three":"https://unpkg.com/three@0.180.0/build/three.module.js","three/webgpu":"https://unpkg.com/three@0.180.0/build/three.webgpu.js"}}
+</script>
+<script src="app.js" type="module" defer></script>
 </head>
 <body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 <div class="grain" aria-hidden="true"></div>
 
-<header class="top">
+<header class="top" id="topbar">
   <div class="wrap top-inner">
     <a class="brand" href="#top">Alexis&nbsp;Fiolleau<span class="brand-dot">.</span></a>
-    <nav class="nav" aria-label="Navigation principale">
-      <a href="#projets">Projets</a>
-      <a href="#avis">Avis</a>
-      <a href="#offre">Offre</a>
-      <a href="#contact">Contact</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#projets" data-i18n="navWork">Work</a>
+      <a href="#avis" data-i18n="navReviews">Reviews</a>
+      <a href="#offre" data-i18n="navOffer">Approach</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
     </nav>
-    <a class="cta-top" href="https://wa.me/64273453686" target="_blank" rel="noopener">WhatsApp ↗</a>
+    <div class="top-actions">
+      <button class="lang" id="langToggle" type="button" aria-label="Switch language">EN</button>
+      <a class="cta-top" href="https://wa.me/64273453686" target="_blank" rel="noopener" data-i18n="navWhatsapp">WhatsApp ↗</a>
+    </div>
   </div>
 </header>
 
-<main id="top">
-  <section class="hero wrap">
-    <p class="eyebrow">Création de sites web · à distance · Nantes / Nouvelle-Zélande</p>
-    <h1>Des sites qui font <em>trouver</em> les bons artisans.</h1>
-    <p class="lede">Je conçois des sites vitrines sur mesure pour les commerces et les professions libérales. Pas un template : une page claire, rapide sur mobile, structurée pour Google <em>et</em> pour les réponses d'IA — avec quelqu'un qui reste derrière pour la mettre à jour.</p>
-    <div class="hero-actions">
-      <a class="btn" href="#projets">Voir les réalisations</a>
-      <a class="btn btn-ghost" href="#contact">Parler de votre site</a>
+<main id="main">
+  <section class="hero wrap" id="top">
+    <div class="hero-copy">
+      <p class="eyebrow reveal" data-i18n="eyebrow">WEB DESIGN · REMOTE · NANTES / NEW ZEALAND</p>
+      <h1 class="reveal" data-i18n-html="heroTitle">Websites that make good <em>tradespeople findable.</em></h1>
+      <p class="lede reveal" data-i18n="heroLede">I build bespoke showcase sites for local businesses. Not a template: a clear, phone-fast page, structured for Google <em>and</em> for AI answers — with someone still behind it to keep it updated.</p>
+      <div class="hero-actions reveal">
+        <a class="btn" href="#projets" data-i18n="heroBtn1">See the work</a>
+        <a class="btn btn-ghost" href="#contact" data-i18n="heroBtn2">Talk about your site</a>
+      </div>
     </div>
-    <div class="stats" aria-label="Chiffres clés">
-      <div><strong>5 ans</strong><span>d'expérience en réparation informatique avant de concevoir des sites</span></div>
-      <div><strong>5,0 / 5</strong><span>36 avis Google sur l'ancienne activité à Nantes</span></div>
-      <div><strong>5 langues</strong><span>sur le site de Manuela Edom, psychomotricienne</span></div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="hero-glow"></div>
+      <canvas id="heroCanvas"></canvas>
+      <div class="hero-orbit"><span></span><span></span><span></span></div>
+    </div>
+    <div class="stats reveal" aria-label="Key figures">
+      <div><strong class="count" data-target="5">5</strong><span data-i18n="stat1">years repairing computers before designing sites</span></div>
+      <div><strong class="count" data-target="5" data-suffix="/5">5/5</strong><span data-i18n="stat2">36 Google reviews from the former Nantes business</span></div>
+      <div><strong class="count" data-target="5">5</strong><span data-i18n="stat3">languages on Manuela Edom's website</span></div>
     </div>
   </section>
 
   <section class="section" id="projets">
     <div class="wrap">
-      <p class="kicker">01 — Réalisations</p>
-      <h2>Des projets réels, en ligne.</h2>
+      <p class="kicker reveal" data-i18n="kickerWork">01 — Selected work</p>
+      <h2 class="reveal" data-i18n="h2Work">Real sites. Live on the web.</h2>
       <div class="projects">
-        <article class="project">
+        <article class="project reveal">
           <div class="project-num">01</div>
           <div class="project-body">
             <h3>Atelier Fiolleau</h3>
-            <p class="project-tag">Site vitrine · Nantes · 2026</p>
-            <p>Un site de création de sites web : offres lisibles (vitrine 800 €, boutique 1 500 €, application sur devis), parcours en quatre étapes, guides et avis clients. Design unique, responsive, SEO dès la conception, hébergement et HTTPS inclus.</p>
-            <p class="project-meta">FR · site vitrine · formulaire de devis · WhatsApp</p>
-            <a class="link" href="https://atelier-fiolleau.fr/" target="_blank" rel="noopener">Voir le site ↗</a>
+            <p class="project-tag" data-i18n="tag1">Showcase site · Nantes · 2026</p>
+            <p data-i18n="p1">A website for a web-design business itself: clear offers (€800 showcase, €1,500 shop, apps on quote), a four-step process, guides and client reviews. Unique design, responsive, SEO from the start, hosting and HTTPS included.</p>
+            <p class="project-meta" data-i18n="meta1">FR · showcase site · quote form · WhatsApp</p>
+            <a class="link" href="https://atelier-fiolleau.fr/" target="_blank" rel="noopener" data-i18n="viewSite">View site ↗</a>
           </div>
         </article>
-        <article class="project">
+        <article class="project reveal">
           <div class="project-num">02</div>
           <div class="project-body">
             <h3>Manuela Edom — Psychomotricienne</h3>
-            <p class="project-tag">Site vitrine · Nantes · 2026</p>
-            <p>Une présence claire et apaisante pour un cabinet pluridisciplinaire : présentation de la pratique, motifs de consultation, séances et tarifs, questions fréquentes, prise de rendez-vous. Cinq langues : français, anglais, espagnol, roumain et arabe.</p>
-            <p class="project-meta">FR · EN · ES · RO · AR · rendez-vous · SEO local</p>
-            <a class="link" href="https://psychomotriciennenantes.fr/" target="_blank" rel="noopener">Voir le site ↗</a>
+            <p class="project-tag" data-i18n="tag2">Showcase site · Nantes · 2026</p>
+            <p data-i18n="p2">A calm, clear presence for a multidisciplinary practice: the approach, reasons to consult, sessions and fees, FAQs and online booking. Five languages: French, English, Spanish, Romanian and Arabic.</p>
+            <p class="project-meta" data-i18n="meta2">FR · EN · ES · RO · AR · booking · local SEO</p>
+            <a class="link" href="https://psychomotriciennenantes.fr/" target="_blank" rel="noopener" data-i18n="viewSite">View site ↗</a>
           </div>
         </article>
-        <article class="project project-muted">
+        <article class="project project-muted reveal">
           <div class="project-num">03</div>
           <div class="project-body">
-            <h3>Triage sac à dos</h3>
-            <p class="project-tag">Outil web · personnel · 2026</p>
-            <p>Une petite application de tri et de filtrage d'annonces (Vinted, Le Bon Coin) : recherche instantanée, filtres par statut, plateforme, marque et litrage, marquage « vu » et suivi de progression. Interface responsive, pensée pour être utilisée sur téléphone.</p>
-            <p class="project-meta">Interface sur mesure · filtres · persistance locale</p>
+            <h3>Backpack triage</h3>
+            <p class="project-tag" data-i18n="tag3">Web tool · personal · 2026</p>
+            <p data-i18n="p3">A small filtering app for Vinted and Le Bon Coin listings: instant search, filters by status, platform, brand and capacity, mark-as-seen and progress tracking. A responsive interface designed for phones.</p>
+            <p class="project-meta" data-i18n="meta3">Bespoke interface · filters · local state</p>
           </div>
         </article>
       </div>
@@ -88,52 +105,52 @@
 
   <section class="section section-alt" id="avis">
     <div class="wrap">
-      <p class="kicker">02 — Confiance</p>
-      <h2>Ce qu'ont dit les clients.</h2>
-      <p class="section-intro">Avis publiés sur la fiche Google d'<strong>Atelier Fiolleau — Réparation informatique</strong>, l'activité de Nantes que j'ai exercée pendant plus de cinq ans avant de me consacrer aux sites web. <a href="https://share.google/6mTKR8mZiR7SISvaP" target="_blank" rel="noopener">Voir la fiche Google ↗</a></p>
-      <div class="rating">
+      <p class="kicker reveal" data-i18n="kickerReviews">02 — Trust</p>
+      <h2 class="reveal" data-i18n="h2Reviews">What clients said.</h2>
+      <p class="section-intro reveal" data-i18n="reviewsIntro">Reviews published on the Google listing for <strong>Atelier Fiolleau — Reparation Informatique</strong>, the Nantes business I ran for over five years before building websites full time. <a href="https://share.google/6mTKR8mZiR7SISvaP" target="_blank" rel="noopener" data-i18n="googleListing">See the Google listing ↗</a></p>
+      <div class="rating reveal">
         <span class="rating-score">5,0</span>
-        <span class="rating-stars" aria-label="5 étoiles sur 5">★★★★★</span>
-        <span>36 avis Google · Nantes</span>
+        <span class="rating-stars" aria-label="5 out of 5 stars">★★★★★</span>
+        <span data-i18n="ratingLabel">36 Google reviews · Nantes</span>
       </div>
       <div class="quotes">
-        <blockquote><p>« Un grand merci pour la remise en état de mon ordinateur. Je suis très contente de l'avoir retrouvé rapidement, avec des conseils clairs pour éviter que le problème revienne. »</p><cite>Claire D. · Google</cite></blockquote>
-        <blockquote><p>« Service rapide et sérieux sur un ancien PC portable compliqué à démonter. Le nettoyage a été fait proprement et le suivi était très professionnel. »</p><cite>Nicolas D. · Google</cite></blockquote>
-        <blockquote><p>« Nettoyage de console réalisé en quelques heures. Contact simple, travail propre et très bon professionnalisme du début à la fin. »</p><cite>L. · Google</cite></blockquote>
-        <blockquote><p>« Écran d'ordinateur portable remplacé très rapidement. Intervention efficace, explications patientes et contact agréable. Je recommande sans hésiter. »</p><cite>M. B. · Google</cite></blockquote>
-        <blockquote><p>« Mon ordinateur portable gaming semblait en fin de vie, mais il a pu être réparé. Très bonne écoute avant, pendant et après l'intervention, avec un tarif raisonnable. »</p><cite>Benjamin L. · Google</cite></blockquote>
-        <blockquote><p>« Très réactif, compétent et à l'écoute. Les conseils donnés étaient utiles et faciles à appliquer. »</p><cite>Françoise L. · Google</cite></blockquote>
+        <blockquote class="reveal"><p data-i18n="q1">« Thank you so much for getting my computer back into shape. I had it quickly, with clear advice to stop the problem coming back. »</p><cite>Claire D. · Google</cite></blockquote>
+        <blockquote class="reveal"><p data-i18n="q2">« Fast and serious work on an old laptop that was tricky to open. The cleaning was done properly and the follow-up was very professional. »</p><cite>Nicolas D. · Google</cite></blockquote>
+        <blockquote class="reveal"><p data-i18n="q3">« Console cleaned in a few hours. Simple contact, clean work and real professionalism from start to finish. »</p><cite>L. · Google</cite></blockquote>
+        <blockquote class="reveal"><p data-i18n="q4">« Laptop screen replaced very quickly. Efficient work, patient explanations and pleasant contact. I recommend without hesitation. »</p><cite>M. B. · Google</cite></blockquote>
+        <blockquote class="reveal"><p data-i18n="q5">« My gaming laptop seemed at the end of its life, but it was repaired. Great listening before, during and after, at a fair price. »</p><cite>Benjamin L. · Google</cite></blockquote>
+        <blockquote class="reveal"><p data-i18n="q6">« Very responsive, skilled and attentive. The advice was useful and easy to apply. »</p><cite>Françoise L. · Google</cite></blockquote>
       </div>
-      <p class="disclaimer">Ces avis concernent l'ancienne activité de réparation informatique. Ils sont repris tels qu'ils ont été publiés sur <a href="https://atelier-fiolleau.fr/" target="_blank" rel="noopener">atelier-fiolleau.fr ↗</a> et sur la fiche Google.</p>
+      <p class="disclaimer reveal" data-i18n="disclaimer">These reviews are about the former computer-repair activity. They are reproduced as published on <a href="https://atelier-fiolleau.fr/" target="_blank" rel="noopener">atelier-fiolleau.fr ↗</a> and on the Google listing.</p>
     </div>
   </section>
 
   <section class="section" id="offre">
     <div class="wrap">
-      <p class="kicker">03 — Méthode</p>
-      <h2>Un site bien fait, et qui reste vivant.</h2>
+      <p class="kicker reveal" data-i18n="kickerOffer">03 — Approach</p>
+      <h2 class="reveal" data-i18n="h2Offer">A good site. And one that stays alive.</h2>
       <div class="steps">
-        <div class="step"><span>01</span><h3>Échanger</h3><p>On parle de votre activité et de vos clients par WhatsApp, e-mail ou visio. Vous n'avez rien à préparer.</p></div>
-        <div class="step"><span>02</span><h3>Construire</h3><p>Une page à vos couleurs, avec vos textes et vos photos. Design sur mesure, mobile d'abord.</p></div>
-        <div class="step"><span>03</span><h3>Être trouvé</h3><p>Structure sémantique, données <code>LocalBusiness</code>, vitesse, horaires clairs : Google et les assistants IA peuvent comprendre votre commerce.</p></div>
-        <div class="step"><span>04</span><h3>Suivre</h3><p>Je reste là pour les mises à jour — photos, offres, horaires — sans passer par une agence.</p></div>
+        <div class="step reveal"><span>01</span><h3 data-i18n="step1t">Talk</h3><p data-i18n="step1d">We discuss your business and your customers over WhatsApp, email or video. Nothing to prepare.</p></div>
+        <div class="step reveal"><span>02</span><h3 data-i18n="step2t">Build</h3><p data-i18n="step2d">One page in your colours, with your words and photos. Bespoke design, mobile first.</p></div>
+        <div class="step reveal"><span>03</span><h3 data-i18n="step3t">Be found</h3><p data-i18n="step3d">Semantic structure, <code>LocalBusiness</code> data, speed, clear opening hours: Google and AI assistants can understand your business.</p></div>
+        <div class="step reveal"><span>04</span><h3 data-i18n="step4t">Maintain</h3><p data-i18n="step4d">I stay on for updates — photos, offers, hours — without going through an agency.</p></div>
       </div>
-      <p class="section-intro">Site vitrine sur mesure : <strong>à partir de 1 500 $ NZ</strong> (hors GST). Suivi léger : <strong>50–100 $ NZ / mois</strong>. Devis adapté à votre projet.</p>
+      <p class="section-intro reveal" data-i18n="offerLine">Bespoke showcase site: <strong>from NZ$1,500</strong> (excl. GST). Light upkeep: <strong>NZ$50–100/month</strong>. Quoted per project.</p>
     </div>
   </section>
 
   <section class="section section-alt" id="contact">
     <div class="wrap contact-grid">
       <div>
-        <p class="kicker">04 — Contact</p>
-        <h2>Parlons de votre site.</h2>
-        <p class="lede">Basé à Nantes, actuellement en Nouvelle-Zélande. Je travaille à distance avec des commerces de Nouvelle-Zélande et de France.</p>
+        <p class="kicker reveal" data-i18n="kickerContact">04 — Contact</p>
+        <h2 class="reveal" data-i18n="h2Contact">Let's talk about your site.</h2>
+        <p class="lede reveal" data-i18n="contactLede">Based in Nantes, currently in New Zealand. I work remotely with businesses in New Zealand and France.</p>
       </div>
-      <div class="contact-list">
-        <a href="https://wa.me/64273453686" target="_blank" rel="noopener"><span>WhatsApp</span><strong>+64 27 345 3686 ↗</strong></a>
-        <a href="mailto:fiolleaua@gmail.com"><span>E-mail</span><strong>fiolleaua@gmail.com ↗</strong></a>
+      <div class="contact-list reveal">
+        <a href="https://wa.me/64273453686" target="_blank" rel="noopener"><span data-i18n="ctWhatsapp">WhatsApp</span><strong>+64 27 345 3686 ↗</strong></a>
+        <a href="mailto:fiolleaua@gmail.com"><span data-i18n="ctEmail">Email</span><strong>fiolleaua@gmail.com ↗</strong></a>
         <a href="https://linkedin.com/in/alexis-fiolleau" target="_blank" rel="noopener"><span>LinkedIn</span><strong>alexis-fiolleau ↗</strong></a>
-        <a href="https://atelier-fiolleau.fr/" target="_blank" rel="noopener"><span>Ancienne activité</span><strong>atelier-fiolleau.fr ↗</strong></a>
+        <a href="https://atelier-fiolleau.fr/" target="_blank" rel="noopener"><span data-i18n="ctOld">Former business</span><strong>atelier-fiolleau.fr ↗</strong></a>
       </div>
     </div>
   </section>
@@ -141,7 +158,7 @@
 
 <footer class="footer">
   <div class="wrap footer-inner">
-    <p>Alexis Fiolleau · Sites web sur mesure</p>
+    <p data-i18n="footerTag">Alexis Fiolleau · Bespoke websites</p>
     <p><a href="mailto:fiolleaua@gmail.com">fiolleaua@gmail.com</a> · <a href="https://wa.me/64273453686">WhatsApp</a></p>
   </div>
 </footer>
