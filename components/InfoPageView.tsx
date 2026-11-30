@@ -12,6 +12,16 @@ function splitWords(value: string): string[] {
   return value.trim().split(/\s+/).filter(Boolean);
 }
 
+// Le bloc de clôture annonce un état, le bouton porte l'action : une seule
+// formulation par rôle (le même texte en titre et en bouton était redondant).
+const CTA_STATEMENTS: Record<InfoPageKey, string> = {
+  about: 'One person from first message to finished page.',
+  pricing: 'Send a link. See a page.',
+  'cafes-restaurants': 'Your menu and hours, in one place.',
+  'motels-holiday-parks': 'Make the direct booking the easy choice.',
+  'trades-services': 'Let people call you from the first screen.',
+};
+
 export function InfoPageView({ slug }: { slug: InfoPageKey }): JSX.Element {
   const page = infoPages[slug];
   const words = [
@@ -69,7 +79,7 @@ export function InfoPageView({ slug }: { slug: InfoPageKey }): JSX.Element {
 
         <section className={styles.ctaBlock}>
           <div className={styles.ctaInner}>
-            <p className={styles.ctaText}>{page.cta.label}</p>
+            <p className={styles.ctaText}>{CTA_STATEMENTS[slug]}</p>
             {external ? (
               <a
                 className={siteStyles.btnPrimary}

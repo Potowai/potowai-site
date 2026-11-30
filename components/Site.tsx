@@ -125,9 +125,9 @@ export function Site(): JSX.Element {
             <ul className={styles.verticals}>
               {c.verticals.map((vertical, index) => (
                 <li key={vertical.title} className={`${styles.vertical} ${styles.revealItem}`}>
-                  <h3 className={styles.verticalTitle}>
+                  <h2 className={styles.verticalTitle}>
                     <Link href={VERTICAL_PATHS[index]}>{vertical.title}</Link>
-                  </h3>
+                  </h2>
                   <p className={styles.verticalDetail}>{vertical.detail}</p>
                 </li>
               ))}

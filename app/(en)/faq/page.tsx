@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/faq/' },
   openGraph: {
     type: 'website',
+    images: ['/og-image.png'],
     siteName: 'Alexis Fiolleau',
     title: 'FAQ — websites for local businesses',
     description: 'Scope, timing, ownership, price and honest answers about search and AI visibility.',
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
+    images: ['/og-image.png'],
     title: 'FAQ — websites for local businesses',
     description: 'Scope, timing, ownership, price and honest answers about search and AI visibility.',
   },

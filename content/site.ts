@@ -57,7 +57,7 @@ export const content: SiteContent = {
     items: [
       '0 external requests',
       '0 trackers',
-      'Static HTML — no framework runtime',
+      'Pre-rendered static pages',
       'Fonts hosted here, not fetched elsewhere',
     ],
   },

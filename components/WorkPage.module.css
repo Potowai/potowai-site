@@ -118,7 +118,8 @@
   font-size: var(--fs-label-local);
   font-weight: 600;
   letter-spacing: 0.16em;
-  color: var(--accent);
+  /* --accent mesuré à 4.21:1 sur --sunken (SC 1.4.3 demande 4.5:1). */
+  color: var(--accent-deep);
 }
 
 /* --------------------------------------------------------------------------

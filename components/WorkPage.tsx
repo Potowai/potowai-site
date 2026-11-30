@@ -126,7 +126,11 @@ export function WorkPage(): JSX.Element {
                     </p>
                     <h2 className={styles.metaTitle}>{project.title}</h2>
                     <p className={styles.metaSummary}>{project.summary}</p>
-                    <Link className={siteStyles.externalLink} href={CASE_PATHS[index]}>
+                    <Link
+                      className={siteStyles.externalLink}
+                      href={CASE_PATHS[index]}
+                      aria-label={`Read the ${project.title} case study`}
+                    >
                       Read the case study
                       <span className={siteStyles.arrow} aria-hidden="true"> →</span>
                     </Link>

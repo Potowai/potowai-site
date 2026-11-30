@@ -10,6 +10,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/work/' },
   openGraph: {
     type: 'website',
+    images: ['/og-image.png'],
     siteName: 'Alexis Fiolleau',
     title: 'Selected work',
     description: content.work.intro,
@@ -18,6 +19,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
+    images: ['/og-image.png'],
     title: 'Selected work',
     description: content.work.intro,
   },

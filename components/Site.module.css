@@ -1042,6 +1042,15 @@
   }
 }
 
+/* Cibles tactiles : les liens en phrase et les titres de verticale restent
+   dans le flux, mais atteignent la hauteur recommandée de 44px. */
+.proofNote a,
+.verticalTitle a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
 /* ==========================================================================
    Responsive — 320 → 1600px. Single column at the narrow end, no overflow.
    ========================================================================== */

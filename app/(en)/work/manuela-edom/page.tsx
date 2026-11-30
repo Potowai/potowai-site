@@ -12,6 +12,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/work/manuela-edom/' },
   openGraph: {
     type: 'article',
+    images: ['/og-image.png'],
     siteName: 'Alexis Fiolleau',
     title: study.meta.title,
     description: study.meta.description,
@@ -20,6 +21,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
+    images: ['/og-image.png'],
     title: study.meta.title,
     description: study.meta.description,
   },

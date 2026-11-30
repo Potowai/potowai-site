@@ -29,6 +29,7 @@ export function Header({ active = 'home' }: { active?: 'home' | 'work' }): JSX.E
                 key={link.key}
                 className={styles.navLink}
                 href={link.href}
+                aria-label={link.key === 'faq' ? 'FAQ on this page' : undefined}
                 aria-current={active === link.key ? 'page' : undefined}
               >
                 {link.label}

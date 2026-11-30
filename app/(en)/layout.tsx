@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
+import type { Metadata } from 'next';
 import localFont from 'next/font/local';
 import '@/styles/tokens.css';
 import '@/styles/globals.css';
@@ -26,6 +27,19 @@ const newsreader = localFont({
   display: 'swap',
   fallback: ['Times New Roman', 'Georgia', 'serif'],
 });
+
+/* Valeurs partagées par toutes les routes : les pages surchargent seulement
+   title / description / canonical / OpenGraph, pas ces champs. */
+export const metadata: Metadata = {
+  manifest: '/manifest.webmanifest',
+  icons: {
+    icon: ['/favicon.ico', '/icon.svg'],
+    shortcut: '/favicon.ico',
+    apple: '/apple-touch-icon.png',
+  },
+  appleWebApp: { capable: true, title: 'Alexis Fiolleau' },
+  other: { 'theme-color': '#f7f3eb' },
+};
 
 export default function EnglishRootLayout({ children }: { children: ReactNode }) {
   return (
