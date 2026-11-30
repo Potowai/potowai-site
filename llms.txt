@@ -14,8 +14,17 @@ This site is published in English only.
 
 ## Pages
 
-- Home: https://potowai.tech/
-- Selected work: https://potowai.tech/work/
+- Home: https://potowai.tech/ — what I build, the price, proof and how to start.
+- Selected work: https://potowai.tech/work/ — three real projects with case studies.
+- About: https://potowai.tech/about/ — who I am, where I work and how I work.
+- Pricing: https://potowai.tech/pricing/ — NZ$1,725 incl. GST, what is included, ownership.
+- FAQ: https://potowai.tech/faq/ — scope, timing, ownership and honest answers about search and AI.
+- Cafés and restaurants: https://potowai.tech/cafes-restaurants/ — menu, hours and map in the first screen.
+- Motels and holiday parks: https://potowai.tech/motels-holiday-parks/ — dates, rates and a direct booking path.
+- Trades and services: https://potowai.tech/trades-services/ — what you do, where you work, click to call.
+- Case study — Atelier Fiolleau: https://potowai.tech/work/atelier-fiolleau/ — a five-page web-design site in Nantes.
+- Case study — Manuela Edom: https://potowai.tech/work/manuela-edom/ — a five-language site with one booking route.
+- Case study — Listings tool: https://potowai.tech/work/listings-tool/ — a phone-first filtering tool for second-hand listings.
 
 ## Selected work
 
