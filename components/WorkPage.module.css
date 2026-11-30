@@ -1,0 +1,495 @@
+/* ==========================================================================
+   WorkPage.module.css — /work/. Editorial scenes, scroll-driven motion.
+   Tokens only (styles/tokens.css): no hardcoded colour, no shadow, no radius
+   above 2px, no gradient. Content is visible in the base cascade; every
+   masked state lives inside @keyframes and every timeline is wrapped in
+   @supports so the static fallback stays readable.
+   ========================================================================== */
+
+.work {
+  /* Shared Site.module.css classes (container, label, btnPrimary, …) read
+     their values from these local aliases. Mirror Site.module.css so they
+     resolve on this route without importing the homepage shell. */
+  --font: var(--font-newsreader, 'Times New Roman', Georgia, serif);
+  --fs-hero-local: var(--fs-hero, clamp(3.25rem, 2.4rem + 4.2vw, 6.5rem));
+  --fs-section-local: var(--fs-section, clamp(2rem, 1.6rem + 2vw, 3.5rem));
+  --fs-subtitle-local: var(--fs-subtitle, 1.5rem);
+  --fs-body-local: var(--fs-body, 1.125rem);
+  --fs-label-local: var(--fs-label, 0.8125rem);
+  --fs-caption-local: var(--fs-caption, 0.8125rem);
+  --gutter-local: var(--gutter, 1.5rem);
+  --dur-hover-local: var(--dur-hover, 180ms);
+  --dur-feedback-local: var(--dur-feedback, 100ms);
+  --dur-reveal-local: var(--dur-reveal, 600ms);
+  --dur-hero-local: var(--dur-hero, 1200ms);
+  --ease-local: var(--ease, cubic-bezier(.16, 1, .3, 1));
+  --stagger-local: var(--stagger, 80ms);
+
+  position: relative;
+  overflow-x: clip;
+  font-family: var(--font);
+  color: var(--ink);
+  background: var(--paper);
+}
+
+/* --------------------------------------------------------------------------
+   Page hero — left-biased type, one quiet scroll indicator.
+   -------------------------------------------------------------------------- */
+
+.heroEyebrow {
+  margin: 0 0 var(--space-5);
+}
+
+.heroTitle {
+  max-inline-size: 18ch;
+  margin: 0 0 var(--space-6);
+  font-size: var(--fs-hero-local);
+  font-weight: 400;
+  line-height: var(--lh-hero, 0.96);
+  letter-spacing: var(--track-hero, -0.03em);
+}
+
+.heroWord {
+  display: inline-block;
+}
+
+.heroIntro {
+  max-inline-size: var(--measure, 62ch);
+  color: var(--ink-soft);
+}
+
+.progress {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4);
+  margin-top: var(--space-8);
+}
+
+.progressRail {
+  position: relative;
+  display: block;
+  flex: 1 1 8rem;
+  min-inline-size: 4rem;
+  block-size: var(--rule-width);
+  overflow: hidden;
+  background: var(--rule);
+}
+
+.progressFill {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  background: var(--accent);
+  transform: scaleX(1);
+  transform-origin: left center;
+}
+
+/* --------------------------------------------------------------------------
+   Scroll-driven name band — a single flex line, clipped by its host.
+   -------------------------------------------------------------------------- */
+
+.marqueeHost {
+  overflow-x: clip;
+  border-block: var(--rule-width) solid var(--rule);
+  background: var(--sunken);
+}
+
+.marqueeTrack {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-7);
+  width: max-content;
+  padding-block: var(--space-5);
+  padding-inline: var(--gutter, 24px);
+}
+
+.marqueeItem {
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--space-3);
+  white-space: nowrap;
+  font-size: clamp(1.25rem, 1rem + 1.4vw, 2rem);
+  line-height: var(--lh-subtitle, 1.2);
+  letter-spacing: var(--track-subtitle, -0.01em);
+}
+
+.marqueeIndex {
+  font-size: var(--fs-label-local);
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: var(--accent);
+}
+
+/* --------------------------------------------------------------------------
+   Scenes — one column by default; asymmetric 12-column grid from 900px.
+   -------------------------------------------------------------------------- */
+
+.scenes {
+  padding-block: 0;
+}
+
+.scene {
+  padding-block: var(--space-9);
+  border-bottom: var(--rule-width) solid var(--rule);
+}
+
+/* The typographic scene gets more air: variable section heights. */
+.sceneText {
+  padding-block: var(--space-10);
+}
+
+.sceneGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6);
+}
+
+.sceneMeta,
+.sceneMedia,
+.sceneBody,
+.kineticWrap {
+  min-width: 0;
+}
+
+.metaIndex {
+  display: block;
+  margin-bottom: var(--space-3);
+  font-size: clamp(4.5rem, 12vw, 8rem);
+  font-weight: 400;
+  line-height: 0.8;
+  letter-spacing: -0.04em;
+  color: var(--ink-faint);
+}
+
+/* In the text-only scene the moving numeral is the focal point. */
+.sceneText .metaIndex {
+  display: none;
+}
+
+.metaTag {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin: 0 0 var(--space-4);
+}
+
+.metaIndexInline {
+  color: var(--accent);
+}
+
+.metaTitle {
+  margin: 0 0 var(--space-4);
+  font-size: clamp(1.75rem, 1.4rem + 1.6vw, 2.75rem);
+  font-weight: 500;
+  line-height: var(--lh-subtitle, 1.2);
+  letter-spacing: var(--track-subtitle, -0.01em);
+}
+
+.metaSummary {
+  max-inline-size: 34ch;
+  margin: 0 0 var(--space-5);
+  font-size: 1.0625rem;
+}
+
+.facts {
+  margin: 0 0 var(--space-6);
+  padding: 0;
+  list-style: none;
+  border-top: var(--rule-width) solid var(--rule);
+}
+
+.facts li {
+  padding-block: var(--space-2);
+  border-bottom: var(--rule-width) solid var(--rule);
+  font-size: var(--fs-caption, 0.8125rem);
+  line-height: var(--lh-label, 1.4);
+  color: var(--ink-faint);
+}
+
+.mediaFrame {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  /* `clip` (not `hidden`): `hidden` would make this frame a scroll container
+     and freeze the image's view() timeline at a constant 50%. */
+  overflow: clip;
+  background: var(--sunken);
+}
+
+.mediaImage {
+  object-fit: cover;
+  object-position: top center;
+}
+
+.sceneBody {
+  max-inline-size: var(--measure, 62ch);
+}
+
+.bodyParagraph {
+  margin: 0 0 var(--space-4);
+  color: var(--ink-soft);
+}
+
+.bodyParagraph:last-child {
+  margin-bottom: 0;
+}
+
+/* Kinetic numeral: clipped by its wrapper so no viewport overflow. */
+.kineticWrap {
+  overflow-x: clip;
+}
+
+.kineticIndex {
+  display: block;
+  white-space: nowrap;
+  font-size: clamp(9rem, 30vw, 26rem);
+  font-weight: 400;
+  line-height: 0.75;
+  letter-spacing: -0.06em;
+  color: var(--ink-faint);
+}
+
+/* --------------------------------------------------------------------------
+   Closing
+   -------------------------------------------------------------------------- */
+
+.closing {
+  border-top: var(--rule-width) solid var(--rule);
+}
+
+.closingTitle {
+  margin: 0 0 var(--space-5);
+  font-size: var(--fs-section-local);
+  font-weight: 400;
+  line-height: var(--lh-section, 1.05);
+  letter-spacing: var(--track-section, -0.02em);
+}
+
+.closingNote {
+  max-inline-size: 46ch;
+  color: var(--ink-soft);
+}
+
+.closingLink {
+  margin-top: var(--space-6);
+}
+
+/* ==========================================================================
+   Keyframes — masked states exist only here. Base CSS never hides content.
+   Only transform, opacity and clip-path are animated.
+   ========================================================================== */
+
+@keyframes heroWordIn {
+  /* The H1 is the LCP: readable at every instant, 0.85 → 1. */
+  from {
+    opacity: 0.85;
+    transform: translateY(0.12em);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes blockIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+    clip-path: inset(0 0 100% 0);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@keyframes mediaIn {
+  from {
+    clip-path: inset(0 0 100% 0);
+    transform: scale(1.05);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+    transform: scale(1);
+  }
+}
+
+@keyframes kineticShift {
+  from { transform: translateX(-4%); }
+  to { transform: translateX(4%); }
+}
+
+@keyframes marqueeShift {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@keyframes progressGrow {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+/* ==========================================================================
+   Motion — gated. Without support, the base cascade is the finished design.
+   fill-mode: none is deliberate: `both` would mask every offscreen element
+   and leave the page blank until scrolled.
+   ========================================================================== */
+
+@supports (animation-timeline: view()) {
+  .heroWord {
+    animation-name: heroWordIn;
+    animation-duration: var(--dur-hero-local);
+    animation-timing-function: var(--ease-local);
+    animation-fill-mode: none;
+  }
+
+  .heroWord:nth-child(1) { animation-delay: 0ms; }
+  .heroWord:nth-child(2) { animation-delay: var(--stagger-local); }
+
+  .reveal {
+    animation-name: blockIn;
+    animation-duration: var(--dur-reveal-local);
+    animation-timing-function: var(--ease-local);
+    animation-fill-mode: none;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+  }
+
+  /* Scroll position itself staggers the body column — no JS delays. */
+  .bodyParagraph:nth-child(2) { animation-range: entry 6% cover 36%; }
+  .bodyParagraph:nth-child(3) { animation-range: entry 12% cover 42%; }
+  .bodyParagraph:nth-child(4) { animation-range: entry 18% cover 48%; }
+
+  .mediaImage {
+    animation-name: mediaIn;
+    animation-duration: var(--dur-reveal-local);
+    animation-timing-function: var(--ease-local);
+    animation-fill-mode: none;
+    animation-timeline: view();
+    animation-range: entry 0% cover 45%;
+  }
+
+  .kineticIndex {
+    animation-name: kineticShift;
+    animation-duration: var(--dur-reveal-local);
+    animation-timing-function: var(--ease-local);
+    animation-fill-mode: none;
+    animation-timeline: view();
+    animation-range: entry 0% exit 100%;
+  }
+}
+
+@supports (animation-timeline: scroll()) {
+  /* For a scroll timeline the range replaces any time-based duration. */
+  .marqueeTrack {
+    animation-name: marqueeShift;
+    animation-duration: auto;
+    animation-timing-function: var(--ease-local);
+    animation-fill-mode: none;
+    animation-timeline: scroll(root);
+  }
+
+  .progressFill {
+    animation-name: progressGrow;
+    animation-duration: auto;
+    animation-timing-function: var(--ease-local);
+    animation-fill-mode: none;
+    animation-timeline: scroll(root);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .heroWord,
+  .reveal,
+  .mediaImage,
+  .kineticIndex,
+  .marqueeTrack,
+  .progressFill {
+    /* Detach from scroll timelines, then collapse the movement. Colour
+       feedback and all content remain unchanged. */
+    animation-timeline: auto !important;
+    animation-range: normal !important;
+    animation-duration: 1ms !important;
+    animation-delay: 0ms !important;
+    animation-fill-mode: none !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Responsive — 320 → 1600px. Sticky and the 12-column grid start at 900px.
+   -------------------------------------------------------------------------- */
+
+@media (min-width: 700px) {
+  .mediaFrame {
+    aspect-ratio: 3 / 2;
+  }
+}
+
+@media (min-width: 900px) {
+  .sceneGrid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--space-5);
+    row-gap: var(--space-8);
+    align-items: start;
+  }
+
+  .sceneMeta {
+    grid-column: 1 / span 4;
+    grid-row: 1 / span 2;
+    position: sticky;
+    top: var(--space-9);
+    align-self: start;
+  }
+
+  .sceneMedia {
+    grid-column: 6 / span 7;
+    grid-row: 1;
+  }
+
+  .sceneBody {
+    grid-column: 6 / span 5;
+    grid-row: 2;
+  }
+
+  .sceneReverse .sceneMeta {
+    grid-column: 9 / span 4;
+  }
+
+  .sceneReverse .sceneMedia {
+    grid-column: 1 / span 7;
+  }
+
+  .sceneReverse .sceneBody {
+    grid-column: 2 / span 5;
+  }
+
+  .sceneText .kineticWrap {
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
+
+  .sceneText .sceneMeta {
+    grid-column: 1 / span 4;
+    grid-row: 2;
+  }
+
+  .sceneText .sceneBody {
+    grid-column: 6 / span 5;
+    grid-row: 2;
+  }
+
+  .sceneText.sceneReverse .sceneMeta {
+    grid-column: 9 / span 4;
+  }
+
+  .sceneText.sceneReverse .sceneBody {
+    grid-column: 2 / span 5;
+  }
+}
+
+@media (min-width: 1200px) {
+  .mediaFrame {
+    aspect-ratio: 16 / 10;
+  }
+}

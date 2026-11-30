@@ -1,0 +1,125 @@
+/*
+ * DESIGN TOKENS — source de vérité : DESIGN_SYSTEM.md (direction A, éditoriale).
+ * Tabula rasa : aucun token, aucune couleur ni aucune police de l'ancien site.
+ *
+ * La famille typographique n'est PAS déclarée ici : next/font/local la charge
+ * dans les deux root layouts et expose --font-newsreader sur <html>. Le repli
+ * utilisé dans globals.css et les modules est :
+ *   var(--font-newsreader, 'Times New Roman', Georgia, serif)
+ * (Ne jamais redéclarer --font-newsreader ici : ce serait une boucle CSS.)
+ */
+
+:root {
+  color-scheme: light;
+
+  /* ---------- Couleurs — OKLCH, commentaire = hex de repli + ratio mesuré ---------- */
+  --paper: oklch(0.965 0.012 85); /* #f7f3eb — fond de page */
+  --surface: oklch(0.992 0.004 85); /* #fefcf9 — cartes, panneaux, champs */
+  --sunken: oklch(0.93 0.018 80); /* #eee7db — blocs enfoncés, survols de zone */
+  --ink: oklch(0.25 0.02 55); /* #291f18 — 14.51:1 sur paper */
+  --ink-soft: oklch(0.47 0.018 55); /* #635851 — 6.20:1 sur paper */
+  --ink-faint: oklch(0.52 0.016 55); /* #716760 — 5.00:1 sur paper */
+  --rule: oklch(0.83 0.02 80); /* #cec6b9 — décoration seulement, jamais de texte */
+  --accent: oklch(0.55 0.15 45); /* #b64e10 — 4.67:1 sur paper */
+  --accent-deep: oklch(0.42 0.12 45); /* #803200 — 8.04:1 sur paper */
+  --on-accent: oklch(0.98 0.005 85); /* #faf8f5 — 4.87:1 sur accent */
+  --rule-width: 1px; /* filets : passe à 2px en prefers-contrast: more */
+
+  /* ---------- Échelle typographique — une seule famille, un seul rythme ---------- */
+  --fs-hero: clamp(3.25rem, 2.4rem + 4.2vw, 6.5rem);
+  --fs-section: clamp(2rem, 1.6rem + 2vw, 3.5rem);
+  --fs-subtitle: 1.5rem;
+  --fs-body: 1.125rem;
+  --fs-label: 0.8125rem;
+  --fs-caption: 0.8125rem;
+  --lh-hero: 0.96;
+  --lh-section: 1.05;
+  --lh-subtitle: 1.2;
+  --lh-body: 1.6;
+  --lh-label: 1.4;
+  --track-hero: -0.03em;
+  --track-section: -0.02em;
+  --track-subtitle: -0.01em;
+  --measure: 62ch;
+
+  /* ---------- Espacement — échelle unique 4 / 8 / 12 / 16 / 24 / 32 / 48 / 64 / 96 / 128 ---------- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 128px;
+  --gutter: 24px;
+  --page-max: 1248px;
+  --section-y: 96px;
+
+  /* ---------- Motion — une seule courbe, une seule mécanique ---------- */
+  --dur-feedback: 100ms;
+  --dur-hover: 180ms;
+  --dur-transition: 320ms;
+  --dur-reveal: 600ms;
+  --dur-hero: 1200ms;
+  --ease: cubic-bezier(.16, 1, .3, 1);
+  --stagger: 80ms;
+}
+
+/* Palette sombre explicite — pas une inversion, jamais #000 ni #fff. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --paper: oklch(0.19 0.015 70); /* #18130c — fond de page */
+    --surface: oklch(0.24 0.015 70); /* #241e18 — cartes, panneaux, champs */
+    --sunken: oklch(0.15 0.012 70); /* #0e0a06 — blocs enfoncés */
+    --ink: oklch(0.94 0.012 85); /* #efebe2 — 15.50:1 sur paper */
+    --ink-soft: oklch(0.75 0.015 85); /* #b2ada3 — 8.31:1 sur paper */
+    --ink-faint: oklch(0.68 0.015 85); /* #9c988e — 6.42:1 sur paper */
+    --rule: oklch(0.4 0.015 70); /* #4d463f — décoration seulement */
+    --accent: oklch(0.78 0.13 55); /* #f7a062 — 8.92:1 sur paper */
+    --accent-deep: oklch(0.86 0.11 55); /* #ffbe8a — plus clair que --accent */
+    --on-accent: oklch(0.19 0.015 70); /* #18130c — 8.92:1 sur accent */
+  }
+}
+
+/* Reflow : corps à 17px sur petit écran, guteur et rythme qui montent en largeur. */
+@media (max-width: 40rem) {
+  :root {
+    --fs-body: 1.0625rem;
+  }
+}
+
+@media (min-width: 48rem) {
+  :root {
+    --section-y: 128px;
+  }
+}
+
+@media (min-width: 64rem) {
+  :root {
+    --gutter: 48px;
+    --section-y: 160px;
+  }
+}
+
+/* Contraste renforcé : le filet devient du texte lisible et s'épaissit. */
+@media (prefers-contrast: more) {
+  :root {
+    --rule: var(--ink-faint);
+    --rule-width: 2px;
+  }
+}
+
+/* Mouvement réduit : on garde le feedback à 100ms, on retire le déplacement. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 100ms !important;
+    scroll-behavior: auto !important;
+  }
+}

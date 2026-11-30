@@ -1,0 +1,215 @@
+/* Shared header/footer chrome. Tokens only; no decorative shadows or radii. */
+
+.skip {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 40;
+  padding: 12px 16px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--rule);
+  font-size: 0.8125rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transform: translateY(-200%);
+}
+
+.skip:focus-visible {
+  transform: translateY(0);
+}
+
+.progress {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 30;
+  height: 2px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left center;
+  pointer-events: none;
+}
+
+@keyframes scrollProgress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@supports (animation-timeline: scroll()) {
+  .progress {
+    animation: scrollProgress linear none;
+    animation-timeline: scroll(root);
+  }
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--paper);
+  border-bottom: var(--rule-width, 1px) solid var(--rule);
+}
+
+.inner {
+  width: min(100% - 2 * var(--gutter), var(--page-max));
+  margin-inline: auto;
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--ink);
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.brand:hover {
+  color: var(--accent-deep);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.navLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 4px;
+  color: var(--ink-soft);
+  font-size: 0.8125rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color var(--dur-hover, 180ms) var(--ease, cubic-bezier(0.16, 1, 0.3, 1));
+}
+
+.navLink:hover,
+.navLink[aria-current='page'] {
+  color: var(--accent-deep);
+  border-bottom-color: var(--accent);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 20px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 0.8125rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color var(--dur-hover, 180ms) var(--ease, cubic-bezier(0.16, 1, 0.3, 1));
+}
+
+.cta:hover {
+  background: var(--accent-deep);
+}
+
+.footer {
+  border-top: var(--rule-width, 1px) solid var(--rule);
+  padding-block: 32px;
+}
+
+.footerInner {
+  width: min(100% - 2 * var(--gutter), var(--page-max));
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  color: var(--ink-faint);
+  font-size: 0.8125rem;
+}
+
+.footerTop {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--ink);
+  text-decoration-color: var(--rule);
+  text-underline-offset: 3px;
+}
+
+.footerTop:hover {
+  color: var(--accent-deep);
+  text-decoration-color: var(--accent);
+}
+
+/* Mobile: two clean rows — identity + CTA, then a scrollable nav strip.
+   No wrapping of individual words, no hamburger, no JS. */
+@media (max-width: 760px) {
+  .inner {
+    min-height: 64px;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    padding-top: 8px;
+  }
+
+  .brand {
+    order: 1;
+    flex: 1 1 auto;
+  }
+
+  .actions {
+    order: 2;
+    flex: 0 0 auto;
+  }
+
+  .nav {
+    order: 3;
+    width: 100%;
+    gap: 8px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 4px;
+  }
+
+  .nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .navLink {
+    white-space: nowrap;
+    padding: 0 10px;
+    font-size: 0.75rem;
+  }
+
+  .footerInner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .progress {
+    display: none;
+  }
+}
