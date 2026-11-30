@@ -179,7 +179,7 @@ h1 em,.accent{color:var(--accent);font-style:italic}
 .ticket::before{content:"";position:absolute;top:-9px;left:50%;transform:translateX(-50%);width:66px;height:18px;background:var(--paper);border:1px solid var(--line);border-bottom:none}
 .ticket-head{display:flex;justify-content:space-between;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);border-bottom:1px dashed var(--line);padding-bottom:8px}
 .ticket-shot{position:relative;overflow:hidden;border:1px solid var(--line);background:#fff}
-.ticket-shot img{display:block;width:100%;height:150px;object-fit:cover;object-position:top center;filter:saturate(.92)}
+.ticket-shot img{display:block;width:100%;height:170px;object-fit:cover;object-position:center 22%;filter:saturate(.92)}
 .ticket-foot{font-family:var(--serif);font-size:19px;line-height:1.15}
 .ticket-stamp{position:absolute;right:10px;bottom:10px;border:2px solid var(--accent);color:var(--accent);font-size:10px;letter-spacing:.12em;text-transform:uppercase;padding:5px 8px;transform:rotate(7deg);opacity:.85}
 @keyframes breathe{50%{transform:scale(1.1);opacity:.6}}
@@ -461,12 +461,12 @@ def render(lang):
 <div class="hero-visual" aria-hidden="true">
 <div class="hero-glow"></div><canvas id="heroCanvas"></canvas>
 <div class="ticket"><div class="ticket-head"><span>atelier fiolleau</span><span>01 / 02</span></div>
-<div class="ticket-shot"><img src="{base}assets/atelier.png" alt="" loading="lazy" width="1280" height="760"></div>
+<div class="ticket-shot"><img src="{base}assets/atelier.png" alt="" width="1280" height="760"></div>
 <div class="ticket-foot">Sites vitrines sur mesure.<br>Conçus pour être trouvés.</div>
 <div class="ticket-stamp">Nantes · NZ</div></div>
 </div>
 <p class="price-strip reveal">{d['price']}</p>
-<div class="stats reveal" aria-label="{d['statsLabel']}">{stats}</div>
+<div class="stats" aria-label="{d['statsLabel']}">{stats}</div>
 </section>
 
 <section class="section" id="projets"><div class="wrap">
