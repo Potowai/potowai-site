@@ -11,6 +11,15 @@ export function Footer(): JSX.Element {
         <span>{content.contact.footer}</span>
         <Link className={styles.footerTop} href="/#top">Back to top</Link>
       </div>
+      <nav className={styles.footerNav} aria-label="Footer">
+        <Link className={styles.footerLink} href="/work/">Work</Link>
+        <Link className={styles.footerLink} href="/pricing/">Pricing</Link>
+        <Link className={styles.footerLink} href="/faq/">FAQ</Link>
+        <Link className={styles.footerLink} href="/about/">About</Link>
+        <Link className={styles.footerLink} href="/cafes-restaurants/">Cafés</Link>
+        <Link className={styles.footerLink} href="/motels-holiday-parks/">Motels</Link>
+        <Link className={styles.footerLink} href="/trades-services/">Trades</Link>
+      </nav>
     </footer>
   );
 }

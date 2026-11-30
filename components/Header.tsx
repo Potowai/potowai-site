@@ -10,6 +10,8 @@ const links = [
   { label: content.nav.proof, href: '/#proof', key: 'proof' },
   { label: content.nav.faq, href: '/#faq', key: 'faq' },
   { label: content.nav.contact, href: '/#contact', key: 'contact' },
+  { label: 'Pricing', href: '/pricing/', key: 'pricing' },
+  { label: 'About', href: '/about/', key: 'about' },
 ] as const;
 
 export function Header({ active = 'home' }: { active?: 'home' | 'work' }): JSX.Element {

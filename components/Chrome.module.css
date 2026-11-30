@@ -147,6 +147,33 @@
   font-size: 0.8125rem;
 }
 
+.footerNav {
+  width: min(100% - 2 * var(--gutter), var(--page-max));
+  margin: 8px auto 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px var(--space-5);
+  padding-top: var(--space-4);
+  border-top: var(--rule-width, 1px) solid var(--rule);
+}
+
+.footerLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: var(--fs-label, 0.8125rem);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  text-decoration-color: var(--rule);
+  text-underline-offset: 3px;
+}
+
+.footerLink:hover {
+  color: var(--accent-deep);
+  text-decoration-color: var(--accent);
+}
+
 .footerTop {
   display: inline-flex;
   align-items: center;

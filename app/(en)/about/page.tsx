@@ -1,0 +1,29 @@
+import type { Metadata } from 'next';
+import { infoPages } from '@/content/pages';
+import { InfoPageView } from '@/components/InfoPageView';
+
+const slug = 'about';
+
+export const metadata: Metadata = {
+  metadataBase: new URL('https://potowai.tech'),
+  title: infoPages[slug].meta.title,
+  description: infoPages[slug].meta.description,
+  alternates: { canonical: '/about/' },
+  openGraph: {
+    type: 'website',
+    siteName: 'Alexis Fiolleau',
+    title: infoPages[slug].meta.title,
+    description: infoPages[slug].meta.description,
+    url: '/about/',
+    locale: 'en_NZ',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: infoPages[slug].meta.title,
+    description: infoPages[slug].meta.description,
+  },
+};
+
+export default function AboutPage() {
+  return <InfoPageView slug={slug} />;
+}

@@ -6,19 +6,27 @@ export const dynamic = 'force-static';
 const ORIGIN = 'https://potowai.tech';
 const LAUNCH_DATE = new Date('2026-11-30T00:00:00.000Z');
 
+const PAGES: { path: string; priority: number }[] = [
+  { path: '/', priority: 1 },
+  { path: '/work/', priority: 0.9 },
+  { path: '/about/', priority: 0.8 },
+  { path: '/pricing/', priority: 0.8 },
+  { path: '/faq/', priority: 0.8 },
+  { path: '/cafes-restaurants/', priority: 0.8 },
+  { path: '/motels-holiday-parks/', priority: 0.8 },
+  { path: '/trades-services/', priority: 0.8 },
+  { path: '/work/atelier-fiolleau/', priority: 0.8 },
+  { path: '/work/manuela-edom/', priority: 0.8 },
+  { path: '/work/listings-tool/', priority: 0.8 },
+];
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [
-    {
-      url: `${ORIGIN}/`,
+  return PAGES.map(
+    (page): MetadataRoute.Sitemap[number] => ({
+      url: `${ORIGIN}${page.path}`,
       lastModified: LAUNCH_DATE,
       changeFrequency: 'monthly',
-      priority: 1,
-    },
-    {
-      url: `${ORIGIN}/work/`,
-      lastModified: LAUNCH_DATE,
-      changeFrequency: 'monthly',
-      priority: 0.9,
-    },
-  ];
+      priority: page.priority,
+    }),
+  );
 }

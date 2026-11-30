@@ -1,0 +1,201 @@
+/* Shared layout for the secondary pages. Tokens only. */
+
+.hero {
+  border-bottom: var(--rule-width, 1px) solid var(--rule);
+}
+
+.heroInner {
+  width: min(100% - 2 * var(--gutter), var(--page-max));
+  margin-inline: auto;
+  padding-block: var(--space-12) var(--space-9);
+}
+
+.title {
+  font-size: var(--fs-hero, clamp(3.25rem, 2.4rem + 4.2vw, 6.5rem));
+  line-height: var(--lh-hero, 0.96);
+  letter-spacing: var(--track-hero, -0.03em);
+  max-inline-size: 22ch;
+  margin-block: var(--space-5) var(--space-8);
+}
+
+.accent {
+  color: var(--accent-deep);
+}
+
+.lede {
+  font-size: var(--fs-lede, 1.25rem);
+  line-height: 1.5;
+  max-inline-size: 62ch;
+  color: var(--ink-soft);
+}
+
+.body {
+  width: min(100% - 2 * var(--gutter), var(--page-max));
+  margin-inline: auto;
+  padding-block: var(--space-10) var(--space-12);
+}
+
+.sectionBlock {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+  gap: var(--space-8);
+  padding-block: var(--space-8);
+  border-top: var(--rule-width, 1px) solid var(--rule);
+}
+
+.sectionHeading {
+  font-size: var(--fs-subtitle, 1.5rem);
+  line-height: var(--lh-subtitle, 1.2);
+  letter-spacing: -0.01em;
+}
+
+.sectionBody {
+  max-inline-size: 62ch;
+}
+
+.sectionBody p + p {
+  margin-top: var(--space-4);
+}
+
+.bullets {
+  list-style: none;
+  padding: 0;
+  margin-top: var(--space-5);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-6);
+}
+
+.bullets li {
+  font-size: var(--fs-label, 0.8125rem);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  border-bottom: var(--rule-width, 1px) solid var(--rule);
+  padding-bottom: var(--space-2);
+}
+
+.ctaBlock {
+  border-top: var(--rule-width, 1px) solid var(--rule);
+  background: var(--sunken);
+}
+
+.ctaInner {
+  width: min(100% - 2 * var(--gutter), var(--page-max));
+  margin-inline: auto;
+  padding-block: var(--space-9);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-6);
+  flex-wrap: wrap;
+}
+
+.ctaText {
+  font-size: var(--fs-subtitle, 1.5rem);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  max-inline-size: 34ch;
+}
+
+.caseIndex {
+  font-size: clamp(4rem, 3rem + 6vw, 9rem);
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  color: var(--ink-faint);
+}
+
+.caseTag {
+  font-size: var(--fs-label, 0.8125rem);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent-deep);
+  margin-bottom: var(--space-4);
+}
+
+.caseSummary {
+  font-size: var(--fs-lede, 1.25rem);
+  line-height: 1.5;
+  max-inline-size: 48ch;
+  color: var(--ink-soft);
+  margin-block: var(--space-5) var(--space-8);
+}
+
+.caseMedia {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: clip;
+  border: var(--rule-width, 1px) solid var(--rule);
+  margin-bottom: var(--space-4);
+}
+
+.caseImage {
+  object-fit: cover;
+  object-position: top left;
+}
+
+.caseCaption {
+  font-size: var(--fs-caption, 0.8125rem);
+  color: var(--ink-faint);
+  margin-bottom: var(--space-8);
+}
+
+.caseFacts {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-5);
+  margin-block: var(--space-6);
+}
+
+.caseFacts li {
+  font-size: var(--fs-label, 0.8125rem);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-bottom: var(--rule-width, 1px) solid var(--accent);
+  padding-bottom: var(--space-2);
+}
+
+.caseLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-5);
+  margin-top: var(--space-8);
+}
+
+.textLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--ink);
+  text-decoration-color: var(--rule);
+  text-underline-offset: 3px;
+  transition: color var(--dur-hover, 180ms) var(--ease, cubic-bezier(0.16, 1, 0.3, 1));
+}
+
+.textLink:hover {
+  color: var(--accent-deep);
+  text-decoration-color: var(--accent);
+}
+
+@media (max-width: 760px) {
+  .heroInner {
+    padding-block: var(--space-8) var(--space-6);
+  }
+
+  .body {
+    padding-block: var(--space-8) var(--space-10);
+  }
+
+  .sectionBlock {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-4);
+    padding-block: var(--space-6);
+  }
+
+  .ctaInner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

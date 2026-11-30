@@ -9,6 +9,13 @@ import { Footer } from '@/components/Footer';
 import siteStyles from '@/components/Site.module.css';
 import styles from './WorkPage.module.css';
 
+// Ordre aligné sur content.work.projects.
+const CASE_PATHS = [
+  '/work/atelier-fiolleau/',
+  '/work/manuela-edom/',
+  '/work/listings-tool/',
+] as const;
+
 /**
  * Standalone /work/ page. Server-rendered, no client JavaScript: every motion
  * is a CSS scroll-driven animation with a static, always-visible fallback.
@@ -119,6 +126,10 @@ export function WorkPage(): JSX.Element {
                     </p>
                     <h2 className={styles.metaTitle}>{project.title}</h2>
                     <p className={styles.metaSummary}>{project.summary}</p>
+                    <Link className={siteStyles.externalLink} href={CASE_PATHS[index]}>
+                      Read the case study
+                      <span className={siteStyles.arrow} aria-hidden="true"> →</span>
+                    </Link>
 
                     <ul className={styles.facts}>
                       {project.facts.map((fact) => (

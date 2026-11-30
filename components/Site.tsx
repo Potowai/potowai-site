@@ -1,5 +1,4 @@
 import { Fragment, type JSX } from 'react';
-import Image from 'next/image';
 import Link from 'next/link';
 
 import { content } from '@/content/site';
@@ -15,6 +14,13 @@ const NEW_TAB = ' (opens in a new tab)';
 const PREVIEW_URL =
   'https://wa.me/64273453686?text=Hi%20Alexis%20%E2%80%94%20here%27s%20my%20business%3A%20%5Bpaste%20your%20website%20or%20social-page%20link%5D.%20I%27d%20like%20a%20free%20preview.';
 
+// Ordre aligné sur content.verticals (cafés / motels / trades).
+const VERTICAL_PATHS = [
+  '/cafes-restaurants/',
+  '/motels-holiday-parks/',
+  '/trades-services/',
+] as const;
+
 function splitWords(value: string): string[] {
   return value.trim().split(/\s+/).filter(Boolean);
 }
@@ -28,10 +34,6 @@ export function Site(): JSX.Element {
     ...splitWords(c.hero.titleAccent).map((text) => ({ text, accent: true })),
   ];
 
-  // The real Manuela Edom screenshot leads the full-canvas band. The case
-  // studies themselves are now on /work/.
-  const heroShot = c.work.projects[1];
-
   return (
     <div className={styles.site}>
       <Header active="home" />
@@ -40,7 +42,7 @@ export function Site(): JSX.Element {
       <main id="main" tabIndex={-1}>
         <section
           id="top"
-          className={`${styles.section} ${styles.padSpacious} ${styles.bleedHost}`}
+          className={`${styles.section} ${styles.padRegular} ${styles.bleedHost}`}
         >
           <div className={styles.container}>
             <p className={`${styles.label} ${styles.heroEyebrow}`}>{c.hero.eyebrow}</p>
@@ -82,20 +84,6 @@ export function Site(): JSX.Element {
                 <p className={`${styles.label} ${styles.price}`}>{c.hero.price}</p>
               </div>
             </div>
-
-            <figure className={styles.heroFigure}>
-              <div className={styles.bleed}>
-                <Image
-                  className={`${styles.heroImage} ${styles.heroImageScroll}`}
-                  src={heroShot.image}
-                  alt={heroShot.imageAlt}
-                  fill
-                  priority
-                  sizes="100vw"
-                />
-              </div>
-              <figcaption className={styles.caption}>{heroShot.tag}</figcaption>
-            </figure>
           </div>
         </section>
 
@@ -135,9 +123,11 @@ export function Site(): JSX.Element {
           <div className={styles.container}>
             <p className={styles.eyebrow}>One page, three kinds of business</p>
             <ul className={styles.verticals}>
-              {c.verticals.map((vertical) => (
+              {c.verticals.map((vertical, index) => (
                 <li key={vertical.title} className={`${styles.vertical} ${styles.revealItem}`}>
-                  <h3 className={styles.verticalTitle}>{vertical.title}</h3>
+                  <h3 className={styles.verticalTitle}>
+                    <Link href={VERTICAL_PATHS[index]}>{vertical.title}</Link>
+                  </h3>
                   <p className={styles.verticalDetail}>{vertical.detail}</p>
                 </li>
               ))}
