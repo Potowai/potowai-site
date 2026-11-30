@@ -510,7 +510,7 @@ def render(lang):
     # Le contenu doit rester visible même sans JS, au chargement, dans les
     # captures d'écran et pour les robots : on ne garde que les animations
     # décoratives (3D, survols), pas les apparitions au scroll.
-    return out.replace(" reveal", "")
+    return out.replace(" reveal", "").replace(' class="reveal"', "")
 
 
 def main():
