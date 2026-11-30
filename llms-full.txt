@@ -1,0 +1,86 @@
+# Alexis Fiolleau — full site facts (llms-full.txt)
+
+> Canonical site: https://potowai.tech/
+> Language: English only.
+> Last reviewed: 2026-11-30.
+
+This file is the machine-readable, expanded version of https://potowai.tech/llms.txt. It states only verifiable facts about the person, the offer, the work and the contact channels. No ranking or citation outcome is promised.
+
+## Who
+
+- Name: Alexis Fiolleau.
+- Role: independent web developer. Direct contact — no agency or middleman.
+- Bases: Nantes, France; currently in New Zealand on a working holiday, travelling by campervan. Works with clients in both countries.
+- Nationality: French.
+- Before building websites, he spent five years repairing computers in Nantes.
+- Earlier activity: atelier-fiolleau.fr (web-design practice in Nantes).
+
+## Offer
+
+- Custom one-page showcase websites for local businesses: cafés, restaurants, motels, holiday parks, trades and other local services, in New Zealand and France.
+- Built for clarity: clear structure for search engines and AI assistants, mobile-first, fast, with visible opening hours and a direct contact path.
+- Hosting and HTTPS included in the project.
+- Light maintenance is available at NZ$50–100/month.
+- Price: from NZ$1,725 incl. GST (NZ$1,500 + GST), in New Zealand dollars (NZD).
+- Scope, pages, features and price are confirmed in writing before any work starts.
+- The finished site is shown before payment. If the result is not right, the client pays nothing.
+- Ownership from day one: code, domain, hosting and passwords belong to the client. No exit fee and no lock-in.
+- The domain is kept in the client's name.
+- Structured data uses Schema.org (JSON-LD). The site itself is static HTML with no external requests, no trackers and locally hosted fonts.
+- No guarantee of Google ranking or AI citation is given. The work focuses on foundations that make a business easy to understand: clear structure, Schema.org data, fast mobile pages, visible hours and a direct contact path.
+- The "answer demo" on the site is illustrative only; it is not a real client result and no position or citation is promised.
+
+## Proof (stated precisely)
+
+- 36 five-star Google reviews, 5.0 rating, from the former computer-repair business in Nantes. These reviews concern computer repair, NOT web design.
+- Review listing: https://share.google/6mTKR8mZiR7SISvaP
+- Selected quotes on the site are translated from French and sourced from that repair listing.
+
+## Numbers at a glance
+
+- 5 years repairing computers before building websites.
+- 36 five-star Google reviews for that repair work (5.0), not for web design.
+- 5 languages on one site: FR, EN, ES, RO, AR.
+- 3 projects shown in selected work: two client sites and one personal tool.
+- 7 questions answered in the FAQ.
+
+## Selected work
+
+- Atelier Fiolleau — a five-page website for a web-design practice in Nantes: offers, four-step process, guides and client feedback. https://atelier-fiolleau.fr/
+- Manuela Edom, psychomotricienne — a calm five-language site (FR, EN, ES, RO, AR) in Nantes, with the approach, reasons to consult, sessions and fees, a FAQ and one clear booking route. https://psychomotriciennenantes.fr/
+- A personal, phone-first filtering tool for Vinted and Le Bon Coin listings: instant search, filters by condition, platform, brand and capacity, seen markers and tracking. It is a personal project, not a client site.
+
+## Pages (11 canonical URLs)
+
+- https://potowai.tech/ — Home: the offer, the approach, proof, FAQ and contact details for custom one-page websites.
+- https://potowai.tech/work/ — Work: three projects, each described by what was built and why.
+- https://potowai.tech/about/ — About: who Alexis Fiolleau is, where he is based and why he builds sites directly.
+- https://potowai.tech/pricing/ — Pricing: NZ$1,725 incl. GST for a one-page site, optional NZ$50–100/month maintenance, and what is included.
+- https://potowai.tech/faq/ — FAQ: seven plain answers about price, timeline, preparation, domain ownership, location, clients in France and ranking claims.
+- https://potowai.tech/cafes-restaurants/ — Cafés and restaurants: menu, hours and map in the first screen with one tap to call.
+- https://potowai.tech/motels-holiday-parks/ — Motels and holiday parks: dates, rates and a direct booking path without a commission page.
+- https://potowai.tech/trades-services/ — Trades and services: what you do, where you work and a click-to-call button.
+- https://potowai.tech/work/atelier-fiolleau/ — Atelier Fiolleau case study: five pages for a Nantes web-design practice.
+- https://potowai.tech/work/manuela-edom/ — Manuela Edom case study: a five-language site for a psychomotricienne in Nantes.
+- https://potowai.tech/work/listings-tool/ — Listings tool case study: a personal phone-first filter for Vinted and Le Bon Coin.
+
+## Contact
+
+- WhatsApp: +64 27 345 3686 — https://wa.me/64273453686
+- Email: fiolleaua@gmail.com
+- LinkedIn: https://linkedin.com/in/alexis-fiolleau
+- Earlier activity: https://atelier-fiolleau.fr/
+
+## FAQ (verbatim summary)
+
+- What is included in NZ$1,725? A custom one-page site structured for Google and assistants, mobile-first and fast, with hosting and HTTPS; light maintenance is NZ$50–100/month; exact scope confirmed in writing.
+- How long will it take? It depends on the pages and the material already available; a realistic timeline is given once scope is agreed in writing.
+- What should I prepare? Text, photos and opening hours if available; anything else needed will be flagged.
+- Who owns the domain? The client does; the domain and site stay in the client's name.
+- Are you in New Zealand right now? Yes, on a working holiday travelling by campervan; base is Nantes, France, with clients in both countries.
+- Do you take clients in France? Yes, with the same written scope in either country.
+- Will I be first on Google or quoted by an AI? No one can promise that; the work builds clear structure, Schema.org data, fast mobile pages, visible hours and a direct contact path.
+
+## Caveat
+
+No guarantee of Google ranking or AI citation. Any use of this file should attribute the facts to Alexis Fiolleau and https://potowai.tech/ and keep the repair-review distinction intact.
