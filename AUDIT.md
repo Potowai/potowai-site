@@ -1,5 +1,9 @@
 # potowai.tech — UX/UI, SEO & AI-discoverability audit
 
+> **Résolu le 2026-12-01.** Les 10 findings ont été corrigés et redéployés
+> (commit `717f297`, déploiement `7e222d7`). Lighthouse final sur la home :
+> **performance 100 · accessibilité 100 · bonnes pratiques 100 · SEO 100**.
+
 **Scope** https://potowai.tech · 11 routes · **Viewports** 1440×900 and 390×844 · **Date** 2026-11-30
 **Method** `probe-core.js` + `probe-focus.js` (ux-ui-audit), Lighthouse (Chrome headless), route sweep, direct GET of static files, reading pass over the extracted visible text.
 **Standard** project `DESIGN_SYSTEM.md` for visual decisions; WCAG 2.2 for accessibility findings.
