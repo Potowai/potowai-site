@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://potowai.tech
+Sitemap: https://potowai.tech/sitemap.xml
