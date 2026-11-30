@@ -403,7 +403,7 @@ def render(lang):
 <a href="https://linkedin.com/in/alexis-fiolleau" target="_blank" rel="noopener"><span>{d['ctLinkedin']}</span><strong>alexis-fiolleau ↗</strong></a>
 <a href="https://atelier-fiolleau.fr/" target="_blank" rel="noopener"><span>{d['ctOld']}</span><strong>atelier-fiolleau.fr ↗</strong></a>'''
 
-    return f'''<!DOCTYPE html>
+    out = f'''<!DOCTYPE html>
 <html lang="{d['locale']}">
 <head>
 <meta charset="utf-8">
@@ -507,6 +507,10 @@ def render(lang):
 </body>
 </html>
 '''
+    # Le contenu doit rester visible même sans JS, au chargement, dans les
+    # captures d'écran et pour les robots : on ne garde que les animations
+    # décoratives (3D, survols), pas les apparitions au scroll.
+    return out.replace(" reveal", "")
 
 
 def main():
