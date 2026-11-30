@@ -1,0 +1,345 @@
+/* ==========================================================================
+   potowai.tech — design tokens
+   Source of truth for DESIGN_SYSTEM.md. Import before any component CSS.
+
+   FONTS: self-hosted latin woff2 in assets/fonts/, font-display: swap.
+   Body copy uses the OS font stack and downloads nothing.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Barlow Condensed";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/barlow-condensed-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Barlow Condensed";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/barlow-condensed-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Barlow Condensed";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("assets/fonts/barlow-condensed-700.woff2") format("woff2");
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/ibm-plex-mono-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/ibm-plex-mono-500.woff2") format("woff2");
+}
+
+:root {
+  color-scheme: light;
+
+  /* ---------------------------------------------------------------------
+     Families
+     --------------------------------------------------------------------- */
+  --font-display: "Barlow Condensed", "Arial Narrow", "Helvetica Neue Condensed",
+    sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas,
+    monospace;
+  --font-body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Helvetica, Arial, sans-serif;
+
+  /* ---------------------------------------------------------------------
+     Type scale — root 16px. Exact stops documented in DESIGN_SYSTEM.md §3.
+     --------------------------------------------------------------------- */
+  --text-hero: clamp(3.25rem, 1.625rem + 6.5vw, 5.75rem); /* 52 → 92px */
+  --text-h2: clamp(2rem, 1.625rem + 1.5vw, 3rem);         /* 32 → 48px */
+  --text-h3: clamp(1.375rem, 1.25rem + 0.5vw, 1.75rem);   /* 22 → 28px */
+  --text-h4: 1.125rem;                                    /* 18px */
+  --text-lede: clamp(1.0625rem, 1rem + 0.25vw, 1.25rem);  /* 17 → 20px */
+  --text-body: 1rem;                                      /* 16px */
+  --text-small: 0.875rem;                                 /* 14px */
+  --text-mono: 0.75rem;                                   /* 12px */
+  --text-stamp: 0.875rem;                                 /* 14px */
+
+  --lh-hero: 0.94;
+  --lh-h2: 1.02;
+  --lh-h3: 1.18;
+  --lh-body: 1.6;
+  --lh-small: 1.45;
+  --lh-mono: 1.35;
+  --lh-stamp: 1.2;
+
+  --track-display: -0.025em;
+  --track-h2: -0.015em;
+  --track-h3: -0.01em;
+  --track-body: 0;
+  --track-mono: 0.03em;
+  --track-stamp: 0.08em;
+
+  --weight-regular: 400;
+  --weight-strong: 600;
+  --weight-display: 600;
+
+  --measure: 65ch;
+
+  /* ---------------------------------------------------------------------
+     Colour — light. Ratios measured; see DESIGN_SYSTEM.md §4.
+     --------------------------------------------------------------------- */
+  --paper: #f5f4ef;
+  --surface: #fbfaf6;
+  --surface-sunken: #efede6;
+  --ink: #14171a;
+  --ink-soft: #464d54;
+  --ink-faint: #61666c;
+  --rule: #c8c5bb;            /* 1.57:1 — decoration only */
+  --rule-strong: #9a968b;
+  --accent: #a84930;          /* 5.22:1 on paper — audit P1-4 */
+  --accent-deep: #8a2b18;     /* 7.82:1 on paper, 7.13:1 on wash */
+  --accent-hover: #962f1b;
+  --accent-active: #7c2614;
+  --accent-wash: #f8e6e0;
+  --on-accent: #ffffff;       /* 5.96:1 on accent */
+  --done: #176045;
+  --done-wash: #e3f0e9;
+  --link: #17457a;
+  --link-hover: #0e3159;
+  --link-wash: #e6edf6;
+  --disabled-bg: #e3e1da;
+  --disabled-text: #555a60;
+  --focus: #17457a;
+  --focus-inner: #ffffff;     /* separates ring from accent fill: 5.96:1 */
+  --focus-outer: #14171a;     /* ring on paper: 16.34:1 */
+
+  /* ---------------------------------------------------------------------
+     Spacing — 4px base, 8px rhythm
+     --------------------------------------------------------------------- */
+  --space-1: 0.25rem;  /* 4px */
+  --space-2: 0.5rem;   /* 8px */
+  --space-3: 0.75rem;  /* 12px */
+  --space-4: 1rem;     /* 16px */
+  --space-5: 1.5rem;   /* 24px */
+  --space-6: 2rem;     /* 32px */
+  --space-7: 2.5rem;   /* 40px */
+  --space-8: 3rem;     /* 48px */
+  --space-9: 4rem;     /* 64px */
+  --space-10: 5rem;    /* 80px */
+  --space-11: 6rem;    /* 96px */
+  --space-12: 8rem;    /* 128px */
+
+  /* ---------------------------------------------------------------------
+     Grid and frame
+     --------------------------------------------------------------------- */
+  --page-max: 78rem;       /* 1248px */
+  --content-max: 67.5rem;  /* 1080px after the stub rail */
+  --rail: 0px;             /* becomes 88px at >= 1024px */
+  --rail-gap: 1.5rem;      /* 24px */
+  --grid-columns: 12;
+  --grid-gap: 1.5rem;      /* 24px */
+  --gutter: 1.25rem;       /* 20px at 375 */
+  --section-gap: var(--space-9); /* 64px mobile, 96px desktop */
+
+  /* ---------------------------------------------------------------------
+     Shape and elevation
+     --------------------------------------------------------------------- */
+  --radius-none: 0;
+  --radius-control: 2px;   /* the only radius in the system */
+  --border-rule: 1px solid var(--rule);
+  --border-strong: 2px solid var(--rule-strong);
+  --shadow-none: none;     /* no decorative shadows anywhere */
+  --focus-ring-inner: 0 0 0 2px var(--focus-inner);
+  --stamp-rotation: -2deg; /* fixed, never animated */
+
+  /* ---------------------------------------------------------------------
+     Motion
+     --------------------------------------------------------------------- */
+  --dur-instant: 100ms;
+  --dur-base: 160ms;
+  --dur-slow: 240ms;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* ---------------------------------------------------------------------
+     Component aliases — keep component CSS token-only
+     --------------------------------------------------------------------- */
+  --button-primary-bg: var(--accent);
+  --button-primary-text: var(--on-accent);
+  --button-primary-hover: var(--accent-hover);
+  --button-primary-active: var(--accent-active);
+  --button-secondary-bg: transparent;
+  --button-secondary-text: var(--ink);
+  --button-secondary-border: var(--ink);
+  --button-secondary-hover: var(--surface-sunken);
+  --button-disabled-bg: var(--disabled-bg);
+  --button-disabled-text: var(--disabled-text);
+  --button-padding-block: var(--space-4); /* 16px */
+  --button-padding-inline: var(--space-5); /* 24px */
+  --button-min-height: 3rem;              /* 48px */
+
+  --stamp-text: var(--accent-deep);
+  --stamp-bg: var(--accent-wash);
+  --stamp-border: var(--accent);
+  --row-padding: var(--space-5);          /* 24px */
+  --input-border: var(--rule-strong);
+  --input-height: 3rem;                   /* 48px */
+}
+
+@media (min-width: 768px) {
+  :root {
+    --gutter: 2rem; /* 32px */
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --rail: 5.5rem; /* 88px */
+    --section-gap: var(--space-10); /* 80px */
+  }
+}
+
+@media (min-width: 1280px) {
+  :root {
+    --gutter: 3rem; /* 48px */
+    --section-gap: var(--space-11); /* 96px */
+  }
+}
+
+@media (min-width: 1600px) {
+  :root {
+    --gutter: 4rem; /* 64px */
+  }
+}
+
+/* ==========================================================================
+   Dark — real palette, not an inversion.
+   Two selectors cover OS preference and an explicit user toggle.
+   Keep the two blocks in sync.
+   ========================================================================== */
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --paper: #141619;
+  --surface: #1b1e21;
+  --surface-sunken: #101214;
+  --ink: #f2f1ec;
+  --ink-soft: #b9bec4;
+  --ink-faint: #9298a0;
+  --rule: #3a3e43;           /* 1.68:1 — decoration only */
+  --rule-strong: #6b7178;    /* 3.68:1 on paper, 3.40:1 on surface */
+  --accent: #ff6b4a;         /* 6.43:1 on paper */
+  --accent-deep: #ff9b83;    /* 8.86:1 on paper */
+  --accent-hover: #ff8368;
+  --accent-active: #ff9b83;
+  --accent-wash: #2a1e1a;
+  --on-accent: #141619;      /* 6.43:1 on accent */
+  --done: #6fd2a4;
+  --done-wash: #182b22;
+  --link: #8db8f0;
+  --link-hover: #a9cbf7;
+  --link-wash: #1a2634;
+  --disabled-bg: #2a2d31;
+  --disabled-text: #9298a0;  /* 4.76:1 on disabled bg */
+  --focus: #8db8f0;
+  --focus-inner: #141619;    /* 6.43:1 against accent fill */
+  --focus-outer: #f2f1ec;    /* 14.80:1 on surface */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+
+    --paper: #141619;
+    --surface: #1b1e21;
+    --surface-sunken: #101214;
+    --ink: #f2f1ec;
+    --ink-soft: #b9bec4;
+    --ink-faint: #9298a0;
+    --rule: #3a3e43;
+    --rule-strong: #6b7178;
+    --accent: #ff6b4a;
+    --accent-deep: #ff9b83;
+    --accent-hover: #ff8368;
+    --accent-active: #ff9b83;
+    --accent-wash: #2a1e1a;
+    --on-accent: #141619;
+    --done: #6fd2a4;
+    --done-wash: #182b22;
+    --link: #8db8f0;
+    --link-hover: #a9cbf7;
+    --link-wash: #1a2634;
+    --disabled-bg: #2a2d31;
+    --disabled-text: #9298a0;
+    --focus: #8db8f0;
+    --focus-inner: #141619;
+    --focus-outer: #f2f1ec;
+  }
+}
+
+/* ==========================================================================
+   Minimal base wiring — browser surfaces follow the tokens.
+   Zoom is NOT disabled. Inputs are 16px so iOS does not zoom on focus.
+   ========================================================================== */
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: var(--lh-body);
+  color: var(--ink);
+  background: var(--paper);
+}
+
+::selection {
+  background: var(--accent-wash);
+  color: var(--ink);
+}
+
+input,
+textarea,
+select,
+button {
+  font: inherit;
+  color: inherit;
+  accent-color: var(--accent);
+  caret-color: var(--ink);
+}
+
+a {
+  color: var(--link);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--link-hover);
+  text-decoration-thickness: 2px;
+}
+
+/* Visible focus on every interactive element. Buttons add --focus-ring-inner
+   so the ring also separates from an accent fill. Never remove this outline. */
+:focus-visible {
+  outline: 2px solid var(--focus-outer);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition-duration: 0ms !important;
+    scroll-behavior: auto !important;
+  }
+}

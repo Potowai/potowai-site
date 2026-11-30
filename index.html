@@ -3,126 +3,356 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Alexis Fiolleau — Websites for local businesses, built to be found</title>
-<meta name="description" content="Bespoke one-page websites for local businesses: structured for Google and AI assistants, mobile-fast, and maintained over time. Real projects, real reviews.">
+<title>Alexis Fiolleau — Bespoke Websites for Local Businesses</title>
+<meta name="description" content="Bespoke one-page websites for local businesses in NZ and France: structured for Google and AI answers, mobile-fast, with real projects and clear pricing.">
 <link rel="canonical" href="https://potowai.tech/">
 <link rel="alternate" hreflang="en" href="https://potowai.tech/">
 <link rel="alternate" hreflang="fr" href="https://potowai.tech/fr/">
 <link rel="alternate" hreflang="x-default" href="https://potowai.tech/">
-<meta property="og:title" content="Alexis Fiolleau — Bespoke websites for local businesses">
-<meta property="og:description" content="Bespoke one-page websites for local businesses: structured for Google and AI assistants, mobile-fast, and maintained over time. Real projects, real reviews.">
+<meta property="og:title" content="Alexis Fiolleau — Websites Built to Be Found">
+<meta property="og:description" content="Bespoke one-page websites for local businesses in NZ and France: structured for Google and AI answers, mobile-fast, with real projects and clear pricing.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://potowai.tech/">
 <meta property="og:image" content="https://potowai.tech/assets/atelier.png">
+<meta property="og:image:alt" content="Screenshot of the Atelier Fiolleau website">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="760">
 <meta property="og:locale" content="en_NZ">
 <meta property="og:locale:alternate" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<meta name="twitter:title" content="Alexis Fiolleau — Websites Built to Be Found">
+<meta name="twitter:description" content="Bespoke one-page websites for local businesses in NZ and France: structured for Google and AI answers, mobile-fast, with real projects and clear pricing.">
+<meta name="twitter:image" content="https://potowai.tech/assets/atelier.png">
+<link rel="preload" href="assets/fonts/barlow-condensed-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="styles.css">
-<script>document.documentElement.classList.add('js');</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://potowai.tech/#person", "name": "Alexis Fiolleau", "jobTitle": "Web developer", "description": "Bespoke one-page websites for local businesses: structured for Google and AI assistants, mobile-fast, and maintained over time. Real projects, real reviews.", "email": "fiolleaua@gmail.com", "telephone": "+64273453686", "url": "https://potowai.tech/", "inLanguage": "en", "image": "https://potowai.tech/assets/atelier.png", "sameAs": ["https://atelier-fiolleau.fr", "https://linkedin.com/in/alexis-fiolleau"]}, {"@type": "ProfessionalService", "@id": "https://potowai.tech/#service", "name": "Alexis Fiolleau — bespoke websites", "priceRange": "NZ$1,500+", "areaServed": ["New Zealand", "France"], "provider": {"@id": "https://potowai.tech/#person"}, "url": "https://potowai.tech/"}, {"@type": "WebSite", "@id": "https://potowai.tech/#website", "url": "https://potowai.tech/", "name": "Alexis Fiolleau — Bespoke websites for local businesses", "inLanguage": "en", "publisher": {"@id": "https://potowai.tech/#person"}}]}</script>
-<script type="importmap">{"imports":{"three":"assets/three/three.module.js","three/webgpu":"assets/three/three.webgpu.js"}}</script>
-<script src="app.js" type="module" defer></script>
+<script src="app.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://potowai.tech/#person",
+      "name": "Alexis Fiolleau",
+      "jobTitle": "Web developer",
+      "description": "Bespoke one-page websites for local businesses: structured for Google and AI assistants, mobile-fast, and maintained over time. Real projects, real reviews.",
+      "url": "https://potowai.tech/",
+      "email": "fiolleaua@gmail.com",
+      "telephone": "+64273453686",
+      "sameAs": ["https://atelier-fiolleau.fr", "https://linkedin.com/in/alexis-fiolleau"],
+      "knowsAbout": [
+        "Bespoke one-page websites",
+        "Technical SEO",
+        "Schema.org structured data",
+        "Local business discoverability",
+        "Generative Engine Optimization (GEO)",
+        "Answer Engine Optimization (AEO)",
+        "Mobile-first web design"
+      ]
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://potowai.tech/#service",
+      "name": "Alexis Fiolleau — bespoke websites",
+      "description": "Bespoke one-page showcase sites for local businesses in New Zealand and France, built to be found on Google and in AI answers, with optional light upkeep.",
+      "serviceType": "Bespoke one-page website design and upkeep",
+      "provider": { "@id": "https://potowai.tech/#person" },
+      "areaServed": [
+        { "@type": "Country", "name": "New Zealand" },
+        { "@type": "Country", "name": "France" }
+      ],
+      "url": "https://potowai.tech/",
+      "offers": {
+        "@type": "Offer",
+        "description": "Starting price; exact scope and price confirmed in writing before the build.",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": 1500,
+          "priceCurrency": "NZD",
+          "valueAddedTaxIncluded": false
+        }
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://potowai.tech/#website",
+      "url": "https://potowai.tech/",
+      "name": "Alexis Fiolleau — bespoke websites for local businesses",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://potowai.tech/#person" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://potowai.tech/#webpage",
+      "url": "https://potowai.tech/",
+      "name": "Websites that make local businesses findable.",
+      "inLanguage": "en",
+      "isPartOf": { "@id": "https://potowai.tech/#website" },
+      "about": [
+        { "@id": "https://potowai.tech/#person" },
+        { "@id": "https://potowai.tech/#service" }
+      ],
+      "hasPart": { "@id": "https://potowai.tech/#faq" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://potowai.tech/#faq",
+      "url": "https://potowai.tech/",
+      "name": "Questions local businesses ask before ordering a website",
+      "inLanguage": "en",
+      "isPartOf": { "@id": "https://potowai.tech/#website" },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is included, and how much does it cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A bespoke one-page site in your colours: structure for search engines and AI assistants, a contact or booking path, mobile-first design, hosting and HTTPS. From NZ$1,500 + GST (NZ$1,725 incl. GST); light upkeep is NZ$50–100/month. The exact scope is confirmed in writing before I start."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the content and any integrations. Tell me your deadline and I will confirm a realistic timeline before any work begins."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to prepare anything?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A business name, a few photos and one sentence about what the site should do is enough to start."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who owns the domain and the site?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We agree ownership and access in writing before the build. You should never be locked out of your own business's web presence."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens when you leave New Zealand?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The site is yours. I can keep maintaining it remotely from wherever I am, or hand over full access — your choice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you work with businesses in France as well as New Zealand?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. I am French, based in Nantes, and currently travelling in New Zealand on a working holiday visa. I work remotely with local businesses in both countries, with the same direct contact and no agency middleman."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you guarantee my site will rank first or be cited by AI assistants?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No — nobody can honestly guarantee a ranking or an AI citation. What I do is build the technical foundations: clear structure, Schema.org data, fast mobile pages, visible hours and a direct contact path. I show real work and let you judge the preview before you pay."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="grain" aria-hidden="true"></div>
-<header class="top">
-<div class="wrap top-inner">
-<a class="brand" href="">Alexis&nbsp;Fiolleau<span class="brand-dot">.</span></a>
-<nav class="nav" aria-label="Main navigation">
-<a href="#projets">Work</a><a href="#avis">Proof</a><a href="#offre">Approach</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
-</nav>
-<div class="top-actions">
-<a class="lang" id="langToggle" data-next="fr" href="https://potowai.tech/fr/" aria-label="Français">Français</a>
-<a class="cta-top" href="https://wa.me/64273453686?text=Hi%20Alexis,%20I'd%20like%20a%20free%20preview%20of%20a%20website%20for%20my%20business.%20Here%20is%20my%20business%20name%20and%20address:%20" target="_blank" rel="noopener">WhatsApp ↗</a>
-</div>
-</div>
+
+<header class="site-header" id="header">
+  <div class="frame header-row">
+    <a class="brand" href="/">Alexis Fiolleau.</a>
+    <div class="header-actions">
+      <a class="lang" href="/fr/" lang="fr" id="langToggle">Français</a>
+      <a class="btn btn-compact" href="https://wa.me/64273453686?text=Hi%20Alexis%20-%20here%27s%20my%20business%20URL%3A%20%5Bpaste%20link%5D.%20Business%3A%20%5Bname%5D.%20Town%3A%20%5Btown%5D.%20I%27d%20like%20a%20free%20website%20preview." target="_blank" rel="noopener">WhatsApp ↗</a>
+    </div>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#price">Price</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
 </header>
+
 <main id="main">
-<section class="hero wrap" id="top">
-<div class="hero-copy">
-<p class="eyebrow">WEB DESIGN · REMOTE · NANTES / NEW ZEALAND</p>
-<h1>Websites that make <em>local businesses findable.</em></h1>
-<p class="lede">I build bespoke one-page sites for local businesses — cafés, motels, holiday parks, trades. Not a template: a clear, phone-fast page, structured so Google and AI assistants can understand what you do, with someone still behind it to keep it updated.</p>
-<p class="offer-line"><strong>I build the site first. If you don't like it, it costs you nothing.</strong></p>
-<div class="hero-actions">
-<a class="btn" href="https://wa.me/64273453686?text=Hi%20Alexis,%20I'd%20like%20a%20free%20preview%20of%20a%20website%20for%20my%20business.%20Here%20is%20my%20business%20name%20and%20address:%20" target="_blank" rel="noopener">Get a free preview</a>
-<a class="btn btn-ghost" href="#projets">See the work</a>
-</div>
-</div>
-<div class="hero-visual" aria-hidden="true">
-<div class="hero-glow"></div><canvas id="heroCanvas"></canvas>
-<div class="ticket"><div class="ticket-head"><span>atelier fiolleau</span><span>01 / 02</span></div>
-<div class="ticket-shot"><img src="assets/atelier.png" alt="" width="1280" height="760"></div>
-<div class="ticket-foot">Sites vitrines sur mesure.<br>Conçus pour être trouvés.</div>
-<div class="ticket-stamp">Nantes · NZ</div></div>
-</div>
-<p class="price-strip">From <strong>NZ$1,500 + GST</strong> (NZ$1,725 incl. GST) · upkeep NZ$50–100/month</p>
-<div class="stats" aria-label="Key figures"><div><strong class="count" data-target="5">5</strong><span>years in computer repair before designing sites</span></div>
-<div><strong class="count" data-target="36">36</strong><span>Google reviews for my former repair business</span></div>
-<div><strong class="count" data-target="5">5</strong><span>languages on Manuela Edom's site</span></div></div>
-</section>
 
-<section class="section" id="projets"><div class="wrap">
-<p class="kicker">01 — Selected work</p><h2>Real sites. Live on the web.</h2>
-<div class="projects"><article class="project">
-<div class="project-shot"><img src="assets/atelier.png" alt="Screenshot of the Atelier Fiolleau website" loading="lazy" width="1280" height="760"></div>
-<div class="project-body"><p class="project-tag">Showcase site · Nantes · 2026</p><h3>Atelier Fiolleau</h3><p>A five-page showcase site for a web-design business: clear offers, a four-step process, guides and client reviews. Unique design, responsive, SEO from the first line of code, hosting and HTTPS included.</p>
-<a class="link" href="https://atelier-fiolleau.fr/" target="_blank" rel="noopener">View Atelier Fiolleau ↗</a></div></article><article class="project">
-<div class="project-shot"><img src="assets/psycho.png" alt="Screenshot of Manuela Edom's psychomotricienne website" loading="lazy" width="1280" height="760"></div>
-<div class="project-body"><p class="project-tag">Showcase site · Nantes · 2026</p><h3>Manuela Edom — Psychomotricienne</h3><p>A calm, clear presence for a multidisciplinary practice: the approach, reasons to consult, sessions and fees, FAQs and online booking. Five site languages: French, English, Spanish, Romanian and Arabic.</p>
-<a class="link" href="https://psychomotriciennenantes.fr/" target="_blank" rel="noopener">View Manuela Edom site ↗</a></div></article><article class="project project-muted">
-<div class="project-shot" aria-hidden="true"></div>
-<div class="project-body"><p class="project-tag">Personal tool · 2026</p><h3>Backpack triage</h3><p>A small filtering app for Vinted and Le Bon Coin listings: instant search, filters by status, platform, brand and capacity, mark-as-seen and progress tracking. A phone-first interface.</p></div></article></div>
-</div></section>
+  <section class="hero" id="top">
+    <div class="frame hero-grid">
+      <div class="hero-copy">
+        <p class="mono">WEB DESIGN · REMOTE · NANTES / NEW ZEALAND</p>
+        <h1>Websites that make local businesses findable.</h1>
+        <p class="lede measure">A bespoke one-page site for your business — structured so people find you on Google and in AI answers, fast on a phone, and looked after by a real person.</p>
+        <p class="offer measure"><strong>I build it first. If you don't like it, it costs you nothing.</strong></p>
+        <p class="price-line"><span class="mono">From NZ$1,500 + GST = NZ$1,725 incl. GST</span> · <span class="mono">upkeep NZ$50–100/month</span></p>
+        <div class="hero-actions">
+          <a class="btn" href="https://wa.me/64273453686?text=Hi%20Alexis%20-%20here%27s%20my%20business%20URL%3A%20%5Bpaste%20link%5D.%20Business%3A%20%5Bname%5D.%20Town%3A%20%5Btown%5D.%20I%27d%20like%20a%20free%20website%20preview." target="_blank" rel="noopener">Get a free preview</a>
+          <a class="btn btn-secondary" href="#work">See the work</a>
+        </div>
+        <p class="proof-label">36 Google reviews for my former computer-repair business — <a href="https://share.google/6mTKR8mZiR7SISvaP" target="_blank" rel="noopener">see the listing ↗</a></p>
+      </div>
 
-<section class="section section-alt" id="avis"><div class="wrap">
-<p class="kicker">02 — Proof</p><h2>What people said.</h2>
-<p class="section-intro">Reviews from my former computer-repair business, <strong>Atelier Fiolleau — Réparation Informatique</strong>, in Nantes. The French wording is the original published text; the English versions are translations. <a href="https://share.google/6mTKR8mZiR7SISvaP" target="_blank" rel="noopener">See the Google listing ↗</a></p>
-<div class="rating"><span class="rating-score">5.0</span><span class="rating-stars" aria-label="5 out of 5 stars">★★★★★</span><span>36 Google reviews · Nantes · repair business</span></div>
-<div class="quotes"><blockquote><p>« Thank you so much for getting my computer back into shape. I had it back quickly, with clear advice to stop the problem coming back. »</p><cite>Claire D. · Google · translated</cite></blockquote>
-<blockquote><p>« Fast and serious work on an old laptop that was tricky to open. The cleaning was done properly and the follow-up was very professional. »</p><cite>Nicolas D. · Google · translated</cite></blockquote>
-<blockquote><p>« I contacted him to clean my PS5. He did it in a few hours. A friendly, professional person. Thank you again. 😁 »</p><cite>L. · Google · translated</cite></blockquote>
-<blockquote><p>« Laptop screen replaced very quickly. Efficient work, patient explanations and pleasant contact. I recommend without hesitation. »</p><cite>M. B. · Google · translated</cite></blockquote>
-<blockquote><p>« My gaming laptop was dying, but Alexis saved it. Really good listening before, during and after, at a fair price. »</p><cite>Benjamin L. · Google · translated</cite></blockquote>
-<blockquote><p>« Very responsive, skilled and attentive. The advice was useful and easy to apply. »</p><cite>Françoise L. · Google · translated</cite></blockquote></div>
-<p class="disclaimer">These reviews are about the former computer-repair activity, not about web design. The French text is reproduced from <a href="https://atelier-fiolleau.fr/" target="_blank" rel="noopener">atelier-fiolleau.fr ↗</a> and the Google listing; English versions are translations.</p>
-</div></section>
+      <aside class="ticket" aria-label="Work order: Atelier Fiolleau website">
+        <div class="ticket-head"><span>atelier fiolleau</span><span class="mono">01 / 02</span></div>
+        <div class="ticket-shot"><img src="assets/atelier.png" alt="" width="1280" height="760"></div>
+        <div class="ticket-foot">Sites vitrines sur mesure.<br>Conçus pour être trouvés.</div>
+        <span class="stamp">Nantes · NZ</span>
+      </aside>
+    </div>
+  </section>
 
-<section class="section" id="offre"><div class="wrap">
-<p class="kicker">03 — Approach</p><h2>A good site. And one that stays alive.</h2>
-<div class="steps"><div class="step"><span>01</span><h3>Talk</h3><p>We discuss your business and your customers over WhatsApp, email or video. You don't need to prepare anything.</p></div>
-<div class="step"><span>02</span><h3>Build</h3><p>One page in your colours, with your words and photos. Bespoke design, mobile first.</p></div>
-<div class="step"><span>03</span><h3>Be found</h3><p>Clear structure, <code>LocalBusiness</code> data, fast loading and visible opening hours: Google and AI assistants can understand your business.</p></div>
-<div class="step"><span>04</span><h3>Maintain</h3><p>I stay on for updates — photos, offers, hours — without an agency or a support ticket.</p></div></div>
-<p class="section-intro">Bespoke showcase site: <strong>from NZ$1,500 + GST</strong>. Light upkeep NZ$50–100/month. <a href="#contact">Ask for a quote ↗</a></p>
-</div></section>
+  <section class="section" id="projets">
+    <div class="frame" id="work">
+      <div class="docket">
+        <div class="stub"><span class="mono">01 — Work</span><span class="stamp">Live</span></div>
+        <div class="docket-body">
+          <h2>Real sites. Live on the web.</h2>
+          <div class="ledger">
+            <article class="ledger-row work-item">
+              <p class="work-meta mono">2026 · Showcase site<br>Nantes</p>
+              <div>
+                <h3>Atelier Fiolleau</h3>
+                <p>A five-page showcase site for a web-design business: clear offers, a four-step process, guides and client reviews. Unique design, responsive, SEO from the first line of code, hosting and HTTPS included.</p>
+                <div class="shot"><img src="assets/atelier.png" alt="Screenshot of the Atelier Fiolleau website" width="1280" height="760" loading="lazy"></div>
+                <a class="text-action" href="https://atelier-fiolleau.fr/" target="_blank" rel="noopener" aria-label="View the Atelier Fiolleau website">View site ↗</a>
+              </div>
+            </article>
+            <article class="ledger-row work-item">
+              <p class="work-meta mono">2026 · Showcase site<br>Nantes</p>
+              <div>
+                <h3>Manuela Edom — Psychomotricienne</h3>
+                <p>A calm, clear presence for a multidisciplinary practice: the approach, reasons to consult, sessions and fees, FAQs and online booking. Five site languages: French, English, Spanish, Romanian and Arabic.</p>
+                <div class="shot"><img src="assets/psycho.png" alt="Screenshot of Manuela Edom's psychomotricienne website" width="1280" height="760" loading="lazy"></div>
+                <a class="text-action" href="https://psychomotriciennenantes.fr/" target="_blank" rel="noopener" aria-label="View the Manuela Edom psychomotricienne website">View site ↗</a>
+              </div>
+            </article>
+          </div>
+          <p class="section-intro">Want one for your business? <a class="text-action" href="https://wa.me/64273453686?text=Hi%20Alexis%20-%20here%27s%20my%20business%20URL%3A%20%5Bpaste%20link%5D.%20Business%3A%20%5Bname%5D.%20Town%3A%20%5Btown%5D.%20I%27d%20like%20a%20free%20website%20preview." target="_blank" rel="noopener">Get a free preview ↗</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section class="section section-alt" id="faq"><div class="wrap">
-<p class="kicker">04 — Questions</p><h2>Before you decide.</h2>
-<div class="faq"><details><summary>What is included?</summary><p>A bespoke one-page site in your colours: structure for search engines and AI assistants, a contact or booking path, mobile-first design, hosting and HTTPS. The exact scope is confirmed in writing before I start.</p></details>
-<details><summary>How long does it take?</summary><p>It depends on the content and the integrations. Tell me your deadline and I'll confirm a realistic timeline before any work begins.</p></details>
-<details><summary>Who owns the domain and the site?</summary><p>We agree ownership and access in writing before the build. You should never be locked out of your own business's web presence.</p></details>
-<details><summary>What happens when you leave New Zealand?</summary><p>The site is yours. I can keep maintaining it remotely from wherever I am, or hand over full access — your choice.</p></details>
-<details><summary>Do I need to prepare anything?</summary><p>No. A business name, a few photos and a sentence about what the site should do is enough to start.</p></details></div>
-</div></section>
+  <section class="section alt" id="offre">
+    <div class="frame">
+      <div class="docket">
+        <div class="stub"><span class="mono">02 — Offer</span><span class="stamp">NZ$1,725 incl. GST</span></div>
+        <div class="docket-body">
+          <h2>A good site. And one that stays alive.</h2>
+          <p class="section-intro">A bespoke one-page site in your colours · structured for Google and AI answers · a clear contact or booking path · mobile-first and fast · hosting and HTTPS included. The exact scope is confirmed in writing before I start.</p>
+          <div class="offer-list">
+            <div class="ledger-row step"><span class="step-index mono">01</span><div><h3>Talk</h3><p>We talk about your business and your customers over WhatsApp, email or a call. You have nothing to prepare.</p></div></div>
+            <div class="ledger-row step"><span class="step-index mono">02</span><div><h3>Build</h3><p>One page in your colours, with your words and your photos. Bespoke design, mobile first.</p></div></div>
+            <div class="ledger-row step"><span class="step-index mono">03</span><div><h3>Be found</h3><p>Clear structure, <code>LocalBusiness</code> data, fast loading and visible opening hours: Google and AI assistants can understand your business.</p></div></div>
+            <div class="ledger-row step"><span class="step-index mono">04</span><div><h3>Maintain</h3><p>I stay for updates — photos, offers, hours — with no agency and no support ticket.</p></div></div>
+          </div>
+          <p class="price-line" id="price"><span class="mono">From NZ$1,500 + GST = NZ$1,725 incl. GST</span> · <span class="mono">upkeep NZ$50–100/month</span></p>
+          <p class="section-intro"><a class="text-action" href="https://wa.me/64273453686?text=Hi%20Alexis%20-%20here%27s%20my%20business%20URL%3A%20%5Bpaste%20link%5D.%20Business%3A%20%5Bname%5D.%20Town%3A%20%5Btown%5D.%20I%27d%20like%20a%20free%20website%20preview." target="_blank" rel="noopener">Get a free preview ↗</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section class="section" id="contact"><div class="wrap contact-grid">
-<div><p class="kicker">05 — Contact</p><h2>Let's build yours.</h2>
-<p class="lede">French, based in Nantes, currently travelling New Zealand in our campervan on a working holiday visa. I work remotely with businesses in New Zealand and France — same human contact, no agency middleman.</p>
-<p class="price-strip">From <strong>NZ$1,500 + GST</strong> (NZ$1,725 incl. GST) · upkeep NZ$50–100/month</p></div>
-<div class="contact-list"><a href="https://wa.me/64273453686?text=Hi%20Alexis,%20I'd%20like%20a%20free%20preview%20of%20a%20website%20for%20my%20business.%20Here%20is%20my%20business%20name%20and%20address:%20" target="_blank" rel="noopener"><span>WhatsApp</span><strong>+64 27 345 3686 ↗</strong></a>
-<a href="mailto:fiolleaua@gmail.com"><span>Email</span><strong>fiolleaua@gmail.com ↗</strong></a>
-<a href="https://linkedin.com/in/alexis-fiolleau" target="_blank" rel="noopener"><span>LinkedIn</span><strong>alexis-fiolleau ↗</strong></a>
-<a href="https://atelier-fiolleau.fr/" target="_blank" rel="noopener"><span>Former repair activity</span><strong>atelier-fiolleau.fr ↗</strong></a></div>
-</div></section>
+  <section class="section" id="avis">
+    <div class="frame">
+      <div class="docket">
+        <div class="stub"><span class="mono">03 — Trust</span><span class="stamp">Done / Réparé</span></div>
+        <div class="docket-body">
+          <h2>What people said.</h2>
+          <p class="section-intro">Why people trusted me with their work.</p>
+          <p class="rating"><span class="rating-score">5.0</span><span class="rating-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span><span class="mono">36 Google reviews · Nantes · repair business</span></p>
+          <p class="section-intro">Reviews from my former computer-repair business, <strong>Atelier Fiolleau — Réparation Informatique</strong>, in Nantes. The French wording is the original published text; the English versions are translations. <a href="https://share.google/6mTKR8mZiR7SISvaP" target="_blank" rel="noopener">See the Google listing ↗</a></p>
+          <p class="section-intro"><span class="mono">5 years</span> in computer repair before designing sites</p>
+          <div class="ledger">
+            <blockquote class="ledger-row quote"><p>“Thank you so much for getting my computer back into shape. I had it back quickly, with clear advice to stop the problem coming back.”</p><cite>Claire D. · Google · translated</cite></blockquote>
+            <blockquote class="ledger-row quote"><p>“Fast and serious work on an old laptop that was tricky to open. The cleaning was done properly and the follow-up was very professional.”</p><cite>Nicolas D. · Google · translated</cite></blockquote>
+            <blockquote class="ledger-row quote"><p>“I contacted him to clean my PS5. He did it in a few hours. A friendly, professional person. Thank you again. 😁”</p><cite>L. · Google · translated</cite></blockquote>
+          </div>
+          <p class="section-intro">These reviews are about the former computer-repair activity, not web design. The French text is reproduced from <a href="https://atelier-fiolleau.fr/" target="_blank" rel="noopener">atelier-fiolleau.fr ↗</a> and the Google listing; English versions are translations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="faq">
+    <div class="frame">
+      <div class="docket">
+        <div class="stub"><span class="mono">04 — Questions</span></div>
+        <div class="docket-body">
+          <h2>Before you decide.</h2>
+          <div class="faq">
+            <details>
+              <summary>What is included, and how much does it cost?</summary>
+              <p>A bespoke one-page site in your colours: structure for search engines and AI assistants, a contact or booking path, mobile-first design, hosting and HTTPS. From NZ$1,500 + GST (NZ$1,725 incl. GST); light upkeep is NZ$50–100/month. The exact scope is confirmed in writing before I start.</p>
+            </details>
+            <details>
+              <summary>How long does it take?</summary>
+              <p>It depends on the content and any integrations. Tell me your deadline and I will confirm a realistic timeline before any work begins.</p>
+            </details>
+            <details>
+              <summary>Do I need to prepare anything?</summary>
+              <p>No. A business name, a few photos and one sentence about what the site should do is enough to start.</p>
+            </details>
+            <details>
+              <summary>Who owns the domain and the site?</summary>
+              <p>We agree ownership and access in writing before the build. You should never be locked out of your own business's web presence.</p>
+            </details>
+            <details>
+              <summary>What happens when you leave New Zealand?</summary>
+              <p>The site is yours. I can keep maintaining it remotely from wherever I am, or hand over full access — your choice.</p>
+            </details>
+            <details>
+              <summary>Do you work with businesses in France as well as New Zealand?</summary>
+              <p>Yes. I am French, based in Nantes, and currently travelling in New Zealand on a working holiday visa. I work remotely with local businesses in both countries, with the same direct contact and no agency middleman.</p>
+            </details>
+            <details>
+              <summary>Can you guarantee my site will rank first or be cited by AI assistants?</summary>
+              <p>No — nobody can honestly guarantee a ranking or an AI citation. What I do is build the technical foundations: clear structure, Schema.org data, fast mobile pages, visible hours and a direct contact path. I show real work and let you judge the preview before you pay.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="frame">
+      <div class="docket">
+        <div class="stub"><span class="mono">05 — Get your preview</span><span class="stamp">Received</span></div>
+        <div class="docket-body">
+          <h2>Let's build yours.</h2>
+          <p class="section-intro measure">Send me your business URL. I'll build the preview.</p>
+          <p class="section-intro measure">French, based in Nantes, currently travelling New Zealand in our campervan on a working holiday visa. I work remotely with businesses in New Zealand and France — same human contact, no agency middleman.</p>
+          <div class="final-block">
+            <p class="price-line"><span class="mono">From NZ$1,500 + GST = NZ$1,725 incl. GST</span> · <span class="mono">upkeep NZ$50–100/month</span></p>
+            <a class="btn btn-large" href="https://wa.me/64273453686?text=Hi%20Alexis%20-%20here%27s%20my%20business%20URL%3A%20%5Bpaste%20link%5D.%20Business%3A%20%5Bname%5D.%20Town%3A%20%5Btown%5D.%20I%27d%20like%20a%20free%20website%20preview." target="_blank" rel="noopener">Get a free preview</a>
+          </div>
+          <div class="contact-list">
+            <a href="https://wa.me/64273453686" target="_blank" rel="noopener"><span>WhatsApp</span><strong>+64 27 345 3686 ↗</strong></a>
+            <a href="mailto:fiolleaua@gmail.com"><span>Email</span><strong>fiolleaua@gmail.com ↗</strong></a>
+            <a href="https://linkedin.com/in/alexis-fiolleau" target="_blank" rel="noopener"><span>LinkedIn</span><strong>alexis-fiolleau ↗</strong></a>
+            <a href="https://atelier-fiolleau.fr/" target="_blank" rel="noopener"><span>Former repair activity</span><strong>atelier-fiolleau.fr ↗</strong></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
 </main>
-<footer class="footer"><div class="wrap footer-inner">
-<p>Alexis Fiolleau · Bespoke websites</p>
-<p><a href="mailto:fiolleaua@gmail.com">fiolleaua@gmail.com</a> · <a href="https://wa.me/64273453686">WhatsApp</a></p>
-</div></footer>
+
+<footer class="site-footer">
+  <div class="frame footer-inner">
+    <p>Alexis Fiolleau · Bespoke websites</p>
+    <p><a href="mailto:fiolleaua@gmail.com">fiolleaua@gmail.com</a> · <a href="https://wa.me/64273453686">WhatsApp</a></p>
+  </div>
+</footer>
 </body>
 </html>

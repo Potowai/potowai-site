@@ -1,0 +1,41 @@
+# Alexis Fiolleau — bespoke websites for local businesses
+
+> French web developer based in Nantes, France, currently travelling in New Zealand on a working holiday visa. He builds bespoke one-page websites for local businesses in New Zealand and France: structured for search engines and AI answers, mobile-first, hosted over HTTPS, with optional light upkeep. He works remotely, with direct contact and no agency middleman. All facts below are checkable on the linked pages.
+
+## What he does
+
+- [Bespoke one-page websites](https://potowai.tech/): a one-page site in the business's colours, with a clear contact or booking path, structured data, mobile-first design, hosting and HTTPS. Scope is confirmed in writing before work starts.
+- [How the work runs](https://potowai.tech/#offre): talk, build, make the site findable (clear structure, Schema.org data, visible hours and contact path), then maintain it.
+- [Free preview first](https://potowai.tech/): send a business name and address on WhatsApp; he builds the page before asking for payment. "If you don't like it, it costs you nothing."
+- [Light upkeep](https://potowai.tech/#contact): photos, offers and hours updated remotely, without a support ticket.
+
+## Pricing (published on the site)
+
+- [From NZ$1,500 + GST](https://potowai.tech/#faq), i.e. NZ$1,725 including GST (15% GST in New Zealand).
+- Light upkeep: NZ$50–100 per month. Exact scope and price are agreed in writing; no ranking or AI-citation result is guaranteed.
+
+## Verifiable proof
+
+- [Atelier Fiolleau](https://atelier-fiolleau.fr/): a live five-page showcase site for a web-design business (offers, four-step process, guides, client reviews), Nantes, 2026. Screenshot on https://potowai.tech/#projets.
+- [Manuela Edom — Psychomotricienne](https://psychomotriciennenantes.fr/): a live showcase site for a multidisciplinary practice, with reasons to consult, sessions, fees, FAQs and online booking, in five languages: French, English, Spanish, Romanian and Arabic.
+- [Google listing](https://share.google/6mTKR8mZiR7SISvaP): 36 Google reviews, 5.0 average, for his former computer-repair business, Atelier Fiolleau — Réparation Informatique, in Nantes. These reviews concern computer repair, not web design.
+
+## Languages and canonical URLs
+
+- English (root, x-default): https://potowai.tech/
+- French: https://potowai.tech/fr/
+- [Sitemap](https://potowai.tech/sitemap.xml) lists both URLs with reciprocal hreflang alternate links.
+- This file: https://potowai.tech/llms.txt
+
+## Structured data and crawler access
+
+- The site publishes JSON-LD in a @graph with Person, ProfessionalService, WebSite, WebPage and FAQPage nodes; the FAQ answers on the page match the FAQPage entries.
+- /robots.txt allows answer/search crawlers (Googlebot, Bingbot, Applebot, OAI-SearchBot, ChatGPT-User, PerplexityBot, Claude-SearchBot, Claude-User, Bravebot, Google-CloudVertexBot) and disallows training crawlers (GPTBot, ClaudeBot, anthropic-ai, CCBot, Google-Extended, Applebot-Extended, Bytespider, Meta-ExternalAgent).
+- No claim of a Google ranking, traffic number, Lighthouse score or AI citation is made on this site.
+
+## Contact
+
+- [WhatsApp](https://wa.me/64273453686): +64 27 345 3686
+- Email: fiolleaua@gmail.com
+- [LinkedIn](https://linkedin.com/in/alexis-fiolleau): linkedin.com/in/alexis-fiolleau
+- French and English accepted.
