@@ -16,6 +16,10 @@ This site is published in English only.
 
 - Home: https://potowai.tech/ — what I build, the price, proof and how to start.
 - Selected work: https://potowai.tech/work/ — three real projects with case studies.
+- Blog: https://potowai.tech/blog/ — notes on websites for local business.
+- Blog post — one-page website cost in NZ: https://potowai.tech/blog/one-page-website-cost-new-zealand/
+- Blog post — get found on Google and in AI answers: https://potowai.tech/blog/get-found-google-ai-answers/
+- Blog post — website vs Facebook page: https://potowai.tech/blog/website-vs-facebook-page/
 - About: https://potowai.tech/about/ — who I am, where I work and how I work.
 - Pricing: https://potowai.tech/pricing/ — NZ$1,725 incl. GST, what is included, ownership.
 - FAQ: https://potowai.tech/faq/ — scope, timing, ownership and honest answers about search and AI.

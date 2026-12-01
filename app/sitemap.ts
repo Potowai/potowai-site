@@ -9,6 +9,10 @@ const LAUNCH_DATE = new Date('2026-11-30T00:00:00.000Z');
 const PAGES: { path: string; priority: number }[] = [
   { path: '/', priority: 1 },
   { path: '/work/', priority: 0.9 },
+  { path: '/blog/', priority: 0.8 },
+  { path: '/blog/one-page-website-cost-new-zealand/', priority: 0.7 },
+  { path: '/blog/get-found-google-ai-answers/', priority: 0.7 },
+  { path: '/blog/website-vs-facebook-page/', priority: 0.7 },
   { path: '/about/', priority: 0.8 },
   { path: '/pricing/', priority: 0.8 },
   { path: '/faq/', priority: 0.8 },

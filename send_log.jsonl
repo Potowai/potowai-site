@@ -42,3 +42,272 @@
 {"name": "TANDEM", "email": "tandemrestaurant76@gmail.com", "status": 200, "response": {"id": "01a22e41-12c5-73c1-a015-3d183cc81b21"}}
 {"name": "MAISON VIVIEN", "email": "contact@maisonvivien.fr", "status": 200, "response": {"id": "01a22e41-18b0-78ef-82f5-1af79f08f49e"}}
 {"name": "ARTHERMIK", "email": "contact@arthermik.fr", "status": 200, "response": {"id": "01a22e41-1f0c-72f9-abd6-488303be3275"}}
+{"name": "OAKEN Dunedin", "email": "oakencafedunedin@gmail.com", "status": 200, "response": {"id": "01a22f78-1654-723a-84ac-93b943193b97"}}
+{"name": "Alto Cafe", "email": "info@altocafe.co.nz", "status": 200, "response": {"id": "01a22f78-1cd4-75a8-9c61-025d3f189826"}}
+{"name": "Uni Motel", "email": "info@unimotel.co.nz", "status": 200, "response": {"id": "01a22f78-2563-7592-bc10-0a40ca72645f"}}
+{"name": "PlumberMan Rotorua", "email": "office@plumbermanrotorua.co.nz", "status": 200, "response": {"id": "01a22f78-2bb7-7be5-a059-a39684a69f50"}}
+{"name": "Electric Avenue", "email": "admin@electricavenue.co.nz", "status": 200, "response": {"id": "01a22f78-326c-78ff-b987-8b1ccb2c7b52"}}
+{"name": "Premier Electrical", "email": "jono@premierelectrical.nz", "status": 200, "response": {"id": "01a22f78-3abf-7158-9a2a-d7a7eed32823"}}
+{"name": "Inside Systems", "email": "admin@insidesystems.co.nz", "status": 200, "response": {"id": "01a22f78-41a2-70c4-b26c-9f555889552f"}}
+{"name": "Bos Construction", "email": "info@bosconstruction.nz", "status": 200, "response": {"id": "01a22f78-486b-76d1-8c33-8921b42fdabb"}}
+{"name": "Corporate Cleaning Solutions", "email": "clientliaison.ccs@corporatecleaningsolutions.co.nz", "status": 200, "response": {"id": "01a22f78-4f39-7a38-a9b2-67ca91a0162b"}}
+{"name": "St Johns Landscaping", "email": "contact@stjohnslandscaping.co.nz", "status": 200, "response": {"id": "01a22f78-5786-7c6f-b0b0-1d8116543cad"}}
+{"name": "Mill Landscapes", "email": "hello@milllandscapes.co.nz", "status": 200, "response": {"id": "01a22f78-5e73-701c-85da-57241ddc0247"}}
+{"name": "Little Savanna", "email": "info@littlesavanna.co.nz", "status": 200, "response": {"id": "01a22f78-653c-70f6-b5b9-db1ba70b2be3"}}
+{"name": "HeatCo Dunedin", "email": "info@heatco.co.nz", "status": 200, "response": {"id": "01a22f78-6cac-738a-b7b3-d78223739b21"}}
+{"name": "Taylor Plumbing Hamilton", "email": "info@taylorplumbinghamilton.co.nz", "status": 200, "response": {"id": "01a22f78-7405-732a-879b-df5ceff5bf71"}}
+{"name": "KZN Plumbing", "email": "admin@kznplumbing.co.nz", "status": 200, "response": {"id": "01a22f78-7ae5-7b09-b2ce-2d3f65e3bf10"}}
+{"name": "Aligned Electrical", "email": "ben@alignedelectrical.nz", "status": 200, "response": {"id": "01a22f78-8236-7547-a1f1-684a0ac77fa3"}}
+{"name": "Roebuck Plumbing & Gas", "email": "jan.roebuck@xtra.co.nz", "status": 200, "response": {"id": "01a22f78-8a5b-7cb8-af12-b881249dbe83"}}
+{"name": "TKR Electrical", "email": "amelia@tkrelectrical.co.nz", "status": 200, "response": {"id": "01a22f78-913b-701b-a24f-95da0cedc910"}}
+{"name": "554 Moana Court Motel", "email": "info@554moanacourt.co.nz", "status": 200, "response": {"id": "01a22f78-9812-71a8-9703-2dd319aeb11c"}}
+{"name": "Plumbing and More", "email": "plumbingandmore@outlook.co.nz", "status": 200, "response": {"id": "01a22f78-9e88-76b8-a9c4-0614dc0dcb78"}}
+{"name": "Boyd Electrical", "email": "Mattboydelectrical@gmail.com", "status": 200, "response": {"id": "01a22f78-a53f-7811-9f80-c367cccea09e"}}
+{"name": "Archer Electrical", "email": "andrew@archerelectrical.co.nz", "status": 200, "response": {"id": "01a22f78-ac15-775b-97ab-e2fb751c5af2"}}
+{"name": "Hare and the Turtle", "email": "hello@hareandtheturtle.com", "status": 200, "response": {"id": "01a22f78-b26e-7ceb-b87b-005dc33b93c4"}}
+{"name": "1154 Pastaria", "email": "info@1154.co.nz", "status": 200, "response": {"id": "01a22f78-b93a-7150-86f8-4623e3e4d663"}}
+{"name": "Fidel's Cafe", "email": "info.fidelscafe@gmail.com", "status": 200, "response": {"id": "01a22f78-c002-77c0-9591-964c008ca812"}}
+{"name": "Havana Bar", "email": "info@havanabar.co.nz", "status": 200, "response": {"id": "01a22f78-c66d-7986-b0d1-3be75991aba3"}}
+{"name": "Unknown Chapter Coffee Roasters", "email": "info@unknownchaptercoffee.co.nz", "status": 200, "response": {"id": "01a22f78-cd8d-7c85-9291-55af9e4a5492"}}
+{"name": "C1 Espresso", "email": "hello@c1espresso.co.nz", "status": 200, "response": {"id": "01a22f78-d3ff-7586-80a5-d28e6a4bdd77"}}
+{"name": "Hello Sunday", "email": "manager@hellosunday.co.nz", "status": 200, "response": {"id": "01a22f78-dacf-7934-9b63-dcef54ad464e"}}
+{"name": "Buster Greens", "email": "hello@bustergreens.co.nz", "status": 200, "response": {"id": "01a22f78-e1a1-787b-81d4-fbfe9cd63b53"}}
+{"name": "Starfish Cafe & Bar", "email": "hello@starfishcafe.co.nz", "status": 200, "response": {"id": "01a22f78-e86c-7d1a-a521-56e2a0ad68e1"}}
+{"name": "Deville", "email": "deville.nelson@gmail.com", "status": 200, "response": {"id": "01a22f78-ef3a-7051-bcc2-815cb12cbdfb"}}
+{"name": "Sublime Roastery and Brew Bar", "email": "orders@sublimecoffeeroasters.co.nz", "status": 200, "response": {"id": "01a22f78-f603-74cf-9036-7d7b3bcf9cef"}}
+{"name": "Bespoke Kitchen", "email": "rae@bespokekitchen.nz", "status": 200, "response": {"id": "01a22f78-fccf-7f1a-bab3-0836fe456a75"}}
+{"name": "Vudu Cafe & Larder", "email": "cafe@vuducafe.co.nz", "status": 200, "response": {"id": "01a22f79-03a2-7660-9b5b-5b562756ace9"}}
+{"name": "Elizabeth Cafe and Larder", "email": "eat@elizabethcafe.co.nz", "status": 200, "response": {"id": "01a22f79-0a72-77e4-9763-eafc1517e535"}}
+{"name": "Flaveur Breads", "email": "sales@flaveur.co.nz", "status": 200, "response": {"id": "01a22f79-11a4-77c4-91e6-0ee7fe3d91c6"}}
+{"name": "Hayes Common", "email": "hello@hayescommon.co.nz", "status": 200, "response": {"id": "01a22f79-1870-7983-ab85-477e79830b34"}}
+{"name": "Palate Restaurant", "email": "palate.restaurant@xtra.co.nz", "status": 200, "response": {"id": "01a22f79-1f3b-7c79-a9f0-fe91353b909c"}}
+{"name": "Monica's Eatery", "email": "manager@monicaseatery.co.nz", "status": 200, "response": {"id": "01a22f79-260a-74cb-8787-2c76ae65ae36"}}
+{"name": "Wild Pear Kitchen", "email": "contact@wildpearkitchen.co.nz", "status": 200, "response": {"id": "01a22f79-2cda-7e4f-8989-7de95c8bf79b"}}
+{"name": "Waikuku Beach Holiday Park", "email": "info@waikukubeachholidaypark.co.nz", "status": 200, "response": {"id": "01a22f79-3345-7c88-8923-d7bc366ddccf"}}
+{"name": "Glenmark Holiday Park", "email": "glenmarkmotorcamp@xtra.co.nz", "status": 200, "response": {"id": "01a22f79-3a05-7671-8430-c9ed8ed06fa7"}}
+{"name": "Acorn Estate Motel", "email": "enquiries@acornestate.co.nz", "status": 200, "response": {"id": "01a22f79-40d3-7c80-b015-d289841f6edf"}}
+{"name": "South Park Motel", "email": "info@southparkmotel.co.nz", "status": 200, "response": {"id": "01a22f79-4805-7965-869e-afabe9c0e2b8"}}
+{"name": "Tasman Bay Backpackers", "email": "stay@tasmanbaybackpackers.co.nz", "status": 200, "response": {"id": "01a22f79-4f04-7c7d-9e71-b25de37c82ce"}}
+{"name": "Triple Tui", "email": "stay@tripletui.co.nz", "status": 200, "response": {"id": "01a22f79-5608-7877-81dc-6b3da5da532c"}}
+{"name": "Viking Village", "email": "admin@vikingvillage.co.nz", "status": 200, "response": {"id": "01a22f79-5cd3-7ecb-8754-7c4d8bb7e42a"}}
+{"name": "Alcamo Hotel", "email": "alcamo@xtra.co.nz", "status": 200, "response": {"id": "01a22f79-63a4-7259-b7d2-2d8a4bfeced6"}}
+{"name": "Hamilton City Holiday Park", "email": "hchp@xtra.co.nz", "status": 200, "response": {"id": "01a22f79-6a06-77e6-ac04-7b709a7ac9ac"}}
+{"name": "Fitzgerald on King", "email": "stay@fitzgeraldonking.co.nz", "status": 200, "response": {"id": "01a22f79-70d4-7a36-b8e6-258e890d9fce"}}
+{"name": "Flamingo Motel", "email": "stay@flamingomotel.co.nz", "status": 200, "response": {"id": "01a22f79-779e-7f19-bedb-faf44964f567"}}
+{"name": "Fitzroy Beach Holiday Park", "email": "bookings@fitzroybeach.co.nz", "status": 200, "response": {"id": "01a22f79-7e71-7a40-a1ad-73146fa33da1"}}
+{"name": "Belt Road Seaside Holiday Park", "email": "info@beltroad.co.nz", "status": 200, "response": {"id": "01a22f79-8557-7965-9e7b-3e2804ef9481"}}
+{"name": "Beach Road Holiday Park", "email": "info@beachroad.nz", "status": 200, "response": {"id": "01a22f79-8c07-71a3-88e3-568cd55c92e5"}}
+{"name": "Pavilion Motel & Conference Centre", "email": "info@pavilionmotel.co.nz", "status": 200, "response": {"id": "01a22f79-933a-795b-9b6c-07538358d413"}}
+{"name": "Manata Lodge", "email": "info@manatalodge.com", "status": 200, "response": {"id": "01a22f79-9a06-7964-be60-bcc8ab649707"}}
+{"name": "Matukituki Lodge", "email": "booking@matukitukilodge.co.nz", "status": 200, "response": {"id": "01a22f79-a062-7c5e-bcb8-aceca93c1c8a"}}
+{"name": "Dusky Lodge", "email": "info@duskylodgebackpackers.co.nz", "status": 200, "response": {"id": "01a22f79-a731-7d6d-9254-1a54f99e2ca6"}}
+{"name": "The Loft", "email": "theloftnz@gmail.com", "status": 200, "response": {"id": "01a22f79-ae06-768b-9a6a-17d66823d71e"}}
+{"name": "Awatea Country B&B", "email": "stay@awatea.co.nz", "status": 200, "response": {"id": "01a22f79-b53a-7643-92e8-8351d634cc48"}}
+{"name": "The Point B&B", "email": "pointsmith@xtra.co.nz", "status": 200, "response": {"id": "01a22f79-bcd1-71c7-a6eb-aeec2ad09014"}}
+{"name": "Global Village Travellers Lodge", "email": "stay@globalvillagebackpackers.co.nz", "status": 200, "response": {"id": "01a22f79-c3a5-741f-b2f8-0e03828428c4"}}
+{"name": "Valley Views Glamping", "email": "info@valleyviews.co.nz", "status": 200, "response": {"id": "01a22f79-ca76-7947-a3ce-b78b5a4229df"}}
+{"name": "Shapley Plumbing", "email": "info@shapleyplumbing.co.nz", "status": 200, "response": {"id": "01a22f79-d138-75a7-887f-ffc35a45b741"}}
+{"name": "Whale Plumbing", "email": "admin@whaleplumbing.co.nz", "status": 200, "response": {"id": "01a22f79-d80a-731d-8a60-8f53c4ae55a3"}}
+{"name": "Flow Plumbing", "email": "service@flowplumbing.nz", "status": 200, "response": {"id": "01a22f79-dedd-75da-bea3-5a305ad57bad"}}
+{"name": "Pohutukawa Plumbing", "email": "matt@pohutukawaplumbing.co.nz", "status": 200, "response": {"id": "01a22f79-e5a4-74fa-807a-fd62c64ab3c6"}}
+{"name": "Core Plumbing Services", "email": "info@coreplumbingservices.co.nz", "status": 200, "response": {"id": "01a22f79-ec6c-730f-bef9-35fe93f17133"}}
+{"name": "Complete Gas and Plumbing", "email": "completegasandplumbing@gmail.com", "status": 200, "response": {"id": "01a22f79-f2e9-7bf3-890d-2e58bf1771ba"}}
+{"name": "Compass Electrical", "email": "rob@compasselectricalltd.co.nz", "status": 200, "response": {"id": "01a22f79-fa06-7ee5-a8f4-e336ff4b3d7e"}}
+{"name": "Engage Electrical", "email": "info@engageelectrical.co.nz", "status": 200, "response": {"id": "01a22f7a-00d7-77f4-91d6-a1d0535b2eb4"}}
+{"name": "Sparkies Electrical", "email": "info@sparkieselectrical.co.nz", "status": 200, "response": {"id": "01a22f7a-07a4-7237-9dc1-cec38f146f44"}}
+{"name": "Wilson Building", "email": "office@wilsonbuilding.co.nz", "status": 200, "response": {"id": "01a22f7a-0e12-73c4-a595-7a3f0e014cc0"}}
+{"name": "Gale Builders", "email": "office@galebuilders.co.nz", "status": 200, "response": {"id": "01a22f7a-153a-7303-97dc-610cec9a7aa4"}}
+{"name": "King Construction", "email": "caleb@kingconstruction.co.nz", "status": 200, "response": {"id": "01a22f7a-1d5c-78d5-9a16-749739da2f01"}}
+{"name": "David Fridd Building", "email": "office@friddbuilding.co.nz", "status": 200, "response": {"id": "01a22f7a-2474-7476-8499-457831a8ac3f"}}
+{"name": "Nolan Building", "email": "kaydan@nolanbuilding.co.nz", "status": 200, "response": {"id": "01a22f7a-314a-7efd-a95d-3bb1fb6d0cbf"}}
+{"name": "Harding Construction", "email": "office@hardingconstruction.co.nz", "status": 200, "response": {"id": "01a22f7a-3c97-70a4-a69b-c7a590ac8afe"}}
+{"name": "Lone Pine Building", "email": "office@lonepinebuilding.co.nz", "status": 200, "response": {"id": "01a22f7a-46d5-71ad-b0c7-2abbf460423b"}}
+{"name": "Foster Building", "email": "office@fosterbuilding.co.nz", "status": 200, "response": {"id": "01a22f7a-4ef3-76af-946a-9ac71bf9be98"}}
+{"name": "Edgar Landscapes", "email": "ed@edgarlandscapes.co.nz", "status": 200, "response": {"id": "01a22f7a-5611-7358-ae85-e5893c5e7041"}}
+{"name": "Pattison Property Solutions", "email": "pattisonpropertysolutions@yahoo.com", "status": 200, "response": {"id": "01a22f7a-5cd2-7ed0-a223-c1fd22a676bc"}}
+{"name": "Waitaki Property Works", "email": "office@wpw.co.nz", "status": 200, "response": {"id": "01a22f7a-634e-782e-8a00-84fdd57372e8"}}
+{"name": "K South Commercial Property Services", "email": "kerry@ksouth.nz", "status": 200, "response": {"id": "01a22f7a-6a13-738f-92c9-44aedcea1fb0"}}
+{"name": "Greymouth Painting Specialists", "email": "greymouthpaintingspecialists@gmail.com", "status": 200, "response": {"id": "01a22f7a-713e-7176-b665-6d35f8bcd2d4"}}
+{"name": "Alpine Coatings", "email": "alpinecoat@gmail.com", "status": 200, "response": {"id": "01a22f7a-7808-708f-a2f7-725e1760a84a"}}
+{"name": "Pillar Health Studio", "email": "reception@pillarhealth.co.nz", "status": 200, "response": {"id": "01a22f7a-7fa2-74f3-9315-fec7dc38a953"}}
+{"name": "Jon Pegrum Osteopath", "email": "jposteopath@gmail.com", "status": 200, "response": {"id": "01a22f7a-8607-7654-8236-8c791747765c"}}
+{"name": "Tauranga Chiropractic", "email": "info@actionpotential.co.nz", "status": 200, "response": {"id": "01a22f7a-8c6e-7668-9723-f48d18b94f92"}}
+{"name": "McCarthy Family Chiropractors", "email": "mccarthyfamilychiro@gmail.com", "status": 200, "response": {"id": "01a22f7a-92d8-72b1-974f-9da7eb866b00"}}
+{"name": "Synergy Dental", "email": "hello@synergydental.co.nz", "status": 200, "response": {"id": "01a22f7a-99a1-7ea9-8770-184dd396c24a"}}
+{"name": "Glen Eden Optometrist", "email": "reception@glenedenoptometrist.co.nz", "status": 200, "response": {"id": "01a22f7a-a06f-7517-81d6-f0552c63ae7a"}}
+{"name": "Advanced Natural Medicine", "email": "info@advancednaturalmedicine.co.nz", "status": 200, "response": {"id": "01a22f7a-a79f-73d7-82d6-83c4e1388b0e"}}
+{"name": "Erin O'Hara Naturopath", "email": "clinic@erinohara.co.nz", "status": 200, "response": {"id": "01a22f7a-aee1-72aa-a1ed-5c92d3674b1a"}}
+{"name": "Katherine Matthews Naturopathy", "email": "enquiry@katherinematthews.co.nz", "status": 200, "response": {"id": "01a22f7a-b54c-7360-8b46-c3274ad0ae3d"}}
+{"name": "The Podiatry Clinic", "email": "admin@podiatryclinic.co.nz", "status": 200, "response": {"id": "01a22f7a-bc08-7426-b91f-857c6d7d83a3"}}
+{"name": "Active Feet Podiatry", "email": "info@activefeetpodiatry.com", "status": 200, "response": {"id": "01a22f7a-c33d-7aea-bef6-6104d25af4a8"}}
+{"name": "Capital Podiatry Centre", "email": "hello@capitalpodiatrycentre.co.nz", "status": 200, "response": {"id": "01a22f7a-ca08-7930-8559-41cf00f06022"}}
+{"name": "Rata Midwives", "email": "ratamidwives@gmail.com", "status": 200, "response": {"id": "01a22f7a-d0d4-75a1-bf9d-c5ee06685002"}}
+{"name": "Pregnancy Matters Midwives", "email": "pregnancymatters259@gmail.com", "status": 200, "response": {"id": "01a22f7a-d756-7047-ae51-22e45915651d"}}
+{"name": "Flow Motion Wellness", "email": "flowmotionwellnessqt@gmail.com", "status": 200, "response": {"id": "01a22f7a-de0b-77df-85f7-0abf2f945fdf"}}
+{"name": "Me Time Massage", "email": "contact@metimemassage.nz", "status": 200, "response": {"id": "01a22f7a-e4d3-7d9f-9a58-d928b0fdc02e"}}
+{"name": "Kennedy Road Physiotherapy", "email": "krpltd@xtra.co.nz", "status": 200, "response": {"id": "01a22f7a-eba7-78d2-99c2-413a7db1e26c"}}
+{"name": "Citrus", "email": "citruscaferestaurant@gmail.com", "status": 200, "response": {"id": "01a22f7a-f270-7c2d-bf77-b3e3926b2d81"}}
+{"name": "Chop Chop", "email": "chopchopnantes@gmail.com", "status": 200, "response": {"id": "01a22f7a-f946-7c11-b97f-ffc93f8326a1"}}
+{"name": "SAIN", "email": "contact@sain-nantes.com", "status": 200, "response": {"id": "01a22f7b-000e-7a9b-9916-cd62a32c1075"}}
+{"name": "Manoir de Proc\u00e9", "email": "bonjour@manoirdeproce.fr", "status": 200, "response": {"id": "01a22f7b-06d3-7912-97cd-ce01d929c28b"}}
+{"name": "Les P\u00e2tisseurs", "email": "lespatisseursangers@gmail.com", "status": 200, "response": {"id": "01a22f7b-0e09-7874-b7f7-95257bf0d029"}}
+{"name": "L'autre Boulangerie", "email": "contact@autreboulangerie.fr", "status": 200, "response": {"id": "01a22f7b-14d3-765e-8c6f-32124f42540b"}}
+{"name": "L'Osier", "email": "contact@losier.fr", "status": 200, "response": {"id": "01a22f7b-1ba8-72c6-a480-d395a2e06e4c"}}
+{"name": "Monsieur M", "email": "contact@mrmtraiteur.com", "status": 200, "response": {"id": "01a22f7b-226d-7391-a7ce-a59a4dca08e6"}}
+{"name": "Poulain", "email": "commercial@poulain-traiteur.com", "status": 200, "response": {"id": "01a22f7b-293e-7bd0-9301-ffdbc2b90413"}}
+{"name": "Caf\u00e9 Victor 1880", "email": "contact@hotel-dieppe.fr", "status": 200, "response": {"id": "01a22f7b-2f9a-705a-92d6-f2c601df6508"}}
+{"name": "L'Insolite", "email": "contact@restaurant-linsolite.fr", "status": 200, "response": {"id": "01a22f7b-366e-7020-a88e-7993c643fe0c"}}
+{"name": "Menuiserie Piau", "email": "contact@menuiseriepiau.fr", "status": 200, "response": {"id": "01a22f7b-3d44-7a2e-9fd7-8d773a1272b0"}}
+{"name": "Bailly Menuiserie", "email": "accueil@sas-bailly.fr", "status": 200, "response": {"id": "01a22f7b-43ff-7d5c-b509-0b530448526e"}}
+{"name": "Menuiserie Gautier", "email": "mg.gautier09@gmail.com", "status": 200, "response": {"id": "01a22f7b-4ad6-7dad-a7ee-21a3ed81f3c1"}}
+{"name": "Nant'Artisans", "email": "contact@nant-artisans.com", "status": 200, "response": {"id": "01a22f7b-5207-7e60-897e-694383c0b7e0"}}
+{"name": "Arts & Bois", "email": "contact@artsetbois.fr", "status": 200, "response": {"id": "01a22f7b-58d4-7c2d-8565-784d62ba0eff"}}
+{"name": "Chauffagiste Caen", "email": "contact@chauffagistecaen.fr", "status": 200, "response": {"id": "01a22f7b-5fa2-7b8c-8480-ff58572045a7"}}
+{"name": "Breizh Plomberie D\u00e9pannage", "email": "breizhplomberiedepannage@hotmail.com", "status": 200, "response": {"id": "01a22f7b-666c-7ab9-a054-5434b114f33c"}}
+{"name": "MonPlombier BZH", "email": "monplombierbzh@gmail.com", "status": 200, "response": {"id": "01a22f7b-6d42-7662-9133-7d53deac1e59"}}
+{"name": "ADES Lorient", "email": "steven@adeslorient.fr", "status": 200, "response": {"id": "01a22f7b-740c-798f-82d3-b766794b3c69"}}
+{"name": "SM Plomberie", "email": "smplomberiepro@gmail.com", "status": 200, "response": {"id": "01a22f7b-7a6d-7393-85dc-aab0a35775c3"}}
+{"name": "Piquot", "email": "piquot@piquot.fr", "status": 200, "response": {"id": "01a22f7b-813d-718f-b55f-faafd7d33187"}}
+{"name": "Benjamin Bellanger Ost\u00e9opathe", "email": "bellanger.osteo@gmail.com", "status": 200, "response": {"id": "01a22f7b-87b9-717d-b09b-4dade3a56ac5"}}
+{"name": "Espace Sant\u00e9 La Barre", "email": "antoinesavary.kine@gmail.com", "status": 200, "response": {"id": "01a22f7b-8e6f-710b-8a3e-c3e0d563153b"}}
+{"name": "Xavier Blanche Podologue", "email": "blanche.x56@gmail.com", "status": 200, "response": {"id": "01a22f7b-94d5-77d1-81aa-aafc5d3b6c37"}}
+{"name": "Acme Dental", "email": "hello@acmedental.co.nz", "status": 200, "response": {"id": "01a22fc9-8b23-763c-8193-03f04b17540c"}}
+{"name": "Alpers Dental", "email": "contact@alpers.co.nz", "status": 200, "response": {"id": "01a22fc9-91ce-77e8-b5c4-04ab49bb9e6d"}}
+{"name": "Sunset Dental Care", "email": "info@sunsetdentalcare.co.nz", "status": 200, "response": {"id": "01a22fc9-9a97-72cc-a760-866f5ffef6b0"}}
+{"name": "Central City Physiotherapy", "email": "info@ccphysio.co.nz", "status": 200, "response": {"id": "01a22fc9-a2d4-7e17-b2fc-d1df9f20354b"}}
+{"name": "Reframe Physio", "email": "reframephysio@gmail.com", "status": 200, "response": {"id": "01a22fc9-a9d4-77f5-8cb1-6b1ab1f68eac"}}
+{"name": "Dalman Physiotherapy", "email": "dalmanphysio@gmail.com", "status": 200, "response": {"id": "01a22fc9-b0fc-777f-be9a-73c10d78957a"}}
+{"name": "Karori Physiotherapy", "email": "grethe@karoriphysio.co.nz", "status": 200, "response": {"id": "01a22fc9-b7d0-7f1a-9aa5-7ffaa50fb3f0"}}
+{"name": "Evolve Chiropractic", "email": "info@evolvechiro.co.nz", "status": 200, "response": {"id": "01a22fc9-be8f-7dc7-b2ff-12245488fb83"}}
+{"name": "Southern Chiropractic", "email": "dre.nik@xtra.co.nz", "status": 200, "response": {"id": "01a22fc9-c6f6-7320-bd33-b13e6eb12257"}}
+{"name": "Centered Health", "email": "info@centeredhealth.co.nz", "status": 200, "response": {"id": "01a22fc9-cdd0-7849-97bd-b0ee756e6f49"}}
+{"name": "Self-Trust", "email": "hello@self-trust.co.nz", "status": 200, "response": {"id": "01a22fc9-d49a-7ccb-892a-d3ac31fef98c"}}
+{"name": "All Backs Osteopathy", "email": "dominic@allbacks.co.nz", "status": 200, "response": {"id": "01a22fc9-dc9d-73a5-943b-9f36c31386f3"}}
+{"name": "The Good Podiatrist", "email": "hello@thegoodpodiatrist.co.nz", "status": 200, "response": {"id": "01a22fc9-e3e6-7c08-838d-2897748192da"}}
+{"name": "Emma Sievwright Podiatry", "email": "emma@espodiatry.co.nz", "status": 200, "response": {"id": "01a22fc9-ea9e-7aa1-96ad-44652f8eca87"}}
+{"name": "Queenstown Naturopathy", "email": "emma@queenstownnaturopathy.co.nz", "status": 200, "response": {"id": "01a22fc9-f16d-706c-bca2-a2b8a5e14f7a"}}
+{"name": "BodySense Massage", "email": "nadia@bodysensemassage.co.nz", "status": 200, "response": {"id": "01a22fc9-f839-7c91-bf84-20459ca4b662"}}
+{"name": "Southern Osteopathy", "email": "info@southernosteopathy.co.nz", "status": 200, "response": {"id": "01a22fc9-ff02-7c93-a486-a736507b4e99"}}
+{"name": "Whangarei Chiropractic", "email": "admin@whangareichiropractic.co.nz", "status": 200, "response": {"id": "01a22fca-05f1-75dd-ada4-4d9795c3d3c9"}}
+{"name": "Shine Hair Consultants & Design", "email": "shinehairteam@gmail.com", "status": 200, "response": {"id": "01a22fca-0dc7-7e09-82db-e92394a71390"}}
+{"name": "BlowUp Hairdressing", "email": "info@blowup.co.nz", "status": 200, "response": {"id": "01a22fca-1434-767a-931f-0742efb439a6"}}
+{"name": "JAM Hair Co.", "email": "reception@jamhair.co.nz", "status": 200, "response": {"id": "01a22fca-1b04-7c83-8ae4-5a683a234631"}}
+{"name": "The Parnell BarberShop", "email": "info@parnellbarbershop.co.nz", "status": 200, "response": {"id": "01a22fca-24cd-7a47-b66a-13d8343eea31"}}
+{"name": "Sean The Barber", "email": "seanathebarber@gmail.com", "status": 200, "response": {"id": "01a22fca-2b6c-7cda-a7c8-8bf123a64025"}}
+{"name": "Ultimate Barber Styles", "email": "jackbarberd@hotmail.com", "status": 200, "response": {"id": "01a22fca-31cf-7f11-a339-2f07356d3fc9"}}
+{"name": "Confide Barber Studio", "email": "confidebarbershop@gmail.com", "status": 200, "response": {"id": "01a22fca-3f0a-7923-8a31-d253946c2b52"}}
+{"name": "Refined Skin And Beauty", "email": "refinedskinbeauty@yahoo.com", "status": 200, "response": {"id": "01a22fca-469c-73f7-9225-d4f4f1177047"}}
+{"name": "Afterglow Beauty", "email": "Aliah@afterglowbeautynz.com", "status": 200, "response": {"id": "01a22fca-4d70-74c6-b591-0cdb596c1de7"}}
+{"name": "Studio Calypso", "email": "studiocalypsonz@gmail.com", "status": 200, "response": {"id": "01a22fca-5447-789f-98db-c3e2d0ffb53f"}}
+{"name": "Skinks Tattoo Studio", "email": "skinkstattoos@gmail.com", "status": 200, "response": {"id": "01a22fca-5b11-7785-9fe3-973eca09c37d"}}
+{"name": "Paradiso Tattoos", "email": "hello@paradisotattoos.co.nz", "status": 200, "response": {"id": "01a22fca-61ce-7d28-9203-a92fad642fa7"}}
+{"name": "Collective Ink", "email": "hello@collectiveink.co.nz", "status": 200, "response": {"id": "01a22fca-6839-747a-9487-56c0f499048b"}}
+{"name": "Tiger Tattoo", "email": "tigertattoo16@gmail.com", "status": 200, "response": {"id": "01a22fca-6f00-75d7-a28c-cd0f2a210803"}}
+{"name": "Allure Nail Studio", "email": "info@allurenailstudio.co.nz", "status": 200, "response": {"id": "01a22fca-7569-7172-9a9a-c90c2113af8f"}}
+{"name": "Pacific Bliss Day Spa", "email": "info@pacificbliss.co.nz", "status": 200, "response": {"id": "01a22fca-7c3e-79b3-be4b-fd2a5a2998e9"}}
+{"name": "Beaut\u00e9 Beauty Clinic", "email": "dunedin@beaute.co.nz", "status": 200, "response": {"id": "01a22fca-829a-7ebb-b499-f100006c6da8"}}
+{"name": "Gizmos Nelson", "email": "nelsongizmosnz@gmail.com", "status": 200, "response": {"id": "01a22fca-8967-7d18-9440-4cf0f9774b90"}}
+{"name": "The Tan Lab", "email": "glow@thetanlab.co.nz", "status": 200, "response": {"id": "01a22fca-9034-7f10-a648-3f8341170f00"}}
+{"name": "Fredco Motors", "email": "Fredco@xtra.co.nz", "status": 200, "response": {"id": "01a22fca-9700-74e9-852f-26b32ccd4b93"}}
+{"name": "Galeeco Automotive", "email": "info@galeeco.co.nz", "status": 200, "response": {"id": "01a22fca-9dcc-7966-8739-7cfdf833efc2"}}
+{"name": "Bud Automotive & Auto Electrical", "email": "budautomotive@gmail.com", "status": 200, "response": {"id": "01a22fca-a4a5-7aae-bb7c-3ec6e6149224"}}
+{"name": "Master Mechanics", "email": "info@mastermechanics.co.nz", "status": 200, "response": {"id": "01a22fca-abec-7cfb-bb21-748619a4d394"}}
+{"name": "Hamilton Auto Centre", "email": "info@hamiltonautocentre.co.nz", "status": 200, "response": {"id": "01a22fca-b304-7ca3-8717-e4a49bf74567"}}
+{"name": "Suns Garage", "email": "nelson@sunsgarage.co.nz", "status": 200, "response": {"id": "01a22fca-b9d8-7809-979d-3047df4c3859"}}
+{"name": "Goodhue Automotive", "email": "admin@goodhueauto.co.nz", "status": 200, "response": {"id": "01a22fca-c09e-7eca-a86b-88a5bb3f6c7d"}}
+{"name": "Andrew Hollywood Motors", "email": "service@andrewhollywoodmotors.co.nz", "status": 200, "response": {"id": "01a22fca-c76e-72ae-bc0e-46e7ad345c0d"}}
+{"name": "Mossy Motors", "email": "mossy_motors@outlook.com", "status": 200, "response": {"id": "01a22fca-cdef-7a8f-b441-4ff962ede3e8"}}
+{"name": "Onsite Automotive", "email": "admin@onsiteservices.co.nz", "status": 200, "response": {"id": "01a22fca-d502-749d-b0db-0457d2f69156"}}
+{"name": "Guthrie's Auto Care", "email": "guthriesauto@xtra.co.nz", "status": 200, "response": {"id": "01a22fca-dbd0-772c-8b18-590c7da592d7"}}
+{"name": "Wakefield Auto Services", "email": "admin@wakefieldauto.co.nz", "status": 200, "response": {"id": "01a22fca-e297-763a-ab8b-4cbcdb3ca49f"}}
+{"name": "Sallen Panelbeaters", "email": "sallenpb@xtra.co.nz", "status": 200, "response": {"id": "01a22fca-e96a-7475-8d49-9bc725f8955f"}}
+{"name": "Blair Wright", "email": "Admin@BlairWright.co.nz", "status": 200, "response": {"id": "01a22fca-efdd-755f-aed9-895c0006b8b2"}}
+{"name": "Spot On Panel & Paint", "email": "info@spotonpanelandpaint.co.nz", "status": 200, "response": {"id": "01a22fca-f69e-7b76-bdb0-f732af1d62ab"}}
+{"name": "Paterson Bros Tyres", "email": "paterson.bros@xtra.co.nz", "status": 200, "response": {"id": "01a22fca-fd8a-7251-9273-1fbc4a6a1479"}}
+{"name": "Boost Detailing", "email": "info@boostdetailing.co.nz", "status": 200, "response": {"id": "01a22fcb-043c-7c40-9fad-64d176fb5df1"}}
+{"name": "Alien Detailing", "email": "fred@aliendetailing.co.nz", "status": 200, "response": {"id": "01a22fcb-0b0e-71ef-8833-f5cdbd28ceb6"}}
+{"name": "Tyre City & Automotive Services", "email": "info@tyrecity.co.nz", "status": 200, "response": {"id": "01a22fcb-11d3-7dca-8dcf-2df5bf6939d2"}}
+{"name": "Rao & Associates", "email": "helen@raoaccounting.co.nz", "status": 200, "response": {"id": "01a22fcb-18b3-777d-b4ec-149b2d333519"}}
+{"name": "SME Financial Ltd", "email": "hello@smefinancial.co.nz", "status": 200, "response": {"id": "01a22fcb-1f62-7324-aaec-576fbdd6c2bc"}}
+{"name": "Duncan Accounting", "email": "admin@duncanaccounting.co.nz", "status": 200, "response": {"id": "01a22fcb-2639-74e2-ba86-e7a0ed0e7c07"}}
+{"name": "Carter Chung Law", "email": "lawyers@carterchung.co.nz", "status": 200, "response": {"id": "01a22fcb-2d01-7035-bdbf-b6df7079169d"}}
+{"name": "Strachan O'Connor", "email": "enq@justlaw.co.nz", "status": 200, "response": {"id": "01a22fcb-3435-7205-8892-3263df974582"}}
+{"name": "Foot Law", "email": "helen@foot.co.nz", "status": 200, "response": {"id": "01a22fcb-3b01-7391-8f3d-8a6e07fa6c97"}}
+{"name": "Business Insurance Limited", "email": "reilly@bil.co.nz", "status": 200, "response": {"id": "01a22fcb-4168-798b-a00c-ec5bfa93a7f1"}}
+{"name": "All In Insurance Brokers", "email": "monique@aiib.co.nz", "status": 200, "response": {"id": "01a22fcb-489d-7d11-b60b-7dc372eff05b"}}
+{"name": "General Insurance Ltd", "email": "brendon@generalinsurance.nz", "status": 200, "response": {"id": "01a22fcb-4f20-7394-9be8-7cdf6cc87e03"}}
+{"name": "Home4View", "email": "darren@arizto.co.nz", "status": 200, "response": {"id": "01a22fcb-55d4-74e1-bb40-6f2f680f0000"}}
+{"name": "Ankush Verma", "email": "av@manorrealty.co.nz", "status": 200, "response": {"id": "01a22fcb-5ca7-7a4a-8dc1-93a165b45b3d"}}
+{"name": "James Sheridan", "email": "james.sheridan@sharenz.com", "status": 200, "response": {"id": "01a22fcb-6375-706b-9aba-341373411e10"}}
+{"name": "Jan Viljoen", "email": "info@jvfs.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "WealthHealth", "email": "goodpeople@wealthhealth.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Victoria Robertson Consulting", "email": "victoria@vrconsulting.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "In Balance HR", "email": "kate@inbalancehr.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Sane Solutions", "email": "jan@sanesolutions.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Katrina Kidson", "email": "kk@katrinakidson.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Gina Munro", "email": "gina@ginamunro.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Caron Proctor", "email": "caronproctor@me.com", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "PeopleNZ (Bruce Duncan)", "email": "info@peoplenz.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Izzy Elevate Fitness", "email": "izzybrandpt@gmail.com", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Queenstown Personal Trainer", "email": "queenstown.personal.trainer@gmail.com", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Onward MTB Coaching", "email": "info@onwardmtb.com", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "George Deeb Notary Public", "email": "gdeeb01@gmail.com", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "St Aubyn Veterinary Clinic", "email": "st.aubyn.vet@xtra.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Pets and Care Veterinary Clinic", "email": "info@petsandcare.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Azzaro Boarding Kennels & Cattery", "email": "azzaro@xtra.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Wairarapa Boarding Kennels", "email": "info@wairarapaboardingkennels.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Tamahere Boarding Kennels & Cattery", "email": "lee-oz@xtra.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Pawprints Boarding Kennels and Cattery", "email": "kelly@pawprints.net.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "The Dog Groomer", "email": "thedoggroomer@adquire.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Tirau Groomers", "email": "info@tiraugroomers.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "K9 to 5 Doggie Daycare & Grooming Parlour", "email": "k9to5@xtra.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Nose2tail Doggy Daycare", "email": "info@nose2tail.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Kuri City Doggy Daycare", "email": "reception@kuri.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Golden Hills Quarter Horse Stud", "email": "goldenhills@quarterhorse.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Maverick Saddlery", "email": "info@saddlery.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Horsewyse Saddlery", "email": "horsewyse@xtra.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "TackShop.co.nz", "email": "sales@tackshop.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Om Yoga Studio", "email": "info@omyogastudio.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Cocoon Yoga", "email": "info@cocoonyoga.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Yoga Ground", "email": "kara@yogaground.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Wildling Pilates", "email": "info@wildlingstudio.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Supreme Dance Centre", "email": "supremedancecentre@gmail.com", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Turning Pointe Tauranga", "email": "turningpointetauranga@gmail.com", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "The Loft Studio", "email": "info@theloftstudio.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Satya Yoga", "email": "georgia@satyayoga.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Hello Sunshine Studio", "email": "info@hellosunshinestudio.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Muriwai Surf School", "email": "info@muriwaisurfschool.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Mount Surf School", "email": "hello@mountsurfschool.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Amjazz Dance Studios", "email": "info@amjazz.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Rainbow Ski Area", "email": "customerservice@skirainbow.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Kanuka Yoga", "email": "hello@kanukayoga.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Performance Pilates", "email": "info@performancepilates.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "The Shed CF", "email": "theshed.cf@gmail.com", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Seido Karate Timaru", "email": "seidotimaru@yahoo.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Whabit", "email": "info@whabit.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Chase Property Management", "email": "stacey.mooney@mylandlord.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Omni Property Management", "email": "enquiries@omniproperty.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Taylor Property Management", "email": "lisa@taylormanagement.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "ManageMint", "email": "bill@mintre.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "We Move", "email": "info@wemove.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Affordable Moving Solutions", "email": "hi@affordablemoving.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "A1 Movers", "email": "george@a1movers.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Bluebox Removals", "email": "blueboxremovals@xtra.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "StoreStuff Self Storage", "email": "lowerhutt@storestuff.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Vertex Security", "email": "info@vertexsecurity.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Guardian Security", "email": "info@guardiansecurityltd.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Kiwi Commercial Cleaning", "email": "sales@kiwicc.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "My Storage", "email": "info@mystorage.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Sunday the Bakery", "email": "emily@sundaythebakery.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Sanaz Bakehouse", "email": "Sanazbakehouse24@gmail.com", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Uncle Leo's Bakery", "email": "uncleleobakery@gmail.com", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Relish Catering", "email": "orders@relishcatering.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "OCHO", "email": "chocolate@ocho.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "PURE NZ Ice Cream", "email": "icecream@purenzicecream.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Known Unknown Wine", "email": "wine@knownunknown.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Bushview Farm", "email": "maree@bushviewfarm.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Ricco Gourmet Foods", "email": "Rotorua@ricco.co.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "That Food Guy", "email": "thatfoodguynz@gmail.com", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Esses Wine Company", "email": "info@esseswine.com", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "U-Bake Bakery", "email": "ubake188@gmail.com", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}
+{"name": "Crossbow Coffee Roasters", "email": "orders@crossbowcoffee.nz", "status": 429, "response": "{\"message\":\"You have reached your daily email sending quota.\",\"name\":\"daily_quota_exceeded\",\"statusCode\":429}"}

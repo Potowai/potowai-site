@@ -37,6 +37,11 @@ export function InfoPageView({ slug }: { slug: InfoPageKey }): JSX.Element {
       <main id="main" tabIndex={-1}>
         <section id="top" className={`${styles.hero} ${siteStyles.padSpacious}`}>
           <div className={styles.heroInner}>
+            <nav className={styles.breadcrumb} aria-label="Breadcrumb">
+              <Link href="/">Home</Link>
+              <span className={styles.breadcrumbSep} aria-hidden="true">/</span>
+              <span aria-current="page">{page.title}</span>
+            </nav>
             <p className={siteStyles.eyebrow}>{page.eyebrow}</p>
             <h1 className={styles.title}>
               {words.map((word, index) => (

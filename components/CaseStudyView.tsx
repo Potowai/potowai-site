@@ -31,6 +31,13 @@ export function CaseStudyView({ slug }: { slug: string }): JSX.Element {
       <main id="main" tabIndex={-1}>
         <section id="top" className={`${styles.hero} ${siteStyles.padSpacious}`}>
           <div className={styles.heroInner}>
+            <nav className={styles.breadcrumb} aria-label="Breadcrumb">
+              <Link href="/">Home</Link>
+              <span className={styles.breadcrumbSep} aria-hidden="true">/</span>
+              <Link href="/work/">Work</Link>
+              <span className={styles.breadcrumbSep} aria-hidden="true">/</span>
+              <span aria-current="page">{study.title}</span>
+            </nav>
             <p className={siteStyles.eyebrow}>
               {study.projectIndex} / {study.tag}
             </p>

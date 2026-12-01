@@ -13,6 +13,7 @@ export function Footer(): JSX.Element {
       </div>
       <nav className={styles.footerNav} aria-label="Footer">
         <Link className={styles.footerLink} href="/work/">Work</Link>
+        <Link className={styles.footerLink} href="/blog/">Blog</Link>
         <Link className={styles.footerLink} href="/pricing/">Pricing</Link>
         <Link className={styles.footerLink} href="/faq/" aria-label="FAQ page">FAQ</Link>
         <Link className={styles.footerLink} href="/about/">About</Link>

@@ -597,6 +597,19 @@
   color: var(--ink-faint);
 }
 
+.quoteSource a,
+.answerSource a {
+  color: var(--ink-faint);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+  word-break: break-all;
+}
+
+.quoteSource a:hover,
+.answerSource a:hover {
+  color: var(--accent, #a84930);
+}
+
 .proofNote {
   max-inline-size: var(--measure, 62ch);
   margin: var(--space-9) 0 var(--space-5);

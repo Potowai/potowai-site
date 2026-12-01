@@ -14,6 +14,28 @@ const NEW_TAB = ' (opens in a new tab)';
 const PREVIEW_URL =
   'https://wa.me/64273453686?text=Hi%20Alexis%20%E2%80%94%20here%27s%20my%20business%3A%20%5Bpaste%20your%20website%20or%20social-page%20link%5D.%20I%27d%20like%20a%20free%20preview.';
 
+// Transforme les URLs présentes dans le texte en liens cliquables.
+function linkify(text: string): (string | JSX.Element)[] {
+  const re = /(https?:\/\/[^\s]+|[a-z0-9.-]+\.(?:com|fr|net|nz|org|tech|google|io|dev)(?:\/[^\s]*)?)/gi;
+  const out: (string | JSX.Element)[] = [];
+  let last = 0;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(text)) !== null) {
+    if (m.index > last) out.push(text.slice(last, m.index));
+    const raw = m[0].replace(/[.,;:!?)]+$/, '');
+    const href = raw.startsWith('http') ? raw : 'https://' + raw;
+    out.push(
+      <a key={m.index} href={href} target="_blank" rel="noopener noreferrer">
+        {raw}
+      </a>
+    );
+    last = m.index + raw.length;
+    re.lastIndex = last;
+  }
+  if (last < text.length) out.push(text.slice(last));
+  return out;
+}
+
 // Ordre aligné sur content.verticals (cafés / motels / trades).
 const VERTICAL_PATHS = [
   '/cafes-restaurants/',
@@ -189,21 +211,21 @@ export function Site(): JSX.Element {
                     <p className={styles.quoteText}>{quote.text}</p>
                     <footer className={styles.quoteMeta}>
                       <cite className={styles.quoteAuthor}>{quote.author}</cite>
-                      <span className={styles.quoteSource}>{quote.source}</span>
+                      <span className={styles.quoteSource}>{linkify(quote.source)}</span>
                     </footer>
                   </blockquote>
                 </li>
               ))}
             </ul>
 
-            <p className={styles.proofNote}>{c.proof.note}</p>
+            <p className={styles.proofNote}>{linkify(c.proof.note)}</p>
             <p className={`${styles.label} ${styles.rating}`}>{c.proof.ratingLabel}</p>
 
             <aside className={`${styles.answerCard} ${styles.revealItem}`}>
               <p className={`${styles.label} ${styles.answerLabel}`}>{c.answerDemo.label}</p>
               <p className={styles.answerQuestion}>{c.answerDemo.question}</p>
               <p className={styles.answerText}>{c.answerDemo.answer}</p>
-              <p className={styles.answerSource}>{c.answerDemo.source}</p>
+              <p className={styles.answerSource}>{linkify(c.answerDemo.source)}</p>
               <p className={styles.answerCaveat}>{c.answerDemo.caveat}</p>
             </aside>
           </div>
