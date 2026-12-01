@@ -130,14 +130,10 @@
   padding-block: 0;
 }
 
-.scene {
-  padding-block: var(--space-9);
-  border-bottom: var(--rule-width) solid var(--rule);
-}
-
-/* The typographic scene gets more air: variable section heights. */
+.scene,
 .sceneText {
   padding-block: var(--space-10);
+  border-bottom: var(--rule-width) solid var(--rule);
 }
 
 .sceneGrid {

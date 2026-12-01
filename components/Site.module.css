@@ -52,9 +52,10 @@
      seul endroit où la hauteur de l'en-tête collant est connue (globals.css). */
 }
 
-.padCompact { --section-y: var(--space-9); }
-.padRegular { --section-y: var(--space-10); }
-.padSpacious { --section-y: calc(var(--space-10) + var(--space-6)); }
+/* Gaps uniformes entre sections : une seule valeur sur tout le site. */
+.padCompact,
+.padRegular,
+.padSpacious { --section-y: var(--space-10); }
 
 /* --------------------------------------------------------------------------
    Skip link — off-canvas until focused, never animated.
@@ -884,6 +885,7 @@
 
 .tickerBand {
   overflow-x: clip;
+  padding-block: var(--space-9);
   border-block: var(--rule-width, 1px) solid var(--rule);
   background: var(--sunken);
 }
