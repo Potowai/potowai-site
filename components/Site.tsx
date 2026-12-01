@@ -5,6 +5,7 @@ import { content } from '@/content/site';
 import { buildJsonLd } from '@/lib/jsonld';
 import { Header } from './Header';
 import { Footer } from './Footer';
+import { ScrollBackground } from './ScrollBackground';
 import styles from './Site.module.css';
 
 const NEW_TAB = ' (opens in a new tab)';
@@ -58,6 +59,7 @@ export function Site(): JSX.Element {
 
   return (
     <div className={styles.site}>
+      <ScrollBackground />
       <Header active="home" />
 
       {/* tabIndex="-1" : le skip link reçoit réellement le focus. */}
