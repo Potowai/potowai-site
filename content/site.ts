@@ -20,7 +20,7 @@ export type SiteContent = {
 export const content: SiteContent = {
   meta: {
     title: 'Alexis Fiolleau — websites for local business',
-    description: 'Custom one-page websites for cafés, motels, holiday parks and makers in New Zealand and France. Built before you pay. From NZ$1,725 incl. GST.',
+    description: 'Custom one-page websites for cafés, motels, holiday parks and makers in New Zealand and France. Built before you pay. Scope and price confirmed in writing.',
     ogTitle: 'A small site, done properly',
     ogDescription: 'Clear, fast one-page websites for local businesses — in New Zealand and France. You see the finished site before you pay.',
   },
@@ -142,7 +142,7 @@ export const content: SiteContent = {
       {
         index: '02',
         title: 'Scope in writing',
-        body: 'I send the pages, the features and the price in writing — from NZ$1,725 incl. GST — before any work starts.',
+        body: 'I send the pages, the features and the price in writing before any work starts. Nothing is invoiced before you see the finished site.',
       },
       {
         index: '03',
@@ -185,8 +185,8 @@ export const content: SiteContent = {
     title: 'Good questions',
     items: [
       {
-        q: 'What is included in NZ$1,725?',
-        a: 'A custom one-page site, structured for Google and assistants, mobile-first and fast. Hosting and HTTPS are included; light maintenance is NZ$50–100/month. We confirm the exact scope in writing.',
+        q: 'What is included?',
+        a: 'A custom one-page site, structured for Google and assistants, mobile-first and fast. Hosting and HTTPS are included; light maintenance is NZ$50–100/month. We confirm the exact scope and price in writing.',
       },
       {
         q: 'How long will it take?',
