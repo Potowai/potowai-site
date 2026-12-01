@@ -19,9 +19,6 @@ const PAGES: { path: string; priority: number }[] = [
   { path: '/cafes-restaurants/', priority: 0.8 },
   { path: '/motels-holiday-parks/', priority: 0.8 },
   { path: '/trades-services/', priority: 0.8 },
-  { path: '/work/atelier-fiolleau/', priority: 0.8 },
-  { path: '/work/manuela-edom/', priority: 0.8 },
-  { path: '/work/listings-tool/', priority: 0.8 },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
