@@ -54,18 +54,30 @@ export const infoPages: Record<InfoPageKey, InfoPage> = {
     },
   },
   pricing: {
-    eyebrow: 'Pricing · one clear figure',
-    title: 'One price,',
-    titleAccent: 'no surprises.',
-    lede: 'A custom one-page website costs NZ$1,725 including GST — NZ$1,500 plus GST. That figure buys a site built around your business, not a template left for you to fill in.',
+    eyebrow: 'Pricing · clear figures',
+    title: 'One price for the site,',
+    titleAccent: 'options if you need them.',
+    lede: 'A custom one-page website costs NZ$1,725 including GST — NZ$1,500 plus GST. That figure buys a site built around your business, not a template left for you to fill in. Everything below is optional and agreed in writing before work starts.',
     sections: [
       {
-        heading: 'What is included',
+        heading: 'The base price',
         body: [
           'You get a one-page site written for your business, structured so Google and assistants can read it, built mobile-first and kept fast. Hosting and HTTPS sit inside the price.',
           'We confirm exactly what the page will hold in writing before I begin. If something you want falls outside that scope, I will say so in the same message.',
         ],
-        bullets: ['A custom one-page site', 'Structure for search and assistants', 'Mobile-first build, fast loading'],
+        bullets: ['A custom one-page site', 'Structure for search and assistants', 'Mobile-first build, fast loading', 'Hosting and HTTPS included'],
+      },
+      {
+        heading: 'Optional extras',
+        body: [
+          'Everything here is agreed in writing before work starts. Nothing is added to the bill without your approval.',
+        ],
+        bullets: [
+          'Extra page (about, gallery, menu) — NZ$500 each',
+          'Online booking or payments — from NZ$1,500 extra',
+          'Second language on the same page — from NZ$400',
+          'Logo and brand kit — from NZ$800',
+        ],
       },
       {
         heading: 'After the preview',
@@ -85,14 +97,14 @@ export const infoPages: Record<InfoPageKey, InfoPage> = {
         heading: 'Start here',
         body: [
           'Send your business name and a link to your current website or social page on WhatsApp. I will reply personally with a few questions and a free preview of what the page could look like.',
-          'No sales call, no middle person. The figure above is the one we work from, whether you are in New Zealand or France.',
+          'No sales call, no middle person. The same figures apply whether you are in New Zealand or France.',
         ],
       },
     ],
     cta: { label: 'Ask for a free preview', href: previewHref },
     meta: {
-      title: 'Website Prices — NZ$1,725 Incl. GST, You See the Site First',
-      description: 'One clear price for a custom one-page website: NZ$1,725 incl. GST. See the finished site before you pay, own it from day one. Optional upkeep NZ$50–100 a month.',
+      title: 'Website Prices — NZ$1,725 Incl. GST, Options If You Need Them',
+      description: 'Clear prices for a custom one-page website: NZ$1,725 incl. GST base price, optional extras from NZ$400, upkeep NZ$50–100/month. See the finished site before you pay.',
     },
   },
   'cafes-restaurants': {
