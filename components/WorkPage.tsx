@@ -96,6 +96,7 @@ export function WorkPage(): JSX.Element {
                 key={project.index}
                 className={[
                   styles.scene,
+                  styles.sceneIn,
                   reverse ? styles.sceneReverse : '',
                   textOnly ? styles.sceneText : '',
                 ]

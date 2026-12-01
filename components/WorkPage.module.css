@@ -312,6 +312,17 @@
   }
 }
 
+@keyframes sceneIn {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 @keyframes kineticShift {
   from { transform: translateX(-4%); }
   to { transform: translateX(4%); }
@@ -367,6 +378,15 @@
     animation-range: entry 0% cover 45%;
   }
 
+  .sceneIn {
+    animation-name: sceneIn;
+    animation-duration: var(--dur-reveal-local);
+    animation-timing-function: var(--ease-local);
+    animation-fill-mode: none;
+    animation-timeline: view();
+    animation-range: entry 0% cover 25%;
+  }
+
   .kineticIndex {
     animation-name: kineticShift;
     animation-duration: var(--dur-reveal-local);
@@ -399,6 +419,7 @@
 @media (prefers-reduced-motion: reduce) {
   .heroWord,
   .reveal,
+  .sceneIn,
   .mediaImage,
   .kineticIndex,
   .marqueeTrack,

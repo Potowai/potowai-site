@@ -76,7 +76,7 @@ export const content: SiteContent = {
   work: {
     eyebrow: '01 / Work',
     title: 'The work',
-    intro: 'Ten builds, one habit: work out what a visitor needs, then take away everything that slows them down.',
+    intro: 'Eleven builds, one habit: work out what a visitor needs, then take away everything that slows them down.',
     projects: [
       {
         index: '01',
@@ -237,6 +237,22 @@ export const content: SiteContent = {
         href: 'https://atelier-fiolleau.vercel.app',
         hrefLabel: 'Visit the site',
         facts: ['5 pages', '4-step process', 'Guides', 'Client reviews', 'SEO from day one'],
+      },
+      {
+        index: '11',
+        title: 'Manuela Edom',
+        tag: 'Client · Web design · Nantes',
+        summary: 'A calm five-language site: the approach, reasons to consult, sessions and fees, a FAQ and one clear way to book.',
+        body: [
+          'A psychomotricienne in Nantes needed to be findable by people looking for help — often on a phone, sometimes in another language.',
+          'I built the site in French, English, Spanish, Romanian and Arabic. The section order stays the same in every version, so the content does the work rather than the navigation.',
+          'The site stays readable in all five languages and gives visitors one direct route to booking.',
+        ],
+        image: '/images/manuela-edom.webp',
+        imageAlt: 'Homepage of the Manuela Edom psychomotricienne website in Nantes',
+        href: 'https://psychomotriciennenantes.fr/',
+        hrefLabel: 'Visit psychomotriciennenantes.fr',
+        facts: ['5 languages: FR · EN · ES · RO · AR', 'FAQ and booking', 'Nantes, France'],
       },
     ],
     cta: 'Tell me what you need',
