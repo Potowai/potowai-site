@@ -105,7 +105,6 @@ export function Site(): JSX.Element {
 
               <div className={styles.heroAside}>
                 <p className={styles.note}>{c.hero.note}</p>
-                <p className={`${styles.label} ${styles.price}`}>{c.hero.price}</p>
               </div>
             </div>
           </div>
