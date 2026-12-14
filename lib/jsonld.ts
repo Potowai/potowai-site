@@ -15,7 +15,7 @@ export function buildJsonLd(): Record<string, unknown> {
 
   const personDescription = 'Independent web developer, French, based in Nantes and currently on a working holiday in New Zealand. Direct contact, no agency. He spent five years repairing computers in Nantes, where he received 36 five-star Google reviews for that repair work, not for web design.';
 
-  const serviceDescription = 'Custom one-page websites for cafés, motels, holiday parks and makers in New Zealand and France. Clear structure for Google and AI assistants, mobile-first, fast, hosting and HTTPS included, light maintenance available. Maintenance NZ$50–100/month. One site was published in five languages (FR, EN, ES, RO, AR).';
+  const serviceDescription = 'Custom one-page websites for cafés, motels, holiday parks and makers in New Zealand and France. Clear structure for Google and AI assistants, mobile-first, fast, hosting NZ$50/month, hosting plus small monthly updates NZ$100/month. One site was published in five languages (FR, EN, ES, RO, AR).';
 
   const person = {
     '@type': 'Person',
@@ -114,7 +114,7 @@ const INFO_PAGES: Record<InfoPageSlug, PageDefinition> = {
     path: 'pricing/',
     name: 'Pricing — custom one-page websites',
     description:
-      'Custom one-page websites from NZ$1,725 incl. GST (NZ$1,500 + GST). Scope and price confirmed in writing before work starts. You see the finished site before you pay. Light maintenance NZ$50–100/month.',
+      'Simple packs, no agency prices. One-page website from NZ$800, extra features NZ$100 each, hosting NZ$50 a month, hosting plus small monthly updates NZ$100 a month. Built before you pay. Your domain stays in your name.',
   },
   'cafes-restaurants': {
     path: 'cafes-restaurants/',
@@ -179,7 +179,7 @@ const VERTICAL_FAQS: Partial<Record<InfoPageSlug, { q: string; a: string }[]>> =
     },
     {
       q: 'What does it cost and who owns it?',
-      a: 'A one-page site starts at NZ$1,725 incl. GST, with light maintenance available at NZ$50–100/month. You own the code, domain, hosting and passwords from day one.',
+      a: 'A one-page website starts from NZ$800, extra features are NZ$100 each, hosting is NZ$50 a month or NZ$100 with small monthly updates. You own the code, domain, hosting and passwords from day one.',
     },
   ],
 };
@@ -222,13 +222,13 @@ export function buildInfoPageJsonLd(slug: string): Record<string, unknown> {
       name: 'Custom one-page website',
       description: page.description,
       url: pageUrl,
-      price: '1725',
+      price: '800',
       priceCurrency: 'NZD',
       priceSpecification: {
         '@type': 'PriceSpecification',
-        price: '1725',
+        price: '800',
         priceCurrency: 'NZD',
-        valueAddedTaxIncluded: true,
+        valueAddedTaxIncluded: false,
       },
     };
     const offerCatalog = {

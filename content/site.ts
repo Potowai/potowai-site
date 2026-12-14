@@ -40,7 +40,7 @@ export const content: SiteContent = {
     note: 'You deal with me directly — no agency. Based in Nantes, currently travelling New Zealand by campervan.',
     cta: 'Get a free preview',
     ctaSecondary: 'See the work',
-    price: 'From NZ$1,725 incl. GST',
+    price: 'From NZ$800',
   },
   figures: [
     { value: '5', label: 'years repairing computers before I built websites' },
@@ -315,7 +315,7 @@ export const content: SiteContent = {
     items: [
       {
         q: 'What is included?',
-        a: 'A custom one-page site, structured for Google and assistants, mobile-first and fast. Hosting and HTTPS are included; light maintenance is NZ$50–100/month. We confirm the exact scope and price in writing.',
+        a: 'A custom one-page site, structured for Google and assistants, mobile-first and fast. Hosting is NZ$50 a month, or NZ$100 with small monthly updates. We confirm the exact scope and price in writing.',
       },
       {
         q: 'How long will it take?',

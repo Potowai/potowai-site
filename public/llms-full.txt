@@ -19,9 +19,9 @@ This file is the machine-readable, expanded version of https://potowai.tech/llms
 
 - Custom one-page showcase websites for local businesses: cafés, restaurants, motels, holiday parks, trades and other local services, in New Zealand and France.
 - Built for clarity: clear structure for search engines and AI assistants, mobile-first, fast, with visible opening hours and a direct contact path.
-- Hosting and HTTPS included in the project.
+- Hosting NZ$50/month, hosting plus small monthly updates NZ$100/month.
 - Light maintenance is available at NZ$50–100/month.
-- Price: from NZ$1,725 incl. GST (NZ$1,500 + GST), in New Zealand dollars (NZD).
+- Price: from NZ$800, extra features NZ$100 each, in New Zealand dollars (NZD).
 - Scope, pages, features and price are confirmed in writing before any work starts.
 - The finished site is shown before payment. If the result is not right, the client pays nothing.
 - Ownership from day one: code, domain, hosting and passwords belong to the client. No exit fee and no lock-in.
@@ -55,7 +55,7 @@ This file is the machine-readable, expanded version of https://potowai.tech/llms
 - https://potowai.tech/ — Home: the offer, the approach, proof, FAQ and contact details for custom one-page websites.
 - https://potowai.tech/work/ — Work: three projects, each described by what was built and why.
 - https://potowai.tech/about/ — About: who Alexis Fiolleau is, where he is based and why he builds sites directly.
-- https://potowai.tech/pricing/ — Pricing: NZ$1,725 incl. GST for a one-page site, optional NZ$50–100/month maintenance, and what is included.
+- https://potowai.tech/pricing/ — Pricing: from NZ$800 for a one-page site, extra features NZ$100 each, hosting NZ$50/month or NZ$100/month with small monthly updates, and what is included.
 - https://potowai.tech/faq/ — FAQ: seven plain answers about price, timeline, preparation, domain ownership, location, clients in France and ranking claims.
 - https://potowai.tech/cafes-restaurants/ — Cafés and restaurants: menu, hours and map in the first screen with one tap to call.
 - https://potowai.tech/motels-holiday-parks/ — Motels and holiday parks: dates, rates and a direct booking path without a commission page.
@@ -73,7 +73,7 @@ This file is the machine-readable, expanded version of https://potowai.tech/llms
 
 ## FAQ (verbatim summary)
 
-- What is included in NZ$1,725? A custom one-page site structured for Google and assistants, mobile-first and fast, with hosting and HTTPS; light maintenance is NZ$50–100/month; exact scope confirmed in writing.
+- What is included from NZ$800? A custom one-page site structured for Google and assistants, mobile-first and fast, with hosting and HTTPS; light maintenance is NZ$50–100/month; exact scope confirmed in writing.
 - How long will it take? It depends on the pages and the material already available; a realistic timeline is given once scope is agreed in writing.
 - What should I prepare? Text, photos and opening hours if available; anything else needed will be flagged.
 - Who owns the domain? The client does; the domain and site stay in the client's name.

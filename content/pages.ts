@@ -35,7 +35,7 @@ export const infoPages: Record<InfoPageKey, InfoPage> = {
         heading: 'What I make',
         body: [
           'The sites I build are one page, made for one business. Structure comes first, so Google and assistants can read the name, the offer, the hours and the contact details.',
-          'Mobile comes first and pages load quickly; hosting and HTTPS are included. I also work in several languages: the Manuela Edom site in Nantes runs in French, English, Spanish, Romanian and Arabic.',
+          'Mobile comes first and pages load quickly; hosting is NZ$50 a month. I also work in several languages: the Manuela Edom site in Nantes runs in French, English, Spanish, Romanian and Arabic.',
         ],
         bullets: ['Atelier Fiolleau — five-page web-design site', 'A phone-first tool for Vinted and Le Bon Coin listings'],
       },
@@ -54,57 +54,52 @@ export const infoPages: Record<InfoPageKey, InfoPage> = {
     },
   },
   pricing: {
-    eyebrow: 'Pricing · clear figures',
-    title: 'One price for the site,',
-    titleAccent: 'options if you need them.',
-    lede: 'A custom one-page website costs NZ$1,725 including GST — NZ$1,500 plus GST. That figure buys a site built around your business, not a template left for you to fill in. Everything below is optional and agreed in writing before work starts.',
+    eyebrow: 'Pricing',
+    title: 'Simple packs,',
+    titleAccent: 'no agency prices.',
+    lede: 'One-page website: from NZ$800. Built before you pay. I show you the finished draft first, you only pay if you like it.',
     sections: [
       {
-        heading: 'The base price',
+        heading: 'One-page website: from NZ$800',
         body: [
-          'You get a one-page site written for your business, structured so Google and assistants can read it, built mobile-first and kept fast. Hosting and HTTPS sit inside the price.',
-          'We confirm exactly what the page will hold in writing before I begin. If something you want falls outside that scope, I will say so in the same message.',
+          'Built before you pay. I show you the finished draft first, you only pay if you like it. Custom responsive design, basic SEO, your services or rooms, prices, photos and a clear contact button.',
         ],
-        bullets: ['A custom one-page site', 'Structure for search and assistants', 'Mobile-first build, fast loading', 'Hosting and HTTPS included'],
       },
       {
-        heading: 'Optional extras',
+        heading: 'Extra features: NZ$100 each',
         body: [
-          'Everything here is agreed in writing before work starts. Nothing is added to the bill without your approval.',
+          'Add only what you need. Each extra feature is NZ$100, agreed in writing before work starts.',
         ],
         bullets: [
-          'Extra page (about, gallery, menu) — NZ$500 each',
-          'Online booking or payments — from NZ$1,500 extra',
-          'Second language on the same page — from NZ$400',
-          'Logo and brand kit — from NZ$800',
+          'WhatsApp button',
+          'Contact form',
+          'Online booking link',
+          'Photo gallery',
+          'Online menu',
+          'Google reviews section',
+          'Extra page',
+          'Extra language',
+          'Simple blog',
+          'Google Maps',
         ],
       },
       {
-        heading: 'After the preview',
+        heading: 'Hosting',
         body: [
-          'I build the site, then show it to you. Nothing is invoiced before that moment. Read it on your phone, ask for changes and decide from a finished page rather than a promise.',
-          'If the result is not right for you, you pay nothing and we stop there. If it is right, you pay once you are satisfied with what you have seen.',
+          'Hosting: NZ$50 a month. Hosting plus small monthly updates: NZ$100 a month. Your domain stays in your name.',
         ],
       },
       {
-        heading: 'Monthly costs',
+        heading: 'Something bigger?',
         body: [
-          'Light maintenance is NZ$50–100 a month: small updates, checks and help when something needs a fix. You choose whether to take it. There is no compulsory subscription and no charge for leaving.',
-          'Domains, hosting, passwords and code are in your name from day one. No exit fee, no lock-in — the site belongs to your business, not to me.',
-        ],
-      },
-      {
-        heading: 'Start here',
-        body: [
-          'Send your business name and a link to your current website or social page on WhatsApp. I will reply personally with a few questions and a free preview of what the page could look like.',
-          'No sales call, no middle person. The same figures apply whether you are in New Zealand or France.',
+          'Need a simple online shop or something bigger? Ask me, I will quote it separately.',
         ],
       },
     ],
     cta: { label: 'Ask for a free preview', href: previewHref },
     meta: {
-      title: 'Website Prices — NZ$1,725 Incl. GST, Options If You Need Them',
-      description: 'Clear prices for a custom one-page website: NZ$1,725 incl. GST base price, optional extras from NZ$400, upkeep NZ$50–100/month. See the finished site before you pay.',
+      title: 'Pricing — One-Page Website From NZ$800, Features NZ$100 Each',
+      description: 'Simple packs, no agency prices. One-page website from NZ$800, extra features NZ$100 each, hosting NZ$50 a month. Built before you pay, domain stays in your name.',
     },
   },
   'cafes-restaurants': {
@@ -222,15 +217,15 @@ export const infoPages: Record<InfoPageKey, InfoPage> = {
       {
         heading: 'How we start',
         body: [
-          'The price is NZ$1,725 including GST, with the scope agreed in writing first. You see the finished page before any invoice; if it does not fit, you pay nothing.',
-          'The site is yours from day one — code, domain, hosting and passwords. Hosting and HTTPS are included, and light maintenance is NZ$50–100 a month if you choose it.',
+          'One-page websites start from NZ$800, with the scope agreed in writing first. You see the finished page before any invoice; if it does not fit, you pay nothing.',
+          'The site is yours from day one — code, domain, hosting and passwords. Hosting is NZ$50 a month, or NZ$100 with small monthly updates.',
         ],
       },
     ],
     cta: { label: 'Ask for a preview', href: previewHref },
     meta: {
       title: 'Trades & Services Websites — What You Do, Where You Work',
-      description: 'One-page sites for local trades in NZ and France: services, area, hours and click-to-call. NZ$1,725 incl. GST. See a free preview before you pay anything.',
+      description: 'One-page sites for local trades in NZ and France: services, area, hours and click-to-call. From NZ$800. See a free preview before you pay anything.',
     },
   },
 };
