@@ -26,9 +26,9 @@ Custom one-page websites for local businesses: cafés, restaurants, motels, holi
 
 ## Price and terms
 
-- One-page website: from NZ$1,725 incl. GST (NZ$1,500 + GST), currency NZD.
+- One-page website: from NZ$800, extra features NZ$100 each, currency NZD.
 - Light maintenance: NZ$50–100/month, optional.
-- Hosting and HTTPS included in the project.
+- Hosting NZ$50/month, hosting plus small monthly updates NZ$100/month.
 - Scope, pages, features and price are agreed in writing before work starts.
 - The finished site is shown before payment. If it is not right, the client pays nothing.
 - The client owns the code, domain, hosting and passwords from day one. No exit fee, no lock-in; the domain stays in the client's name.
@@ -53,9 +53,9 @@ Read more: [Work](../work/)
 
 ## FAQ
 
-### What is included in NZ$1,725?
+### What is included from NZ$800?
 
-A custom one-page site, structured for Google and assistants, mobile-first and fast, with hosting and HTTPS included. Light maintenance is NZ$50–100/month. The exact scope is confirmed in writing.
+A custom one-page site, structured for Google and assistants, mobile-first and fast, hosting is NZ$50 a month, or NZ$100 with small monthly updates. The exact scope is confirmed in writing.
 
 ### How long will it take?
 
@@ -112,6 +112,6 @@ No guarantee of Google ranking or AI citation. The illustrative answer demo on t
 
 - Name: Alexis Fiolleau — websites for local business
 - Canonical URL: https://potowai.tech/
-- Description: Custom one-page websites for cafés, motels, holiday parks and makers in New Zealand and France. Built before you pay. From NZ$1,725 incl. GST.
+- Description: Custom one-page websites for cafés, motels, holiday parks and makers in New Zealand and France. Built before you pay. From NZ$800, extra features NZ$100 each.
 - Attribution: Alexis Fiolleau, https://potowai.tech/
 - Machine-readable facts: https://potowai.tech/llms-full.txt
