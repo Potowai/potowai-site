@@ -44,6 +44,11 @@ export const metadata: Metadata = {
 export default function EnglishRootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" className={newsreader.variable}>
+      <head>
+        <meta httpEquiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+        <meta httpEquiv="Pragma" content="no-cache" />
+        <meta httpEquiv="Expires" content="0" />
+      </head>
       <body>{children}</body>
     </html>
   );
