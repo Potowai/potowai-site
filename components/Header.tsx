@@ -1,4 +1,6 @@
-import type { JSX } from 'react';
+'use client';
+
+import { useEffect, useState, type JSX } from 'react';
 import Link from 'next/link';
 
 import { content } from '@/content/site';
@@ -16,6 +18,17 @@ const links = [
 ] as const;
 
 export function Header({ active = 'home' }: { active?: 'home' | 'work' }): JSX.Element {
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  useEffect(() => {
+    if (!menuOpen) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setMenuOpen(false);
+    };
+    document.addEventListener('keydown', onKeyDown);
+    return () => document.removeEventListener('keydown', onKeyDown);
+  }, [menuOpen]);
+
   return (
     <>
       <a className={styles.skip} href="#main">Skip to content</a>
@@ -43,7 +56,40 @@ export function Header({ active = 'home' }: { active?: 'home' | 'work' }): JSX.E
               {content.nav.cta}
             </Link>
           </div>
+
+          <button
+            type="button"
+            className={styles.burger}
+            aria-expanded={menuOpen}
+            aria-controls="mobile-menu"
+            aria-label={menuOpen ? 'Close menu' : 'Open menu'}
+            onClick={() => setMenuOpen((open) => !open)}
+          >
+            <span className={styles.burgerBar} aria-hidden="true" />
+            <span className={styles.burgerBar} aria-hidden="true" />
+            <span className={styles.burgerBar} aria-hidden="true" />
+          </button>
         </div>
+
+        <nav
+          id="mobile-menu"
+          className={menuOpen ? `${styles.mobilePanel} ${styles.mobilePanelOpen}` : styles.mobilePanel}
+          aria-label="Mobile navigation"
+          hidden={!menuOpen}
+        >
+          {links.map((link) => (
+            <Link
+              key={link.key}
+              className={styles.mobileLink}
+              href={link.href}
+              aria-label={link.key === 'faq' ? 'FAQ on this page' : undefined}
+              aria-current={active === link.key ? 'page' : undefined}
+              onClick={() => setMenuOpen(false)}
+            >
+              {link.label}
+            </Link>
+          ))}
+        </nav>
       </header>
     </>
   );

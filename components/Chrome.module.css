@@ -131,6 +131,15 @@
   background: var(--accent-deep);
 }
 
+/* Burger + mobile panel: mobile only, desktop nav above is unchanged. */
+.burger {
+  display: none;
+}
+
+.mobilePanel {
+  display: none;
+}
+
 .footer {
   border-top: var(--rule-width, 1px) solid var(--rule);
   padding-block: 32px;
@@ -188,49 +197,98 @@
   text-decoration-color: var(--accent);
 }
 
-/* Mobile: two clean rows — identity + CTA, then a scrollable nav strip.
-   No wrapping of individual words, no hamburger, no JS. */
+/* Mobile: brand + burger button, full menu in a dropdown panel.
+   No hidden scrollable strip. */
 @media (max-width: 760px) {
   .inner {
     min-height: 64px;
-    flex-wrap: wrap;
-    gap: 8px 16px;
-    padding-top: 8px;
+    flex-wrap: nowrap;
+    gap: 16px;
   }
 
   .brand {
-    order: 1;
     flex: 1 1 auto;
   }
 
+  .nav,
   .actions {
-    order: 2;
-    flex: 0 0 auto;
-  }
-
-  .nav {
-    order: 3;
-    width: 100%;
-    gap: 8px;
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    overscroll-behavior-x: contain;
-    scrollbar-width: none;
-    -webkit-overflow-scrolling: touch;
-    padding-bottom: 4px;
-  }
-
-  .nav::-webkit-scrollbar {
     display: none;
   }
 
-  .navLink {
-    /* Largeur naturelle : jamais de compression, donc jamais de chevauchement.
-       Le débordement est géré par le scroll horizontal du conteneur. */
+  .burger {
     flex: 0 0 auto;
-    white-space: nowrap;
-    padding: 0 12px;
-    font-size: 0.75rem;
+    width: 48px;
+    height: 48px;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 0;
+    background: none;
+    border: 1px solid var(--rule);
+    cursor: pointer;
+  }
+
+  .burger:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .burgerBar {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background: var(--ink);
+    transition: transform var(--dur-hover, 180ms) var(--ease, cubic-bezier(0.16, 1, 0.3, 1)),
+      opacity var(--dur-hover, 180ms) var(--ease, cubic-bezier(0.16, 1, 0.3, 1));
+  }
+
+  .burger[aria-expanded='true'] .burgerBar:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+
+  .burger[aria-expanded='true'] .burgerBar:nth-child(2) {
+    opacity: 0;
+  }
+
+  .burger[aria-expanded='true'] .burgerBar:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+  }
+
+  .mobilePanel {
+    display: none;
+    border-top: 1px solid var(--rule);
+    background: var(--paper);
+    padding: 8px var(--gutter) 16px;
+  }
+
+  .mobilePanelOpen {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .mobileLink {
+    display: flex;
+    align-items: center;
+    min-height: 52px;
+    padding: 0 4px;
+    color: var(--ink);
+    font-size: 1rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .mobileLink:last-child {
+    border-bottom: none;
+  }
+
+  .mobileLink:hover,
+  .mobileLink:focus-visible,
+  .mobileLink[aria-current='page'] {
+    color: var(--accent-deep);
   }
 
   .footerInner {
