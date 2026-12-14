@@ -100,6 +100,9 @@ export function Site(): JSX.Element {
                   <Link className={styles.btnSecondary} href="/work/">
                     {c.hero.ctaSecondary}
                   </Link>
+                  <Link className={styles.btnSecondary} href="/pricing/">
+                    Pricing
+                  </Link>
                 </div>
               </div>
 
@@ -191,25 +194,6 @@ export function Site(): JSX.Element {
           </div>
         </section>
 
-        <section
-          id="pricing"
-          className={`${styles.section} ${styles.padRegular} ${styles.withHead} ${styles.reveal}`}
-        >
-          <div className={styles.container}>
-            <div className={styles.sectionHead}>
-              <p className={styles.eyebrow}>Pricing</p>
-              <h2 className={styles.h2}>Simple packs, no agency prices</h2>
-              <p className={styles.intro}>
-                One-page website from NZ$800, built before you pay. Extra
-                features NZ$100 each. Hosting NZ$50 a month, or NZ$100 with
-                small monthly updates. Your domain stays in your name.
-              </p>
-            </div>
-            <p className={styles.note}>
-              <Link href="/pricing/">See the full pricing</Link>
-            </p>
-          </div>
-        </section>
 
         <section
           id="proof"

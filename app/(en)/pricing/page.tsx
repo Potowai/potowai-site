@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { infoPages } from '@/content/pages';
-import { InfoPageView } from '@/components/InfoPageView';
+import { PricingPageView } from '@/components/PricingPageView';
 
 const slug = 'pricing';
 
@@ -27,5 +27,5 @@ export const metadata: Metadata = {
 };
 
 export default function PricingPage() {
-  return <InfoPageView slug={slug} />;
+  return <PricingPageView />;
 }
