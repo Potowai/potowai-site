@@ -6,11 +6,11 @@ import styles from './Chrome.module.css';
 
 const links = [
   { label: content.nav.work, href: '/work/', key: 'work' },
+  { label: 'Pricing', href: '/pricing/', key: 'pricing' },
   { label: content.nav.approach, href: '/#approach', key: 'approach' },
   { label: content.nav.proof, href: '/#proof', key: 'proof' },
   { label: content.nav.faq, href: '/#faq', key: 'faq' },
   { label: content.nav.contact, href: '/#contact', key: 'contact' },
-  { label: 'Pricing', href: '/pricing/', key: 'pricing' },
   { label: 'Blog', href: '/blog/', key: 'blog' },
   { label: 'About', href: '/about/', key: 'about' },
 ] as const;
