@@ -43,7 +43,7 @@ This site is published in English only.
 ## Contact
 
 - WhatsApp: +64 27 345 3686 — https://wa.me/64273453686
-- Email: alexis.fiolleau.nz@gmail.com
+- Email: alexis@potowai.tech
 - LinkedIn: https://linkedin.com/in/alexis-fiolleau
 
 No one can honestly guarantee a Google ranking or an AI citation. The work focuses on clear structure, Schema.org data, fast mobile pages, visible opening hours and a direct contact path.

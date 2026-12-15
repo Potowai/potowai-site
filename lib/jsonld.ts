@@ -26,7 +26,7 @@ export function buildJsonLd(): Record<string, unknown> {
     jobTitle: 'Independent web developer',
     nationality: { '@type': 'Country', name: 'France' },
     address: { '@type': 'PostalAddress', addressLocality: 'Nantes', addressCountry: 'FR' },
-    email: 'alexis.fiolleau.nz@gmail.com',
+    email: 'alexis@potowai.tech',
     telephone: '+64273453686',
     sameAs: ['https://linkedin.com/in/alexis-fiolleau', 'https://atelier-fiolleau.fr/'],
   };
@@ -42,7 +42,7 @@ export function buildJsonLd(): Record<string, unknown> {
       { '@type': 'Country', name: 'France' },
       { '@type': 'Country', name: 'New Zealand' },
     ],
-    email: 'alexis.fiolleau.nz@gmail.com',
+    email: 'alexis@potowai.tech',
     telephone: '+64273453686',
   };
 

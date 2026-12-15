@@ -43,7 +43,7 @@ export const infoPages: Record<InfoPageKey, InfoPage> = {
         heading: 'How I work',
         body: [
           'We agree the scope in writing before I start. Then I build the site and show it to you. If it is not what you wanted, you pay nothing; payment comes after you are happy with what you see.',
-          'The code, domain, hosting and passwords are yours from day one, with no exit fee and no lock-in. Reach me on WhatsApp at +64 27 345 3686 or at alexis.fiolleau.nz@gmail.com.',
+          'The code, domain, hosting and passwords are yours from day one, with no exit fee and no lock-in. Reach me on WhatsApp at +64 27 345 3686 or at alexis@potowai.tech.',
         ],
       },
     ],

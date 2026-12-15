@@ -143,8 +143,8 @@ export function PricingPageView(): JSX.Element {
                 >
                   WhatsApp +64 27 345 3686
                 </a>
-                <a className={siteStyles.btnSecondary} href="mailto:alexis.fiolleau.nz@gmail.com">
-                  alexis.fiolleau.nz@gmail.com
+                <a className={siteStyles.btnSecondary} href="mailto:alexis@potowai.tech">
+                  alexis@potowai.tech
                 </a>
               </div>
             </div>

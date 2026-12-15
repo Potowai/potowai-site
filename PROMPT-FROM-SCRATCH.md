@@ -67,7 +67,7 @@ forme est à réécrire** — textes, titres, structure, ton.
 - **Honnêteté :** aucune garantie de classement Google ni de citation par une IA.
   Le travail porte sur les fondations techniques : structure claire, données
   Schema.org, pages mobile rapides, horaires visibles, chemin de contact direct.
-- **Contact :** WhatsApp **+64 27 345 3686**, email **alexis.fiolleau.nz@gmail.com**,
+- **Contact :** WhatsApp **+64 27 345 3686**, email **alexis@potowai.tech**,
   LinkedIn `linkedin.com/in/alexis-fiolleau`, ancienne activité
   `atelier-fiolleau.fr`, avis Google `https://share.google/6mTKR8mZiR7SISvaP`.
 - **Livrables attendus :** page EN et page FR symétriques (mêmes sections, mêmes

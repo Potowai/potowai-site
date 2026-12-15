@@ -351,7 +351,7 @@ export const content: SiteContent = {
     cta: 'Message me now',
     channels: [
       { label: 'WhatsApp', value: '+64 27 345 3686', href: 'https://wa.me/64273453686' },
-      { label: 'Email', value: 'alexis.fiolleau.nz@gmail.com', href: 'mailto:alexis.fiolleau.nz@gmail.com' },
+      { label: 'Email', value: 'alexis@potowai.tech', href: 'mailto:alexis@potowai.tech' },
       { label: 'LinkedIn', value: 'linkedin.com/in/alexis-fiolleau', href: 'https://linkedin.com/in/alexis-fiolleau' },
       { label: 'Earlier activity', value: 'atelier-fiolleau.fr', href: 'https://atelier-fiolleau.fr/' },
     ],
