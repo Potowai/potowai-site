@@ -86,7 +86,7 @@ Read more: [FAQ](../faq/)
 ## Contact
 
 - WhatsApp: +64 27 345 3686 — https://wa.me/64273453686
-- Email: fiolleaua@gmail.com
+- Email: alexis.fiolleau.nz@gmail.com
 - LinkedIn: https://linkedin.com/in/alexis-fiolleau
 - Earlier activity: https://atelier-fiolleau.fr/
 
