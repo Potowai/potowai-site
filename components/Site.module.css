@@ -12,8 +12,8 @@
   --fs-section-local: var(--fs-section, clamp(2rem, 1.6rem + 2vw, 3.5rem));
   --fs-subtitle-local: var(--fs-subtitle, 1.5rem);
   --fs-body-local: var(--fs-body, 1.125rem);
-  --fs-label-local: var(--fs-label, 0.8125rem);
-  --fs-caption-local: var(--fs-caption, 0.8125rem);
+  --fs-label-local: var(--fs-label, 0.875rem);
+  --fs-caption-local: var(--fs-caption, 0.875rem);
   --gutter-local: var(--gutter, 1.5rem);
   --dur-hover-local: var(--dur-hover, 180ms);
   --dur-feedback-local: var(--dur-feedback, 100ms);
@@ -218,6 +218,7 @@
 .caption {
   margin: var(--space-3) 0 0;
   font-size: var(--fs-caption-local);
+  font-weight: 500;
   line-height: var(--lh-label, 1.4);
   color: var(--ink-faint);
 }
@@ -231,6 +232,8 @@
   font-size: var(--fs-body-local);
   text-align: center;
   text-decoration: none;
+  white-space: nowrap;
+  flex: none;
 }
 
 .btnPrimary {
@@ -290,7 +293,18 @@
 /* The only italic outside the pull quotes. */
 .accentWord {
   font-style: italic;
-  color: var(--accent);
+  color: var(--accent-deep);
+  padding-inline: 0.1em;
+  margin-inline: -0.1em;
+  background: linear-gradient(
+    to top,
+    transparent 0%,
+    var(--highlight) 6%,
+    var(--highlight) 34%,
+    transparent 52%
+  );
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 
 .heroDetail {
@@ -351,7 +365,13 @@
    -------------------------------------------------------------------------- */
 
 .figuresBand {
-  background: var(--sunken);
+  background: linear-gradient(
+    to bottom,
+    var(--paper) 0%,
+    var(--sunken) 18%,
+    var(--sunken) 82%,
+    var(--paper) 100%
+  );
 }
 
 .figureList {
@@ -375,6 +395,7 @@
 }
 
 .figureValue {
+  font-variant-numeric: tabular-nums slashed-zero;
   font-size: var(--fs-hero-local);
   font-weight: 400;
   line-height: var(--lh-hero, 0.96);
@@ -384,6 +405,7 @@
 .figureLabel {
   max-inline-size: 30ch;
   font-size: var(--fs-caption-local);
+  font-weight: 500;
   line-height: var(--lh-label, 1.4);
   /* Sur le fond --sunken de la bande, --ink-faint tombe à 4.48:1.
      --ink-soft garde une marge au-dessus de 4.5:1 dans les deux modes. */
@@ -459,6 +481,7 @@
   padding-block: var(--space-2);
   border-bottom: var(--rule-width) solid var(--rule);
   font-size: var(--fs-caption-local);
+  font-weight: 500;
   color: var(--ink-faint);
 }
 
@@ -519,6 +542,7 @@
 }
 
 .stepIndex {
+  font-variant-numeric: tabular-nums slashed-zero;
   font-size: var(--fs-label-local);
   font-weight: 600;
   letter-spacing: 0.16em;
@@ -567,6 +591,7 @@
 .quoteText {
   --quote-size: clamp(1.75rem, 1.4rem + 1.6vw, 3rem);
 
+  position: relative;
   max-inline-size: 30ch;
   margin: 0 0 var(--space-6);
   font-size: var(--quote-size);
@@ -576,12 +601,18 @@
   letter-spacing: var(--track-section, -0.02em);
 }
 
+/* Guillemet suspendu hors du bloc : chaque ligne démarre sur le même bord. */
+.quoteText::before {
+  content: '\201C';
+  position: absolute;
+  inset-inline-start: -0.58em;
+  color: var(--accent);
+}
+
 .quoteMeta {
   display: flex;
   flex-direction: column;
   gap: var(--space-2);
-  padding-top: var(--space-4);
-  border-top: var(--rule-width) solid var(--rule);
 }
 
 .quoteAuthor {
@@ -594,6 +625,7 @@
 .quoteSource {
   max-inline-size: var(--measure, 62ch);
   font-size: var(--fs-caption-local);
+  font-weight: 500;
   line-height: var(--lh-label, 1.4);
   color: var(--ink-faint);
 }
@@ -603,20 +635,19 @@
   color: var(--ink-faint);
   text-decoration: underline;
   text-underline-offset: 0.18em;
-  word-break: break-all;
+  overflow-wrap: anywhere;
 }
 
 .quoteSource a:hover,
 .answerSource a:hover {
-  color: var(--accent, #a84930);
+  color: var(--accent-deep);
 }
 
 .proofNote {
   max-inline-size: var(--measure, 62ch);
   margin: var(--space-9) 0 var(--space-5);
-  padding-top: var(--space-4);
-  border-top: var(--rule-width) solid var(--rule);
   font-size: var(--fs-caption-local);
+  font-weight: 500;
   color: var(--ink-soft);
 }
 
@@ -798,13 +829,11 @@
 @keyframes sectionRevealIn {
   from {
     opacity: 0;
-    transform: translateY(24px);
-    clip-path: inset(0 0 100% 0);
+    transform: translateY(16px);
   }
   to {
     opacity: 1;
     transform: translateY(0);
-    clip-path: inset(0 0 0 0);
   }
 }
 
@@ -834,22 +863,8 @@
     animation-range: entry 0% cover 30%;
   }
 
-  /* Les listes se révèlent en cascade, avec des fenêtres légèrement décalées. */
-  .revealItem {
-    animation-name: sectionRevealIn;
-    animation-duration: var(--dur-reveal-local);
-    animation-timing-function: var(--ease-local);
-    animation-fill-mode: none;
-    animation-timeline: view();
-    animation-range: entry 0% cover 25%;
-  }
-
-  .revealItem:nth-child(2) { animation-range: entry 5% cover 30%; }
-  .revealItem:nth-child(3) { animation-range: entry 10% cover 35%; }
-  .revealItem:nth-child(4) { animation-range: entry 15% cover 40%; }
-  .revealItem:nth-child(5) { animation-range: entry 20% cover 45%; }
-  .revealItem:nth-child(6) { animation-range: entry 25% cover 50%; }
-  .revealItem:nth-child(7) { animation-range: entry 30% cover 55%; }
+  /* Les éléments qui se chevauchent fondent en groupe : la section entière
+     se révèle d'un bloc, sans cascade élément par élément. */
 
   /* Une seule image, un seul mouvement : léger zoom au scroll. */
   .heroImageScroll {
@@ -965,12 +980,11 @@
 }
 
 .measuredItem {
-  font-size: var(--fs-label, 0.8125rem);
+  font-size: var(--fs-label, 0.875rem);
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--ink-soft);
-  border-bottom: var(--rule-width, 1px) solid var(--rule);
-  padding-bottom: var(--space-2);
+  font-weight: 600;
 }
 
 .answerCard {
@@ -999,7 +1013,8 @@
 .answerSource,
 .answerCaveat {
   margin-top: var(--space-4);
-  font-size: var(--fs-caption, 0.8125rem);
+  font-size: var(--fs-caption, 0.875rem);
+  font-weight: 500;
   color: var(--ink-faint);
 }
 
@@ -1026,12 +1041,11 @@
 }
 
 .ownershipItem {
-  font-size: var(--fs-label, 0.8125rem);
+  font-size: var(--fs-label, 0.875rem);
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--accent-deep);
-  border-bottom: var(--rule-width, 1px) solid var(--accent);
-  padding-bottom: var(--space-1);
+  font-weight: 600;
 }
 
 .ownershipNote {

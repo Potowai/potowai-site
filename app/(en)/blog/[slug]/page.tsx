@@ -27,13 +27,13 @@ export async function generateMetadata({
       description: post.metaDescription,
       url: `/blog/${post.slug}/`,
       locale: 'en_NZ',
-      images: ['/og-image.png'],
+      images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Alexis Fiolleau, websites for local business', type: 'image/png' }],
     },
     twitter: {
       card: 'summary_large_image',
       title: post.metaTitle,
       description: post.metaDescription,
-      images: ['/og-image.png'],
+      images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Alexis Fiolleau, websites for local business', type: 'image/png' }],
     },
   };
 }

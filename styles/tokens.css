@@ -24,14 +24,18 @@
   --accent-deep: oklch(0.42 0.12 45); /* #803200 — 8.04:1 sur paper */
   --on-accent: oklch(0.98 0.005 85); /* #faf8f5 — 4.87:1 sur accent */
   --rule-width: 1px; /* filets : passe à 2px en prefers-contrast: more */
+  /* Ombres teintées de la même famille chaude que l'encre (jamais de noir pur). */
+  --shadow-tint: oklch(0.25 0.02 55 / 0.35);
+  --shadow-featured: 0 24px 48px -32px var(--shadow-tint);
+  --highlight: oklch(0.88 0.07 65);
 
   /* ---------- Échelle typographique — une seule famille, un seul rythme ---------- */
   --fs-hero: clamp(3.25rem, 2.4rem + 4.2vw, 6.5rem);
   --fs-section: clamp(2rem, 1.6rem + 2vw, 3.5rem);
   --fs-subtitle: 1.5rem;
   --fs-body: 1.125rem;
-  --fs-label: 0.8125rem;
-  --fs-caption: 0.8125rem;
+  --fs-label: 0.875rem;
+  --fs-caption: 0.875rem;
   --lh-hero: 0.96;
   --lh-section: 1.05;
   --lh-subtitle: 1.2;
@@ -81,6 +85,8 @@
     --accent: oklch(0.78 0.13 55); /* #f7a062 — 8.92:1 sur paper */
     --accent-deep: oklch(0.86 0.11 55); /* #ffbe8a — plus clair que --accent */
     --on-accent: oklch(0.19 0.015 70); /* #18130c — 8.92:1 sur accent */
+    --shadow-tint: oklch(0.1 0.02 55 / 0.55);
+    --highlight: oklch(0.42 0.09 55);
   }
 }
 

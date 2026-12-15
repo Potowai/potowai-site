@@ -30,7 +30,7 @@ export const content: SiteContent = {
     proof: 'Reviews',
     faq: 'FAQ',
     contact: 'Contact',
-    cta: 'Start a project',
+    cta: 'Send your link',
   },
   hero: {
     eyebrow: 'Independent developer · Nantes, France / New Zealand',
@@ -38,7 +38,7 @@ export const content: SiteContent = {
     titleAccent: 'done properly.',
     lede: 'I make one-page websites for local cafés, motels, holiday parks and makers. Clear for Google, easy on a phone, and built before you pay anything.',
     note: 'You deal with me directly — no agency. Based in Nantes, currently travelling New Zealand by campervan.',
-    cta: 'Get a free preview',
+    cta: 'See your free preview',
     ctaSecondary: 'See the work',
     price: 'From NZ$800',
   },
@@ -255,7 +255,7 @@ export const content: SiteContent = {
         facts: ['5 languages: FR · EN · ES · RO · AR', 'FAQ and booking', 'Nantes, France'],
       },
     ],
-    cta: 'Tell me what you need',
+    cta: 'Send me your link',
   },
 
   approach: {
@@ -346,9 +346,9 @@ export const content: SiteContent = {
   contact: {
     eyebrow: '05 / Contact',
     title: 'Say hello',
-    lede: 'Tell me what your business does and where you want to be found. I reply personally, with a few questions and an honest answer about whether I am a good fit.',
+    lede: 'Send me your business link today and tell me where you want to be found. I reply personally, with a few questions and an honest answer about whether I am a good fit.',
     note: 'No agency and no sales call — just a direct conversation. If the site is not right when you see it, you pay nothing.',
-    cta: 'Message me on WhatsApp',
+    cta: 'Message me now',
     channels: [
       { label: 'WhatsApp', value: '+64 27 345 3686', href: 'https://wa.me/64273453686' },
       { label: 'Email', value: 'fiolleaua@gmail.com', href: 'mailto:fiolleaua@gmail.com' },

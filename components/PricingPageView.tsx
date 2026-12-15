@@ -82,9 +82,9 @@ export function PricingPageView(): JSX.Element {
                   href={PREVIEW_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Ask for a free preview on WhatsApp (opens in a new tab)"
+                  aria-label="See your free preview on WhatsApp (opens in a new tab)"
                 >
-                  Ask for a free preview
+                  See your free preview
                 </a>
               </article>
 
@@ -139,7 +139,7 @@ export function PricingPageView(): JSX.Element {
                   href={PREVIEW_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Message me on WhatsApp (opens in a new tab)"
+                  aria-label="Message me now on WhatsApp (opens in a new tab)"
                 >
                   WhatsApp +64 27 345 3686
                 </a>

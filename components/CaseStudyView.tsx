@@ -132,7 +132,7 @@ export function CaseStudyView({ slug }: { slug: string }): JSX.Element {
           <div className={styles.ctaInner}>
             <p className={styles.ctaText}>Want something like this for your business?</p>
             <Link className={siteStyles.btnPrimary} href="/#contact">
-              Get a free preview
+              See your free preview
             </Link>
           </div>
         </section>

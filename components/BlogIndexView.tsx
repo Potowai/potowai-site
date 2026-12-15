@@ -54,7 +54,7 @@ export function BlogIndexView(): JSX.Element {
           <div className={styles.ctaInner}>
             <p className={styles.ctaText}>Want a site like the ones described here?</p>
             <Link className={siteStyles.btnPrimary} href="/#contact">
-              Get a free preview
+              See your free preview
             </Link>
           </div>
         </section>

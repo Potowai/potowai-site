@@ -12,7 +12,8 @@
   background: var(--paper);
   color: var(--ink);
   border: 1px solid var(--rule);
-  font-size: 0.8125rem;
+  font-size: var(--fs-label, 0.875rem);
+  font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   transform: translateY(-200%);
@@ -92,7 +93,8 @@
   min-width: 48px;
   padding: 0 10px;
   color: var(--ink-soft);
-  font-size: 0.8125rem;
+  font-size: var(--fs-label, 0.875rem);
+  font-weight: 600;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   text-decoration: none;
@@ -120,10 +122,13 @@
   padding: 0 20px;
   background: var(--accent);
   color: var(--on-accent);
-  font-size: 0.8125rem;
+  font-size: var(--fs-label, 0.875rem);
+  font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   text-decoration: none;
+  white-space: nowrap;
+  flex: none;
   transition: background-color var(--dur-hover, 180ms) var(--ease, cubic-bezier(0.16, 1, 0.3, 1));
 }
 
@@ -153,7 +158,8 @@
   justify-content: space-between;
   gap: 24px;
   color: var(--ink-faint);
-  font-size: 0.8125rem;
+  font-size: var(--fs-caption, 0.875rem);
+  font-weight: 500;
 }
 
 .footerNav {
@@ -163,14 +169,13 @@
   flex-wrap: wrap;
   gap: 8px var(--space-5);
   padding-top: var(--space-4);
-  border-top: var(--rule-width, 1px) solid var(--rule);
 }
 
 .footerLink {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  font-size: var(--fs-label, 0.8125rem);
+  font-size: var(--fs-label, 0.875rem);
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--ink-faint);
@@ -264,7 +269,7 @@
     position: fixed;
     inset: 0;
     z-index: 60;
-    height: 100dvh;
+    height: 100svh;
     display: flex;
     flex-direction: column;
     overflow-y: auto;
@@ -317,7 +322,7 @@
   .mobileKicker {
     margin: 24px 0 8px;
     color: var(--accent-deep);
-    font-size: var(--fs-label, 0.8125rem);
+    font-size: var(--fs-label, 0.875rem);
     letter-spacing: 0.16em;
     text-transform: uppercase;
   }
@@ -354,8 +359,9 @@
   }
 
   .mobileIndex {
+    font-variant-numeric: tabular-nums slashed-zero;
     color: var(--accent-deep);
-    font-size: var(--fs-label, 0.8125rem);
+    font-size: var(--fs-label, 0.875rem);
     font-weight: 400;
     letter-spacing: 0.12em;
   }
@@ -382,7 +388,7 @@
     margin-top: auto;
     padding-top: 32px;
     color: var(--ink-faint);
-    font-size: var(--fs-caption, 0.8125rem);
+    font-size: var(--fs-caption, 0.875rem);
     letter-spacing: 0.08em;
     text-transform: uppercase;
   }

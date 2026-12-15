@@ -14,7 +14,8 @@
 }
 
 .breadcrumb {
-  font-size: var(--fs-label, 0.8125rem);
+  font-size: var(--fs-label, 0.875rem);
+  font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--ink-faint);
@@ -35,7 +36,7 @@
 
 .breadcrumbSep {
   margin-inline: var(--space-2);
-  color: var(--rule);
+  color: var(--ink-faint);
 }
 
 .title {
@@ -81,11 +82,12 @@
 .featured {
   border-top: 3px solid var(--accent);
   background: var(--surface);
-  box-shadow: 0 24px 48px -32px oklch(0.25 0.02 55 / 0.35);
+  box-shadow: var(--shadow-featured);
 }
 
 .cardLabel {
-  font-size: var(--fs-label, 0.8125rem);
+  font-size: var(--fs-label, 0.875rem);
+  font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--accent-deep);
@@ -100,6 +102,7 @@
 }
 
 .price {
+  font-variant-numeric: tabular-nums slashed-zero;
   font-size: clamp(2.75rem, 2.2rem + 1.6vw, 3.75rem);
   line-height: 1;
   letter-spacing: -0.03em;

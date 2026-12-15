@@ -150,3 +150,25 @@ Easing **unique** : `--ease: cubic-bezier(.16, 1, .3, 1)` (out-expo). Sortie = *
 - Caractères spéciaux unicode fantaisistes, emoji comme icônes, barres de progression décoratives.
 
 **Test final** : « est-ce que ça pourrait être le site de n'importe qui ? » → si oui, recommencer. Un seul langage visuel : A uniquement, sans greffon B ni C.
+
+---
+
+## 7. Polish avant publication (17 règles, appliquées le 2026-12-15)
+
+1. **Moins de lignes d'alignement** : pas de grille de fond, pas de filet redondant ; l'espace sépare avant le trait.
+2. **Meta + image de preview** : chaque page porte title, description, canonical, OpenGraph et Twitter, image 1200×630 avec dimensions et alt.
+3. **24 fps ou plus** : aucun fond flouté ni couche fixe animée ; seules `transform` et `opacity` s'animent.
+4. **Nuances de la même teinte** : toute la palette vit dans la famille chaude 45–85 (OKLCH), aucun noir pur décoratif.
+5. **Boutons sur une ligne** : libellé en `nowrap`, jamais coupé en deux.
+6. **Dégradés adoucis** : arrêts multiples de la même teinte, jamais de transition nette entre deux couleurs.
+7. **Zéro barré** : `slashed-zero` + chiffres tabulaires sur prix, index et chiffres clés.
+8. **Fondus en groupe** : les éléments qui se chevauchent se révèlent ensemble, sans cascade élément par élément.
+9. **Surlignage qui déborde** : le highlight dépasse légèrement le texte des deux côtés.
+10. **Design system d'abord** : tokens uniquement, aucune couleur en dur dans les modules.
+11. **Anneau de focus conservé** : visible au clavier sur tout élément interactif, jamais retiré.
+12. **Rien ne défile latéralement** : `overflow-x: clip` sur html et body, bandes cinétiques clipsées par leur hôte.
+13. **Pas de petit texte fin** : minimum 14px et graisse 500+ pour labels et légendes.
+14. **Urgence dans les mots** : verbes d'action directs (« Send your link », « See your free preview »), sans fausse rareté ni deadline inventée.
+15. **Plein écran en svh** : `100svh` pour les écrans pleins, pas `vh` ni `dvh`.
+16. **Ombres teintées** : l'ombre prend la teinte de l'encre chaude (`--shadow-tint`), jamais du noir neutre.
+17. **Guillemets suspendus** : le guillemet ouvrant vit hors du bloc, chaque ligne de citation démarre sur le même bord.

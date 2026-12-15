@@ -15,8 +15,8 @@
   --fs-section-local: var(--fs-section, clamp(2rem, 1.6rem + 2vw, 3.5rem));
   --fs-subtitle-local: var(--fs-subtitle, 1.5rem);
   --fs-body-local: var(--fs-body, 1.125rem);
-  --fs-label-local: var(--fs-label, 0.8125rem);
-  --fs-caption-local: var(--fs-caption, 0.8125rem);
+  --fs-label-local: var(--fs-label, 0.875rem);
+  --fs-caption-local: var(--fs-caption, 0.875rem);
   --gutter-local: var(--gutter, 1.5rem);
   --dur-hover-local: var(--dur-hover, 180ms);
   --dur-feedback-local: var(--dur-feedback, 100ms);
@@ -115,6 +115,7 @@
 }
 
 .marqueeIndex {
+  font-variant-numeric: tabular-nums slashed-zero;
   font-size: var(--fs-label-local);
   font-weight: 600;
   letter-spacing: 0.16em;
@@ -150,6 +151,7 @@
 }
 
 .metaIndex {
+  font-variant-numeric: tabular-nums slashed-zero;
   display: block;
   margin-bottom: var(--space-3);
   font-size: clamp(4.5rem, 12vw, 8rem);
@@ -199,7 +201,7 @@
 .facts li {
   padding-block: var(--space-2);
   border-bottom: var(--rule-width) solid var(--rule);
-  font-size: var(--fs-caption, 0.8125rem);
+  font-size: var(--fs-caption, 0.875rem);
   line-height: var(--lh-label, 1.4);
   color: var(--ink-faint);
 }
@@ -237,6 +239,7 @@
 }
 
 .kineticIndex {
+  font-variant-numeric: tabular-nums slashed-zero;
   display: block;
   white-space: nowrap;
   font-size: clamp(9rem, 30vw, 26rem);
@@ -291,25 +294,17 @@
 @keyframes blockIn {
   from {
     opacity: 0;
-    transform: translateY(20px);
-    clip-path: inset(0 0 100% 0);
+    transform: translateY(16px);
   }
   to {
     opacity: 1;
     transform: translateY(0);
-    clip-path: inset(0 0 0 0);
   }
 }
 
 @keyframes mediaIn {
-  from {
-    clip-path: inset(0 0 100% 0);
-    transform: scale(1.05);
-  }
-  to {
-    clip-path: inset(0 0 0 0);
-    transform: scale(1);
-  }
+  from { transform: scale(1.03); }
+  to { transform: scale(1); }
 }
 
 @keyframes sceneIn {
@@ -364,10 +359,7 @@
     animation-range: entry 0% cover 30%;
   }
 
-  /* Scroll position itself staggers the body column — no JS delays. */
-  .bodyParagraph:nth-child(2) { animation-range: entry 6% cover 36%; }
-  .bodyParagraph:nth-child(3) { animation-range: entry 12% cover 42%; }
-  .bodyParagraph:nth-child(4) { animation-range: entry 18% cover 48%; }
+  /* Overlapping blocks fade as one group, no per-paragraph stagger. */
 
   .mediaImage {
     animation-name: mediaIn;

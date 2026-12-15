@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     description: 'Notes on one-page websites for local businesses in New Zealand.',
     url: '/blog/',
     locale: 'en_NZ',
-    images: ['/og-image.png'],
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Alexis Fiolleau, websites for local business', type: 'image/png' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Blog — websites for local business',
     description: 'Notes on one-page websites for local businesses in New Zealand.',
-    images: ['/og-image.png'],
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Alexis Fiolleau, websites for local business', type: 'image/png' }],
   },
 };
 

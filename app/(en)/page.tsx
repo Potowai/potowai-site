@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/' },
   openGraph: {
     type: 'website',
-    images: ['/og-image.png'],
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Alexis Fiolleau, websites for local business', type: 'image/png' }],
     siteName: 'Alexis Fiolleau',
     title: content.meta.ogTitle,
     description: content.meta.ogDescription,
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    images: ['/og-image.png'],
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Alexis Fiolleau, websites for local business', type: 'image/png' }],
     title: content.meta.ogTitle,
     description: content.meta.ogDescription,
   },

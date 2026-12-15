@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import localFont from 'next/font/local';
 import '@/styles/tokens.css';
 import '@/styles/globals.css';
@@ -30,7 +30,21 @@ const newsreader = localFont({
 
 /* Valeurs partagées par toutes les routes : les pages surchargent seulement
    title / description / canonical / OpenGraph, pas ces champs. */
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: '#f7f3eb' },
+    { media: '(prefers-color-scheme: dark)', color: '#18130c' },
+  ],
+};
+
 export const metadata: Metadata = {
+  metadataBase: new URL('https://potowai.tech'),
+  applicationName: 'Alexis Fiolleau',
+  authors: [{ name: 'Alexis Fiolleau', url: 'https://potowai.tech' }],
+  creator: 'Alexis Fiolleau',
+  robots: { index: true, follow: true },
   manifest: '/manifest.webmanifest',
   icons: {
     icon: ['/favicon.ico', '/icon.svg'],
@@ -38,7 +52,6 @@ export const metadata: Metadata = {
     apple: '/apple-touch-icon.png',
   },
   appleWebApp: { capable: true, title: 'Alexis Fiolleau' },
-  other: { 'theme-color': '#f7f3eb' },
 };
 
 export default function EnglishRootLayout({ children }: { children: ReactNode }) {

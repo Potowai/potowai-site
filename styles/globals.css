@@ -22,6 +22,7 @@ html {
   /* Nouveau header : 72px sur desktop, deux rangées (~110px) sur mobile.
      Aucune cible d'ancre ni le skip link ne passe sous la barre collante. */
   scroll-padding-top: 88px;
+  overflow-x: clip;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
 }
@@ -31,6 +32,9 @@ html {
 }
 
 body {
+  min-height: 100svh;
+  overflow-x: clip;
+  hanging-punctuation: first allow-end last;
   background: var(--paper);
   color: var(--ink);
   font-family: var(--font-newsreader, 'Times New Roman', Georgia, serif);
@@ -47,6 +51,21 @@ h5,
 h6 {
   font-size: inherit;
   font-weight: inherit;
+  text-wrap: balance;
+}
+
+p,
+li,
+blockquote {
+  text-wrap: pretty;
+}
+
+/* Zéro barré et chiffres tabulaires là où un 0 ne doit pas se lire comme un O. */
+code,
+kbd,
+samp,
+time {
+  font-variant-numeric: tabular-nums slashed-zero;
 }
 
 img,
@@ -73,14 +92,33 @@ select {
   color: inherit;
 }
 
+/* Anneau de focus toujours visible, jamais retiré. */
 :focus-visible {
   outline: 2px solid var(--accent-deep);
   outline-offset: 4px;
+  box-shadow: 0 0 0 6px var(--highlight);
 }
 
 ::selection {
   background: var(--accent);
   color: var(--on-accent);
+}
+
+/* Surlignage qui déborde légèrement du texte, dégradé adouci en plusieurs
+   arrêts de la même teinte chaude plutôt qu'un bloc net. */
+mark {
+  padding-inline: 0.14em;
+  margin-inline: -0.14em;
+  color: inherit;
+  background: linear-gradient(
+    to top,
+    transparent 0%,
+    var(--highlight) 8%,
+    var(--highlight) 42%,
+    transparent 58%
+  );
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 
 .container {

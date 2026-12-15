@@ -47,7 +47,7 @@ export const infoPages: Record<InfoPageKey, InfoPage> = {
         ],
       },
     ],
-    cta: { label: 'Start a conversation', href: '/#contact' },
+    cta: { label: 'Send your link', href: '/#contact' },
     meta: {
       title: 'About Alexis Fiolleau — Independent Web Developer, Nantes',
       description: 'Alexis Fiolleau, French developer in Nantes, now travelling New Zealand by campervan. One point of contact, no agency: one-page sites for local businesses.',
@@ -96,7 +96,7 @@ export const infoPages: Record<InfoPageKey, InfoPage> = {
         ],
       },
     ],
-    cta: { label: 'Ask for a free preview', href: previewHref },
+    cta: { label: 'See your free preview', href: previewHref },
     meta: {
       title: 'Pricing — One-Page Website From NZ$800, Features NZ$100 Each',
       description: 'Simple packs, no agency prices. One-page website from NZ$800, extra features NZ$100 each, hosting NZ$50 a month. Built before you pay, domain stays in your name.',
@@ -138,7 +138,7 @@ export const infoPages: Record<InfoPageKey, InfoPage> = {
         ],
       },
     ],
-    cta: { label: 'Ask for a preview', href: previewHref },
+    cta: { label: 'See your preview', href: previewHref },
     meta: {
       title: 'Café & Restaurant Websites — One Page, Built to Be Found',
       description: 'One-page websites for cafés and restaurants in NZ and France: menu, hours and map on the first screen, click-to-call, fast on mobile. Preview before payment.',
@@ -180,7 +180,7 @@ export const infoPages: Record<InfoPageKey, InfoPage> = {
         ],
       },
     ],
-    cta: { label: 'Get a free preview', href: previewHref },
+    cta: { label: 'See your free preview', href: previewHref },
     meta: {
       title: 'Motel & Holiday Park Websites — Direct Booking, No Middlemen',
       description: 'One-page sites for motels and holiday parks: dates, rates and a direct booking path, no commission page. Fast on mobile, owned by you. Preview before payment.',
@@ -222,7 +222,7 @@ export const infoPages: Record<InfoPageKey, InfoPage> = {
         ],
       },
     ],
-    cta: { label: 'Ask for a preview', href: previewHref },
+    cta: { label: 'See your preview', href: previewHref },
     meta: {
       title: 'Trades & Services Websites — What You Do, Where You Work',
       description: 'One-page sites for local trades in NZ and France: services, area, hours and click-to-call. From NZ$800. See a free preview before you pay anything.',
