@@ -1,0 +1,419 @@
+/* Demo cards on the homepage and work page, plus the three demo sites.
+   Each demo carries its own palette so a café, a motel and a trade do not
+   look like the same template with the words changed. */
+
+.cafe {
+  --demo-bg: #faf3e7;
+  --demo-surface: #fffaf1;
+  --demo-ink: #33241a;
+  --demo-soft: #6f5847;
+  --demo-accent: #b3541e;
+  --demo-on-accent: #fff7ec;
+  --demo-rule: #e3d2bd;
+}
+
+.motel {
+  --demo-bg: #eef4f1;
+  --demo-surface: #fbfdfc;
+  --demo-ink: #16302c;
+  --demo-soft: #47645e;
+  --demo-accent: #0f766e;
+  --demo-on-accent: #ecfdf9;
+  --demo-rule: #c9ddd6;
+}
+
+.trade {
+  --demo-bg: #eef1f6;
+  --demo-surface: #fbfcfe;
+  --demo-ink: #16233a;
+  --demo-soft: #4b5b74;
+  --demo-accent: #b45309;
+  --demo-on-accent: #fff8ec;
+  --demo-rule: #ccd6e4;
+}
+
+/* ------------------------------------------------------------------ */
+/* Cards with a live mini preview                                      */
+/* ------------------------------------------------------------------ */
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 56rem) {
+  .cardGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  border: var(--rule-width) solid var(--rule);
+  background: var(--surface);
+}
+
+.preview {
+  padding: var(--space-5);
+  background: var(--demo-bg);
+  color: var(--demo-ink);
+  border-bottom: var(--rule-width) solid var(--rule);
+}
+
+.previewBar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-5);
+}
+
+.previewDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--demo-rule);
+}
+
+.previewUrl {
+  margin-inline-start: var(--space-2);
+  font-size: var(--fs-caption);
+  color: var(--demo-soft);
+}
+
+.previewBadge {
+  display: inline-block;
+  margin-bottom: var(--space-3);
+  padding: 2px var(--space-2);
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--demo-on-accent);
+  background: var(--demo-accent);
+}
+
+.previewName {
+  margin: 0 0 var(--space-2);
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.previewTagline {
+  margin: 0 0 var(--space-4);
+  color: var(--demo-soft);
+}
+
+.previewPills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.previewPill {
+  padding: var(--space-1) var(--space-3);
+  font-size: var(--fs-caption);
+  font-weight: 600;
+  color: var(--demo-on-accent);
+  background: var(--demo-accent);
+  border-radius: 999px;
+}
+
+.previewPillGhost {
+  color: var(--demo-ink);
+  background: transparent;
+  border: 1px solid var(--demo-rule);
+}
+
+.cardBody {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-5);
+}
+
+.cardKind {
+  margin: 0;
+  font-size: var(--fs-label);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-deep);
+}
+
+.cardTitle {
+  margin: 0;
+  font-size: var(--fs-subtitle);
+  font-weight: 600;
+  line-height: var(--lh-subtitle);
+}
+
+.cardDetail {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+.cardLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: auto;
+  font-weight: 600;
+  color: var(--accent-deep);
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+.cardLink:hover {
+  color: var(--accent);
+}
+
+/* ------------------------------------------------------------------ */
+/* Demo site pages                                                     */
+/* ------------------------------------------------------------------ */
+
+.page {
+  min-height: 100dvh;
+  padding-bottom: 76px;
+  background: var(--demo-bg);
+  color: var(--demo-ink);
+  font-family: var(--font-newsreader, 'Times New Roman', Georgia, serif);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+}
+
+@media (min-width: 48rem) {
+  .page {
+    padding-bottom: 0;
+  }
+}
+
+.banner {
+  padding: var(--space-3) var(--gutter);
+  text-align: center;
+  font-size: var(--fs-caption);
+  font-weight: 600;
+  color: var(--demo-on-accent);
+  background: var(--demo-ink);
+}
+
+.banner a {
+  color: inherit;
+  text-underline-offset: 0.25em;
+}
+
+.wrap {
+  width: min(100% - 2 * var(--gutter), 880px);
+  margin-inline: auto;
+}
+
+.hero {
+  padding-block: var(--space-9) var(--space-7);
+}
+
+.badge {
+  display: inline-block;
+  margin: 0 0 var(--space-4);
+  padding: 2px var(--space-3);
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--demo-on-accent);
+  background: var(--demo-accent);
+}
+
+.heroName {
+  margin: 0 0 var(--space-4);
+  font-size: clamp(2.5rem, 1.9rem + 3vw, 4.25rem);
+  font-weight: 600;
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+}
+
+.heroTagline {
+  max-width: 34ch;
+  margin: 0 0 var(--space-6);
+  font-size: 1.375rem;
+  color: var(--demo-soft);
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.btnPrimary,
+.btnGhost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: var(--space-3) var(--space-5);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.btnPrimary {
+  color: var(--demo-on-accent);
+  background: var(--demo-accent);
+}
+
+.btnGhost {
+  color: var(--demo-ink);
+  border: 1px solid var(--demo-rule);
+  background: var(--demo-surface);
+}
+
+.infoStrip {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+  margin: 0;
+  padding: var(--space-5) 0;
+  list-style: none;
+  border-block: 1px solid var(--demo-rule);
+}
+
+@media (min-width: 40rem) {
+  .infoStrip {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.infoLabel {
+  display: block;
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--demo-soft);
+}
+
+.infoValue {
+  font-weight: 600;
+}
+
+.section {
+  padding-block: var(--space-7);
+}
+
+.sectionTitle {
+  margin: 0 0 var(--space-2);
+  font-size: clamp(1.75rem, 1.5rem + 1.2vw, 2.5rem);
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.sectionNote {
+  margin: 0 0 var(--space-5);
+  color: var(--demo-soft);
+}
+
+.itemList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-5);
+  padding-block: var(--space-4);
+  border-top: 1px solid var(--demo-rule);
+}
+
+.item:last-child {
+  border-bottom: 1px solid var(--demo-rule);
+}
+
+.itemName {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.itemDetail {
+  margin: 0;
+  color: var(--demo-soft);
+}
+
+.itemPrice {
+  flex: none;
+  font-weight: 700;
+  color: var(--demo-accent);
+  white-space: nowrap;
+}
+
+.featureList {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 40rem) {
+  .featureList {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.feature {
+  padding: var(--space-4);
+  background: var(--demo-surface);
+  border: 1px solid var(--demo-rule);
+}
+
+.visit {
+  margin-block: var(--space-7);
+  padding: var(--space-6);
+  background: var(--demo-surface);
+  border: 1px solid var(--demo-rule);
+}
+
+.visit p {
+  max-width: 58ch;
+  color: var(--demo-soft);
+}
+
+.footer {
+  padding-block: var(--space-6) var(--space-8);
+  border-top: 1px solid var(--demo-rule);
+  color: var(--demo-soft);
+}
+
+.footer a {
+  color: var(--demo-accent);
+  font-weight: 700;
+  text-underline-offset: 0.25em;
+}
+
+.stickyBar {
+  position: fixed;
+  inset-inline: 0;
+  bottom: 0;
+  z-index: 10;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--gutter) calc(var(--space-3) + env(safe-area-inset-bottom));
+  background: var(--demo-surface);
+  border-top: 1px solid var(--demo-rule);
+}
+
+@media (min-width: 48rem) {
+  .stickyBar {
+    display: none;
+  }
+}

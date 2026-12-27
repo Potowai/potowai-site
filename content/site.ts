@@ -4,7 +4,9 @@ export type FaqItem = { q: string; a: string };
 export type SiteContent = {
   meta: { title: string; description: string; ogTitle: string; ogDescription: string };
   nav: { work: string; approach: string; proof: string; faq: string; contact: string; cta: string };
-  hero: { eyebrow: string; title: string; titleAccent: string; lede: string; note: string; cta: string; ctaSecondary: string; price: string };
+  hero: { eyebrow: string; title: string; titleAccent: string; lede: string; note: string; parcours: string; cta: string; ctaSecondary: string; price: string };
+  demos: { eyebrow: string; title: string; intro: string };
+  payment: { title: string; items: string[]; note: string };
   figures: { value: string; label: string }[];
   verticals: { title: string; detail: string }[];
   proofBand: { label: string; items: string[] };
@@ -38,15 +40,31 @@ export const content: SiteContent = {
     titleAccent: 'done properly.',
     lede: 'I make one-page websites for local cafés, motels, holiday parks and makers. Clear for Google, easy on a phone, and built before you pay anything.',
     note: 'You deal with me directly — no agency. Based in Nantes, currently travelling New Zealand by campervan.',
+    parcours: 'Master in full-stack development, three years building software at La Poste in France, now building sites with Next.js.',
     cta: 'See your free preview',
     ctaSecondary: 'See the work',
     price: 'From NZ$800',
   },
   figures: [
-    { value: '5', label: 'years repairing computers before I built websites' },
-    { value: '36', label: 'five-star Google reviews for that repair work' },
-    { value: '5', label: 'languages on one site: FR, EN, ES, RO, AR' },
+    { value: '3', label: 'years as a full-stack developer at La Poste, after a Master in full-stack development' },
+    { value: '5', label: 'languages on one client site: FR, EN, ES, RO, AR' },
+    { value: '36', label: 'five-star Google reviews for my earlier computer-repair work in Nantes' },
   ],
+  demos: {
+    eyebrow: 'Work',
+    title: 'See what yours could look like',
+    intro: 'I have no New Zealand client sites to show yet, so I built three demos instead: a café, a motel and a trade. They are fictional businesses, labelled Demo on every page. Open one on your phone. That is the standard your page would be built to.',
+  },
+  payment: {
+    title: 'How payment works',
+    items: [
+      'Zero deposit. Nothing to pay to start.',
+      'You see the finished draft first and ask for changes.',
+      'Invoice only after you approve the draft. If it is not right, you pay nothing.',
+      'The domain is registered in your name, and the code is yours.',
+    ],
+    note: 'One-page site from NZ$800, extra features NZ$100 each, hosting NZ$50 a month or NZ$100 with small monthly updates. Scope and price are confirmed in writing before work starts. Hosting covers the site being online with HTTPS and the domain looked after; you can also take the code and domain and leave, with no exit fee.',
+  },
   verticals: [
     { title: 'Cafés & restaurants', detail: 'Menu, hours and map in the first screen. One tap to call.' },
     { title: 'Motels & holiday parks', detail: 'Dates, rates and a direct booking path — no commission page in between.' },
@@ -76,7 +94,7 @@ export const content: SiteContent = {
   work: {
     eyebrow: '01 / Work',
     title: 'The work',
-    intro: 'Eleven builds, one habit: work out what a visitor needs, then take away everything that slows them down.',
+    intro: 'Three demos for the businesses I serve here, then eleven builds. One habit: work out what a visitor needs, then take away everything that slows them down.',
     projects: [
       {
         index: '01',
@@ -276,7 +294,7 @@ export const content: SiteContent = {
       {
         index: '03',
         title: 'Built, then shown',
-        body: 'You see the finished pages before anything is invoiced. Tell me what should change; if the result is not right for you, you pay nothing.',
+        body: 'Once I have your text and photos, I usually show a first draft within 7 to 10 working days. You see the finished pages before anything is invoiced. Tell me what should change; if the result is not right for you, you pay nothing.',
       },
       {
         index: '04',
@@ -319,7 +337,11 @@ export const content: SiteContent = {
       },
       {
         q: 'How long will it take?',
-        a: 'It depends on the pages and the material you already have. I will give you a realistic timeline once we have agreed the scope in writing.',
+        a: 'I reply within two working days. Once we have agreed the scope in writing and I have your text and photos, I usually show a first draft within 7 to 10 working days. If that timing does not work, I will say so before we start, not after.',
+      },
+      {
+        q: 'How and when do I pay?',
+        a: 'There is no deposit. I build the site, you see the finished draft and ask for changes, and I only invoice you after you approve it. If it is not right for you, you pay nothing. The domain is registered in your name.',
       },
       {
         q: 'What should I prepare?',

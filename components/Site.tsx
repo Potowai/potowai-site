@@ -1,10 +1,12 @@
 import { Fragment, type JSX } from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 
 import { content } from '@/content/site';
 import { buildJsonLd } from '@/lib/jsonld';
 import { Header } from './Header';
 import { Footer } from './Footer';
+import { DemoCards } from './DemoCards';
 import styles from './Site.module.css';
 
 const NEW_TAB = ' (opens in a new tab)';
@@ -105,7 +107,21 @@ export function Site(): JSX.Element {
               </div>
 
               <div className={styles.heroAside}>
-                <p className={styles.note}>{c.hero.note}</p>
+                <div className={styles.portrait}>
+                  <Image
+                    className={styles.portraitImage}
+                    src="/images/alexis-fiolleau.svg"
+                    alt="Alexis Fiolleau, the developer you would work with"
+                    width={112}
+                    height={112}
+                    priority
+                  />
+                  <div>
+                    <p className={styles.portraitName}>Alexis Fiolleau</p>
+                    <p className={styles.note}>{c.hero.note}</p>
+                  </div>
+                </div>
+                <p className={styles.parcours}>{c.hero.parcours}</p>
               </div>
             </div>
           </div>
@@ -166,6 +182,25 @@ export function Site(): JSX.Element {
         </section>
 
         <section
+          id="work"
+          className={`${styles.section} ${styles.padCompact} ${styles.withHead} ${styles.reveal}`}
+        >
+          <div className={styles.container}>
+            <div className={styles.sectionHead}>
+              <p className={styles.eyebrow}>{c.demos.eyebrow}</p>
+              <h2 className={styles.h2}>{c.demos.title}</h2>
+              <p className={styles.intro}>{c.demos.intro}</p>
+            </div>
+            <DemoCards />
+            <p className={styles.workMore}>
+              <Link className={styles.btnSecondary} href="/work/">
+                See earlier builds and client work
+              </Link>
+            </p>
+          </div>
+        </section>
+
+        <section
           id="approach"
           className={`${styles.section} ${styles.padSpacious} ${styles.withHead} ${styles.reveal}`}
         >
@@ -189,6 +224,16 @@ export function Site(): JSX.Element {
                 </li>
               ))}
             </ol>
+
+            <div className={`${styles.payment} ${styles.revealItem}`}>
+              <h3 className={styles.paymentTitle}>{c.payment.title}</h3>
+              <ul className={styles.paymentList}>
+                {c.payment.items.map((item) => (
+                  <li key={item} className={styles.paymentItem}>{item}</li>
+                ))}
+              </ul>
+              <p className={styles.paymentNote}>{c.payment.note}</p>
+            </div>
           </div>
         </section>
 

@@ -1,5 +1,5 @@
 export type InfoPageKey = 'about' | 'pricing' | 'cafes-restaurants' | 'motels-holiday-parks' | 'trades-services';
-export type PageSection = { heading: string; body: string[]; bullets?: string[] };
+export type PageSection = { heading: string; body: string[]; bullets?: string[]; link?: { label: string; href: string } };
 export type InfoPage = {
   eyebrow: string; title: string; titleAccent?: string; lede: string;
   sections: PageSection[];
@@ -20,7 +20,8 @@ export const infoPages: Record<InfoPageKey, InfoPage> = {
         heading: 'Who you talk to',
         body: [
           'There is no agency between us. You write to me, you talk to me, and I do the work myself. One person keeps the context, answers the questions and remembers what we agreed.',
-          'I spent five years repairing computers in Nantes before I built websites. The 36 five-star Google reviews come from that repair work, not from web design. I kept the same habit of explaining a problem plainly.',
+          'I hold a Master in full-stack development and spent three years building software at La Poste in France. I now build sites with Next.js.',
+          'Before that, I spent five years repairing computers in Nantes. The 36 five-star Google reviews come from that repair work, not from web design. I kept the same habit of explaining a problem plainly.',
         ],
         bullets: ['Direct messages, not a sales call', 'Scope written down before work starts'],
       },
@@ -86,7 +87,20 @@ export const infoPages: Record<InfoPageKey, InfoPage> = {
       {
         heading: 'Hosting',
         body: [
-          'Hosting: NZ$50 a month. Hosting plus small monthly updates: NZ$100 a month. Your domain stays in your name.',
+          'Hosting: NZ$50 a month. Hosting plus small monthly updates: NZ$100 a month. That covers the site being online with HTTPS and the domain looked after, so there is nothing for you to maintain. Your domain stays in your name, and you can take the code and domain and leave at any time, with no exit fee.',
+        ],
+      },
+      {
+        heading: 'How payment works',
+        body: [
+          'Zero deposit: nothing to pay to start. I build the site and show you the finished draft. You ask for changes, and I only invoice you after you approve it. If it is not right for you, you pay nothing.',
+          'The domain is registered in your name from the start, and the code is yours. Scope and price are confirmed in writing before work starts, so the invoice holds no surprises.',
+        ],
+      },
+      {
+        heading: 'How long it takes',
+        body: [
+          'I reply within two working days. Once the scope is agreed in writing and I have your text and photos, I usually show a first draft within 7 to 10 working days. If that timing does not work, I will say so before we start.',
         ],
       },
       {
@@ -131,6 +145,13 @@ export const infoPages: Record<InfoPageKey, InfoPage> = {
         ],
       },
       {
+        heading: 'See a demo',
+        body: [
+          'I have no café client site to show yet, so I built a demo instead: Harbour Light Café, a fictional café with a menu, hours and a map link on one page. Open it on your phone to judge the design.',
+        ],
+        link: { label: 'Open the café demo', href: '/demo/cafe/' },
+      },
+      {
         heading: 'Your place',
         body: [
           'Tell me what you serve, where you are and how people usually find you. I will send back a short written scope and a preview before any payment is discussed.',
@@ -173,6 +194,13 @@ export const infoPages: Record<InfoPageKey, InfoPage> = {
         bullets: ['Dates and rates up front', 'Booking route you control', 'Map, check-in times, phone'],
       },
       {
+        heading: 'See a demo',
+        body: [
+          'I have no motel client site to show yet, so I built a demo instead: Palm Court Motor Lodge, a fictional motel with rooms, rates and a direct booking path on one page. Open it on your phone to judge the design.',
+        ],
+        link: { label: 'Open the motel demo', href: '/demo/motel/' },
+      },
+      {
         heading: 'One owner',
         body: [
           'You own the code, the domain, the hosting and the passwords from day one. If we stop working together, nothing has to be handed back and there is no exit fee.',
@@ -213,6 +241,13 @@ export const infoPages: Record<InfoPageKey, InfoPage> = {
           'I build for local businesses in New Zealand and France. The structure is the same in both: offer, area, hours, contact. Search engines and assistants can read it without guesswork.',
         ],
         bullets: ['Services in plain language', 'Towns and suburbs covered', 'Hours and response time'],
+      },
+      {
+        heading: 'See a demo',
+        body: [
+          'I have no trade client site to show yet, so I built a demo instead: Summit Plumbing & Gas, a fictional trade business with services, area and a call button that stays in reach. Open it on your phone to judge the design.',
+        ],
+        link: { label: 'Open the trade demo', href: '/demo/trade/' },
       },
       {
         heading: 'How we start',

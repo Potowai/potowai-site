@@ -70,6 +70,13 @@ export function InfoPageView({ slug }: { slug: InfoPageKey }): JSX.Element {
                 {section.body.map((paragraph, index) => (
                   <p key={index}>{paragraph}</p>
                 ))}
+                {section.link ? (
+                  <p>
+                    <Link className={siteStyles.btnSecondary} href={section.link.href}>
+                      {section.link.label} →
+                    </Link>
+                  </p>
+                ) : null}
                 {section.bullets ? (
                   <ul className={styles.bullets}>
                     {section.bullets.map((bullet) => (

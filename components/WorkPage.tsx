@@ -6,6 +6,7 @@ import { content } from '@/content/site';
 import { buildJsonLd } from '@/lib/jsonld';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
+import { DemoCards } from '@/components/DemoCards';
 import siteStyles from '@/components/Site.module.css';
 import styles from './WorkPage.module.css';
 
@@ -60,6 +61,19 @@ export function WorkPage(): JSX.Element {
                 <span className={styles.progressFill} />
               </span>
             </div>
+          </div>
+        </section>
+
+        {/* Demo sites first: what a café, motel or trade page looks like.   */}
+        <section
+          className={`${siteStyles.section} ${siteStyles.padCompact}`}
+          aria-label="Demo websites"
+        >
+          <div className={siteStyles.container}>
+            <p className={siteStyles.eyebrow}>{content.demos.eyebrow}</p>
+            <h2 className={siteStyles.h2}>{content.demos.title}</h2>
+            <p className={siteStyles.intro}>{content.demos.intro}</p>
+            <DemoCards />
           </div>
         </section>
 
