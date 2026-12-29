@@ -372,6 +372,33 @@ main > section:not(.hero), footer { position: relative; z-index: 1; background: 
 #favourites { border-radius: 28px 28px 0 0; margin-top: -28px; box-shadow: 0 -18px 40px rgba(20,38,34,.18); }
 .site-header { transition: background .35s ease, box-shadow .35s ease; }
 
+/* OSM map skin */
+.map.osm { filter: sepia(.28) saturate(.75) hue-rotate(-8deg) contrast(1.02); border-radius: 20px; }
+/* Menu mini nav + cards */
+.menu-nav {
+  position: sticky; top: 76px; z-index: 5; display: flex; gap: 8px; flex-wrap: wrap;
+  justify-content: center; padding: 12px; margin: 0 auto 26px; max-width: 760px;
+  background: rgba(250,247,241,.92); backdrop-filter: blur(10px);
+  border: 1px solid var(--line); border-radius: 999px;
+}
+.menu-nav a {
+  padding: 8px 18px; border-radius: 999px; text-decoration: none;
+  color: var(--green); font-size: 14px; letter-spacing: .06em; font-weight: 500;
+  transition: background .2s ease, color .2s ease;
+}
+.menu-nav a:hover, .menu-nav a.active { background: var(--green); color: #fff; }
+.menu-section { scroll-margin-top: 150px; }
+.menu-items { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.menu-item {
+  background: #fff; border: 1px solid var(--line); border-radius: 16px;
+  padding: 18px 20px; transition: transform .2s ease, box-shadow .2s ease;
+}
+.menu-item:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(35,66,60,.10); }
+@media (max-width: 760px) {
+  .menu-items { grid-template-columns: 1fr; }
+  .menu-nav { top: 68px; border-radius: 22px; }
+}
+
 </style>
 <script type="application/ld+json">
 {
@@ -506,7 +533,7 @@ main > section:not(.hero), footer { position: relative; z-index: 1; background: 
       <a href="https://www.instagram.com/harbourhousecafe/" target="_blank" rel="noopener">Instagram</a>
       <a href="https://www.google.com/maps/dir/?api=1&amp;destination=The+Harbour+House+Cafe+11+The+Esplanade+Whitianga" target="_blank" rel="noopener">Get directions</a>
     </p>
-    <iframe class="map" title="Map, The Harbour House Cafe, 11 The Esplanade, Whitianga" src="https://maps.google.com/maps?q=The%20Harbour%20House%20Cafe%2C%2011%20The%20Esplanade%2C%20Whitianga%203510&amp;z=16&amp;output=embed" loading="lazy"></iframe>
+    <iframe class="map osm" title="Map, The Harbour House Cafe, 11 The Esplanade, Whitianga" src="https://www.openstreetmap.org/export/embed.html?bbox=175.6976%2C-36.8380%2C175.7176%2C-36.8280&amp;layer=mapnik&amp;marker=-36.83297%2C175.70758" loading="lazy"></iframe>
   </section>
 </main>
 
@@ -1144,8 +1171,9 @@ main > section:not(.hero), footer { position: relative; z-index: 1; background: 
         return test(item.tags || [], section.title || "");
       });
       if (!items.length) return;
-      html += '<div class="menu-section"><h3>' + esc(section.title) + "</h3>" +
-        items.map(itemHtml).join("") + "</div>";
+      var sid = "menu-" + section.title.toLowerCase().replace(/[^a-z]+/g, "-");
+      html += '<div class="menu-section" id="' + sid + '"><h3>' + esc(section.title) + "</h3>" +
+        '<div class="menu-items">' + items.map(itemHtml).join("") + "</div></div>";
     });
     if (filter === "all" && data.menu.addons) {
       var addons = data.menu.addons.items.map(function (a) {
@@ -1154,7 +1182,11 @@ main > section:not(.hero), footer { position: relative; z-index: 1; background: 
       html += '<div class="menu-section"><h3>' + esc(data.menu.addons.title) + "</h3>" +
         '<p class="addons-line">' + addons + "</p></div>";
     }
-    list.innerHTML = html || '<p class="loading">Nothing in this filter today. Ask us, we can usually adapt a dish.</p>';
+    var nav = '<nav class="menu-nav" aria-label="Menu sections">' + (data.menu.sections || []).map(function (sec) {
+      var sid = "menu-" + sec.title.toLowerCase().replace(/[^a-z]+/g, "-");
+      return '<a href="#' + sid + '">' + esc(sec.title.replace("All day breakfast", "Breakfast")) + "</a>";
+    }).join("") + "</nav>";
+    list.innerHTML = (html ? nav + html : "") || '<p class="loading">Nothing in this filter today. Ask us, we can usually adapt a dish.</p>';
   }
 
   function paragraphs(el, texts) {
