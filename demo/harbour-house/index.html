@@ -205,11 +205,11 @@ h2::after {
 
 /* Animations, scrollspy, reveal */
 section[id] { scroll-margin-top: 110px; }
-.hero-photo { animation: heroZoom 14s ease-out both; }
+.hero-photo { animation: heroZoom 7s ease-out both; }
 @keyframes heroZoom { from { transform: scale(1.08); } to { transform: scale(1); } }
-.hero-overlay { animation: fadeUp 1s ease .2s both; }
+.hero-overlay { animation: fadeUp .55s ease .1s both; }
 @keyframes fadeUp { from { opacity: 0; translate: 0 24px; } to { opacity: 1; translate: 0 0; } }
-.reveal { opacity: 0; translate: 0 28px; transition: opacity .7s ease, translate .7s ease; }
+.reveal { opacity: 0; translate: 0 28px; transition: opacity .4s ease, translate .4s ease; }
 .reveal.in { opacity: 1; translate: 0 0; }
 .main-nav a { position: relative; transition: color .3s; border-bottom: 0; }
 .main-nav a::after {
@@ -233,6 +233,46 @@ section[id] { scroll-margin-top: 110px; }
 @media (prefers-reduced-motion: reduce) {
   .hero-photo, .hero-overlay { animation: none; }
   .reveal { opacity: 1; translate: none; transition: none; }
+}
+
+/* V7 exceptional homepage */
+.hero { margin: 0; border-radius: 0; box-shadow: none; }
+.hero-photo { height: calc(100svh - 205px); min-height: 520px; }
+.hero::after { background: linear-gradient(180deg, rgba(20,38,34,.18) 0%, rgba(20,38,34,0) 38%, rgba(20,38,34,.78) 100%); }
+.hero-overlay { left: clamp(22px, 6vw, 84px); right: 22px; top: auto; bottom: 118px; transform: none; max-width: none; }
+h1 { font-size: clamp(52px, 10vw, 118px); font-weight: 500; letter-spacing: .02em; line-height: .98; text-transform: uppercase; }
+.info-strip { margin: 26px auto 0; max-width: 1060px; }
+.ticker { background: var(--green); color: #f3ede2; overflow: hidden; padding: 13px 0; }
+.ticker-track { display: flex; gap: 0; width: max-content; animation: ticker 20s linear infinite; }
+.ticker-track span { font-family: Jost, sans-serif; letter-spacing: .3em; text-transform: uppercase; font-size: 13px; padding: 0 28px; white-space: nowrap; }
+.ticker-track span::after { content: "·"; margin-left: 56px; color: var(--terra); }
+@keyframes ticker { to { transform: translateX(-50%); } }
+.favourites { padding-top: 72px; }
+.fav-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 36px; }
+.fav-card { position: relative; border-radius: 20px; overflow: hidden; text-decoration: none; box-shadow: var(--shadow); display: block; }
+.fav-card img { width: 100%; height: 340px; object-fit: cover; transition: transform .45s ease; }
+.fav-card:hover img { transform: scale(1.06); }
+.fav-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 52%, rgba(20,38,34,.78)); }
+.fav-name { position: absolute; z-index: 2; left: 22px; bottom: 20px; color: #fff; font-size: 21px; font-weight: 500; letter-spacing: .03em; }
+.fav-price { position: absolute; z-index: 2; right: 22px; bottom: 22px; color: #f0d9c4; font-size: 16px; letter-spacing: .08em; }
+@media (max-width: 760px) {
+  .hero-photo { height: calc(100svh - 245px); min-height: 460px; }
+  .hero-overlay { bottom: 96px; }
+  .info-strip { margin: 18px 16px 0; }
+  .fav-grid { grid-template-columns: 1fr; }
+  .fav-card img { height: 230px; }
+}
+@media (prefers-reduced-motion: reduce) { .ticker-track { animation: none; } }
+
+/* Reviewer fixes */
+h1 { font-size: clamp(38px, 5.6vw, 68px); text-transform: none; letter-spacing: .01em; line-height: 1.08; max-width: 640px; }
+.hero-overlay { bottom: 92px; }
+@media (max-width: 760px) {
+  .site-header { justify-content: space-between; padding: 8px 16px; }
+  .logo img { width: 48px; }
+  .main-nav { gap: 15px; padding-top: 2px; }
+  .hero-overlay { bottom: 76px; }
+  h1 { font-size: 40px; }
 }
 
 </style>
@@ -280,23 +320,35 @@ section[id] { scroll-margin-top: 110px; }
   <a class="header-phone" href="tel:+6478665637">07 866 5637</a>
 </header>
 
-<main id="top">
   <section class="hero">
-    <img class="hero-photo" src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009908762-WLYJ3F8BDTYRSO84DTPG/Harbour+House+Cafe+Pine+Trees.jpeg?format=1500w" alt="Picnic tables on the sunlit deck at Harbour House Cafe, with palm trees and the Whitianga hills behind" fetchpriority="high">
+    <img class="hero-photo" src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009873036-003ON3LIL0S7B8365V1E/Harbour+House+Cafe+Cake.jpeg?format=1500w" alt="House-made chocolate cake from the cabinet at Harbour House Cafe" fetchpriority="high">
     <div class="hero-overlay">
-      <h1>The Harbour<br>House Cafe</h1>
+      <h1>The Harbour House Cafe</h1>
       <p class="hero-actions">
         <a class="button" href="#menu">View menu</a>
-        <a class="button button-light" href="tel:+6478665637">Call us</a>
       </p>
     </div>
   </section>
+  <div class="ticker" aria-hidden="true"><div class="ticker-track">
+    <span>Breakfast</span><span>Lunch</span><span>L'Affare Coffee</span><span>House-made Baking</span><span>Dog Friendly</span><span>Estuary Views</span>
+    <span>Breakfast</span><span>Lunch</span><span>L'Affare Coffee</span><span>House-made Baking</span><span>Dog Friendly</span><span>Estuary Views</span>
+  </div></div>
   <div class="info-strip">
     <span>11 The Esplanade, Whitianga</span>
     <span>Open daily 7am – 3pm <em id="open-status" class="open-status" aria-live="polite"></em></span>
     <span>★ 4.4 on Google · 564 reviews</span>
     <a href="https://www.google.com/maps/dir/?api=1&amp;destination=The+Harbour+House+Cafe+11+The+Esplanade+Whitianga" target="_blank" rel="noopener">Directions →</a>
   </div>
+<main id="top">
+  <section class="section favourites">
+    <h2>Favourites</h2>
+    <div class="fav-grid">
+      <a class="fav-card" href="#menu"><img src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009862193-9CYCT0ULYPC6KAD53DYH/Harbour+House+Cafe+Beans.jpeg?format=1000w" alt="House-made beans on toast at Harbour House Cafe" loading="lazy"><span class="fav-name">The Big Breakfast</span><span class="fav-price">$26.50</span></a>
+      <a class="fav-card" href="#menu"><img src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009873036-003ON3LIL0S7B8365V1E/Harbour+House+Cafe+Cake.jpeg?format=1000w" alt="Chocolate cake from the cabinet at Harbour House Cafe" loading="lazy"><span class="fav-name">Cabinet Cake</span><span class="fav-price">Daily</span></a>
+      <a class="fav-card" href="#menu"><img src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/34bf8a9e-1fde-418c-94bf-e7a72e44ede4/Cinnamon+Brioche+Harbour+House+Cafe+Whitianga.jpg?format=1000w" alt="Cinnamon brioche and coffee at Harbour House Cafe" loading="lazy"><span class="fav-name">Coffee &amp; Brioche</span><span class="fav-price">L'Affare</span></a>
+    </div>
+  </section>
+
 
 
   <section class="section" id="menu">
