@@ -303,6 +303,61 @@ h1 span { white-space: nowrap; }
   .header-phone { padding: 8px 16px; font-size: 13.5px; }
 }
 
+/* 10/10 attempt: immersive hero */
+.demo-line { position: absolute; top: 0; left: 0; right: 0; z-index: 30; background: transparent; color: rgba(255,255,255,.85); text-shadow: 0 1px 8px rgba(0,0,0,.45); font-size: 12px; }
+.site-header { position: absolute; top: 30px; left: 0; right: 0; background: transparent; border-bottom: 0; backdrop-filter: none; }
+.site-header.scrolled { position: fixed; top: 0; background: rgba(250,247,241,.94); backdrop-filter: blur(10px); box-shadow: 0 6px 24px rgba(35,66,60,.10); }
+.main-nav a { color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.4); }
+.site-header.scrolled .main-nav a { color: var(--ink); text-shadow: none; }
+.logo img { background: rgba(250,247,241,.92); }
+.hero-photo { height: 100svh; min-height: 620px; }
+.hero::after { background: linear-gradient(180deg, rgba(20,38,34,.42) 0%, rgba(20,38,34,0) 34%, rgba(20,38,34,0) 55%, rgba(20,38,34,.72) 100%); }
+.hero-overlay { bottom: 84px; }
+.hero-card {
+  position: absolute; z-index: 3; right: clamp(22px, 5vw, 64px); bottom: 64px; width: 250px;
+  background: #faf7f1; border-radius: 18px; overflow: hidden; text-decoration: none;
+  box-shadow: 0 24px 50px rgba(20,38,34,.35); transform: rotate(2deg);
+  transition: transform .35s ease;
+}
+.hero-card:hover { transform: rotate(0deg) translateY(-4px); }
+.hero-card img { width: 100%; height: 170px; object-fit: cover; }
+.hero-card span { display: block; padding: 13px 16px; color: var(--green); font-size: 15px; font-weight: 500; letter-spacing: .02em; }
+.scroll-hint {
+  position: absolute; z-index: 3; left: 50%; bottom: 22px; transform: translateX(-50%);
+  color: rgba(255,255,255,.85); font-size: 11px; letter-spacing: .34em; text-transform: uppercase;
+  animation: hint 1.8s ease-in-out infinite;
+}
+@keyframes hint { 0%,100% { translate: 0 0; opacity: .7; } 50% { translate: 0 6px; opacity: 1; } }
+@media (max-width: 760px) {
+  .site-header { top: 26px; }
+  .hero-photo { height: 100svh; min-height: 600px; }
+  .hero-card { display: none; }
+  .hero-overlay { bottom: 72px; }
+  .burger { color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.4); }
+  .site-header.scrolled .burger { color: var(--green); text-shadow: none; }
+}
+
+/* Photo crop + readability */
+.hero-photo { object-position: 62% 62%; transform: scale(1.14); transform-origin: 62% 62%; animation: none; }
+.main-nav { background: rgba(20,38,34,.38); backdrop-filter: blur(8px); border-radius: 999px; padding: 8px 26px; }
+.site-header.scrolled .main-nav { background: transparent; backdrop-filter: none; }
+@media (max-width: 760px) {
+  .main-nav { background: transparent; backdrop-filter: none; padding: 0; }
+  .main-nav.open { background: rgba(20,38,34,.55); backdrop-filter: blur(8px); border-radius: 18px; }
+  .hero-card { display: block; width: 132px; right: 16px; bottom: 96px; }
+  .hero-card img { height: 92px; }
+  .hero-card span { font-size: 12px; padding: 8px 10px; }
+  h1 span { display: block; }
+  .hero-place { font-size: 12px; }
+}
+
+.demo-line { text-align: left; padding-left: 18px; }
+@media (max-width: 760px) {
+  .hero-card { bottom: auto; top: 118px; right: 14px; width: 118px; }
+  .hero-card img { height: 80px; }
+  .demo-line { text-align: center; padding-left: 10px; }
+}
+
 </style>
 <script type="application/ld+json">
 {
@@ -350,7 +405,7 @@ h1 span { white-space: nowrap; }
 </header>
 
   <section class="hero">
-    <img class="hero-photo" src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/49eeb32f-99aa-48e9-ba1e-a5265d6166d1/Harbour+House+Cafe+Whitianga.jpg?format=1500w" alt="Sunset over the deck and estuary at Harbour House Cafe, Whitianga" fetchpriority="high">
+    <img class="hero-photo" src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009908762-WLYJ3F8BDTYRSO84DTPG/Harbour+House+Cafe+Pine+Trees.jpeg?format=1500w" alt="Morning sun on the deck at Harbour House Cafe, palm trees and Whitianga hills" fetchpriority="high">
     <div class="hero-overlay">
       <h1>The Harbour <span>House Cafe</span></h1>
       <p class="hero-place">Whitianga &nbsp;·&nbsp; Open daily 7am – 3pm</p>
@@ -358,6 +413,11 @@ h1 span { white-space: nowrap; }
         <a class="button" href="#menu">View menu</a>
       </p>
     </div>
+    <a class="hero-card" href="#menu">
+      <img src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009873036-003ON3LIL0S7B8365V1E/Harbour+House+Cafe+Cake.jpeg?format=750w" alt="House-made chocolate cake from the cabinet">
+      <span>Cabinet cake, made here daily</span>
+    </a>
+    <span class="scroll-hint" aria-hidden="true">Scroll</span>
   </section>
 <main id="top">
   <section class="section favourites">
