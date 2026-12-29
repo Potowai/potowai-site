@@ -1,0 +1,691 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Harbour House Cafe, Whitianga — Concept Demo</title>
+  <meta name="description" content="Concept demo for The Harbour House Cafe, Whitianga — all-day breakfast, Café L’Affare coffee and a deck over the estuary. Open daily 7am–3pm; menu to confirm.">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="theme-color" content="#0a3331">
+
+  <!-- Open Graph / social preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="The Harbour House Cafe — Concept Demo">
+  <meta property="og:title" content="The Harbour House Cafe, Whitianga — Concept Demo">
+  <meta property="og:description" content="All-day breakfast, seasonal lunch, Café L’Affare coffee and estuary views from the deck. Open daily 7am–3pm. Concept demo — menu and hours to confirm.">
+  <meta property="og:locale" content="en_NZ">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="The Harbour House Cafe, Whitianga — Concept Demo">
+  <meta name="twitter:description" content="All-day breakfast, seasonal lunch, Café L’Affare coffee and estuary views. Concept demo — menu and hours to confirm.">
+
+  <!-- Typography: Fraunces (display serif) + Inter (body sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Structured data: Restaurant. Keep in step with content.js if details change. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "The Harbour House Cafe",
+    "description": "Concept demo, not the official website. Cafe by Whitianga Wharf serving all-day breakfast and seasonal lunch until 2:30pm, Café L’Affare coffee, house-made baking and cabinet food. Large deck over the estuary, child and dog friendly, seating up to 80 inside and out. Menu, prices and hours to be confirmed.",
+    "disambiguatingDescription": "Concept demo website. Not official. Menu, prices and hours to confirm with the cafe.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "11 The Esplanade",
+      "addressLocality": "Whitianga",
+      "addressRegion": "Coromandel",
+      "postalCode": "3510",
+      "addressCountry": "NZ"
+    },
+    "telephone": "+64 7 866 5637",
+    "email": "harbourhousecafewhitianga@gmail.com",
+    "servesCuisine": ["Cafe", "Breakfast", "Lunch", "New Zealand"],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "07:00",
+        "closes": "15:00"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.4",
+      "reviewCount": "564",
+      "bestRating": "5"
+    },
+    "sameAs": [
+      "https://harbourhousecafe.co.nz",
+      "https://www.facebook.com/harbourhousecafewhitianga/",
+      "https://www.instagram.com/harbourhousecafe/"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Inline SVG icon sprite (no emoji, no icon font) -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 16.5v2.6a2 2 0 0 1-2.2 2 19.7 19.7 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.7 19.7 0 0 1 1.1 3.2 2 2 0 0 1 3.1 1h2.6a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L6.8 8.8a16 16 0 0 0 6 6l1.2-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/>
+      <circle cx="12" cy="10" r="3"/>
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M12 7v5l3.2 2"/>
+    </symbol>
+    <symbol id="i-star" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4 6.2 20.5l1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 12h14"/><path d="M13 6l6 6-6 6"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 12.5l5 5L20 6.5"/>
+    </symbol>
+    <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+      <circle cx="9" cy="7" r="4"/>
+      <path d="M22 21v-2a4 4 0 0 0-3-3.9"/>
+      <path d="M16 3.1a4 4 0 0 1 0 7.8"/>
+    </symbol>
+    <symbol id="i-cake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 21h18"/>
+      <path d="M5 21v-8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v8"/>
+      <path d="M5 15.5c1.6 1.1 3.2 1.1 4.7 0s3.1-1.1 4.6 0 3.1 1.1 4.7 0"/>
+      <path d="M8 11V8M12 11V8M16 11V8"/>
+      <path d="M8 5.5c0-1 1-1.4 1-2.5M12 5.5c0-1 1-1.4 1-2.5M16 5.5c0-1 1-1.4 1-2.5"/>
+    </symbol>
+    <symbol id="i-coffee" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9z"/>
+      <path d="M17 10h1.5a3 3 0 0 1 0 6H17"/>
+      <path d="M8 3c0 1-1 1.5-1 2.5M12 3c0 1-1 1.5-1 2.5"/>
+    </symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 20C12 20 19 15 20 4 12 4 5 8 5 15c0 2 .4 3.6 1 5z"/>
+      <path d="M4 20c2-5 6-8 11-10"/>
+    </symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="5" width="18" height="14" rx="2"/>
+      <path d="M3.5 7l8.5 6 8.5-6"/>
+    </symbol>
+    <symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M14 4h6v6"/>
+      <path d="M20 4l-9 9"/>
+      <path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/>
+    </symbol>
+    <symbol id="i-list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 6h16M4 12h16M4 18h10"/>
+    </symbol>
+    <symbol id="i-nav" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3l8 17-8-4.5L4 20 12 3z"/>
+    </symbol>
+  </svg>
+
+  <!-- Demo ribbon -->
+  <div class="demo-ribbon" role="note">
+    <strong>Concept demo</strong>
+    <span>Not the official website — menu, prices &amp; hours to be confirmed before launch.</span>
+  </div>
+
+  <!-- Top bar: hours + phone (values filled from content.js) -->
+  <div class="topbar">
+    <div class="wrap topbar-inner">
+      <p class="topbar-hours">
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg>
+        <span data-bind="hours.strip"></span>
+      </p>
+      <p class="topbar-meta">
+        <span class="topbar-address">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg>
+          <span data-bind="business.address.short"></span>
+        </span>
+        <a class="topbar-phone" data-bind-href="business.phones.0.link">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>
+          <span data-bind="business.phones.0.display"></span>
+        </a>
+      </p>
+    </div>
+  </div>
+
+  <!-- Sticky navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top">
+        <span class="brand-logo">
+          <img src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1583364595507-7R4IJA9H44G8DY0QYFWW/Harbour+House+Logo.png?format=750w" alt="The Harbour House Cafe logo" width="48" height="48" loading="lazy">
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" data-bind="business.shortName"></span>
+          <span class="brand-sub">Whitianga</span>
+        </span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="nav-list" role="list">
+          <li><a href="#story" data-nav="story">Story</a></li>
+          <li><a href="#menu" data-nav="menu">Menu</a></li>
+          <li class="nav-secondary"><a href="#coffee" data-nav="coffee">Coffee</a></li>
+          <li class="nav-secondary"><a href="#functions" data-nav="functions">Functions</a></li>
+          <li><a href="#reviews" data-nav="reviews">Reviews</a></li>
+          <li><a href="#visit" data-nav="visit">Visit</a></li>
+        </ul>
+      </nav>
+      <a class="nav-call" data-bind-href="business.phones.0.link">
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>
+        <span class="nav-call-label">Call</span>
+        <span class="nav-call-number" data-bind="business.phones.0.display"></span>
+      </a>
+    </div>
+  </header>
+
+  <noscript>
+    <div class="noscript">
+      <p>This concept demo uses JavaScript to load the menu, live open/closed status and reviews. For now: open daily 7am–3pm, kitchen until 2:30pm · 11 The Esplanade, Whitianga · 07 866 5637.</p>
+    </div>
+  </noscript>
+
+  <main id="main">
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-rule" aria-hidden="true"></span>
+            Whitianga · Estuary-side villa cafe
+          </p>
+          <h1 class="hero-title" id="hero-title">
+            <span class="hero-title-line">The Harbour</span>
+            <span class="hero-title-line">House <em>Cafe</em></span>
+          </h1>
+
+          <div class="hero-meta">
+            <span id="openStatus" class="status-pill" role="status" aria-live="polite" title="Live status on Whitianga time (Pacific/Auckland)">Checking today’s hours…</span>
+            <a class="rating-badge" href="#reviews">
+              <svg class="icon icon--star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg>
+              <span class="rating-score" data-bind="rating.google.score"></span>
+              <span class="rating-text">on Google · <span data-bind="rating.google.count"></span> reviews</span>
+            </a>
+          </div>
+
+          <p class="hero-promise">Fresh all-day breakfast and seasonal lunch, epic coffee and house-made baking — served on a deck overlooking the Whitianga estuary, a short stroll from the wharf.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn--primary" data-bind-href="business.phones.0.link">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>
+              Call <span data-bind="business.phones.0.display"></span>
+            </a>
+            <a class="btn btn--outline" href="#menu">See the menu</a>
+            <a class="btn btn--text" data-bind-href="links.directions" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg>
+              Directions
+            </a>
+          </div>
+
+          <p class="hero-foot">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg>
+            <span>Open daily <span data-bind="hours.openLabel"></span>–<span data-bind="hours.closeLabel"></span> · Kitchen until <span data-bind="hours.kitchenLabel"></span></span>
+          </p>
+        </div>
+
+        <figure class="hero-art">
+          <div class="hero-art-frame">
+            <img class="hero-art-img"
+              src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009908762-WLYJ3F8BDTYRSO84DTPG/Harbour+House+Cafe+Pine+Trees.jpeg?format=1500w"
+              alt="Picnic tables on the sunny deck at The Harbour House Cafe under tall palm trees"
+              width="1439" height="1799" fetchpriority="high">
+
+            <!-- Decorative seal -->
+            <div class="hero-seal" aria-hidden="true">
+              <svg viewBox="0 0 120 120">
+                <defs>
+                  <path id="sealPath" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/>
+                </defs>
+                <circle cx="60" cy="60" r="58" fill="#f6f0e3" stroke="#14322f" stroke-width="1.5"/>
+                <circle cx="60" cy="60" r="53" fill="none" stroke="#b17c2c" stroke-width="1"/>
+                <text font-size="9" letter-spacing="1.8" fill="#14322f" font-family="Inter, sans-serif" font-weight="600">
+                  <textPath href="#sealPath" startOffset="0">THE HARBOUR HOUSE CAFE · WHITIANGA ·</textPath>
+                </text>
+                <text x="60" y="67" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="22" font-weight="600" fill="#14322f">1947</text>
+              </svg>
+            </div>
+          </div>
+          <figcaption class="hero-art-caption">
+            <span class="fig-no">Fig. 01</span>
+            <span>The deck under the pines — The Harbour House Cafe, Whitianga.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ========================== INFO STRIP ============================ -->
+    <section class="info-strip" aria-label="At a glance">
+      <div class="wrap info-grid">
+        <div class="info-cell">
+          <span class="info-label">Open daily</span>
+          <p class="info-value"><span data-bind="hours.openLabel"></span>–<span data-bind="hours.closeLabel"></span></p>
+        </div>
+        <div class="info-cell">
+          <span class="info-label">Kitchen</span>
+          <p class="info-value">Until <span data-bind="hours.kitchenLabel"></span></p>
+        </div>
+        <div class="info-cell">
+          <span class="info-label">Find us</span>
+          <p class="info-value"><span data-bind="business.address.short"></span></p>
+        </div>
+        <div class="info-cell">
+          <span class="info-label">Call us</span>
+          <p class="info-value"><a data-bind-href="business.phones.0.link"><span data-bind="business.phones.0.display"></span></a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= STORY ============================== -->
+    <section class="section story" id="story" aria-labelledby="story-title">
+      <div class="wrap story-grid">
+        <div class="story-copy">
+          <header class="section-head">
+            <p class="section-index"><span class="section-no">01</span> Our story</p>
+            <h2 id="story-title">A 1947 villa, reborn as a <em>harbourside</em> cafe.</h2>
+          </header>
+          <p class="lede">The building moved to Whitianga from Opito Bay in 1947 and began life as a wartime radar station. Today the renovated villa sits by Whitianga Wharf, overlooking the estuary — with a large deck, water views and a fire for the cooler months.</p>
+          <p>Breakfast and a seasonal lunch are made fresh on site every day, with the cafe’s own seasonal micro greens and vegetables. It is an easy walk from the Whitianga Ferry to Flaxmill Bay and Cooks Beach, and the pirate ship playground is close by for the kids.</p>
+          <ul class="check-list" role="list">
+            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Dogs welcome</li>
+            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Kids welcome — pirate ship playground nearby</li>
+            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Large deck with estuary views · fire in cooler months</li>
+            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Seats up to <span data-bind="business.seats"></span> inside and out</li>
+          </ul>
+        </div>
+
+        <!-- REAL PHOTO SLOT (optional): swap this typographic panel for an exterior photo of the villa. -->
+        <aside class="story-panel" aria-label="The cafe at sunset">
+          <img class="story-photo"
+            src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/49eeb32f-99aa-48e9-ba1e-a5265d6166d1/Harbour+House+Cafe+Whitianga.jpg?format=1500w"
+            alt="The Harbour House Cafe and its deck at sunset, with warm light glowing through the windows"
+            width="1499" height="842" loading="lazy">
+          <div class="story-panel-inner">
+            <p class="story-panel-label">Opito Bay → Whitianga</p>
+            <p class="story-year">1947</p>
+            <p class="story-panel-text">The year the building arrived in Whitianga — a former wartime radar station turned villa, now a cafe by the wharf.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============================== MENU ============================== -->
+    <section class="section menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="wrap">
+        <header class="section-head section-head--split">
+          <div>
+            <p class="section-index"><span class="section-no">02</span> The menu</p>
+            <h2 id="menu-title">Breakfast &amp; lunch, <em>all day</em> until 2:30pm.</h2>
+          </div>
+          <p class="section-intro">Made fresh on site. Filter by dietary need, or browse the full menu from the cafe’s website below.</p>
+        </header>
+
+        <!-- Seasonal specials — rendered from content.js -->
+        <div id="specials" class="specials" aria-label="Seasonal specials"></div>
+
+        <div class="menu-toolbar">
+          <div class="filter-chips" id="menuFilters" role="group" aria-label="Filter menu by dietary need"></div>
+          <p class="filter-status" id="filterStatus" role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="menu-card">
+          <!-- Menu rendered from content.js by app.js -->
+          <div id="menuRoot" class="menu-root"></div>
+          <div class="menu-foot">
+            <p class="menu-legend" id="menuLegend"></p>
+            <p class="menu-disclaimer">Menu transcribed from the cafe’s website (checked 29 Dec 2026). Prices, drinks and availability to be confirmed before launch.</p>
+          </div>
+        </div>
+
+        <div class="favourites">
+          <div class="favourites-head">
+            <h3 class="favourites-title">More regulars’ favourites</h3>
+            <p class="favourites-note" data-bind="favouritesNote"></p>
+          </div>
+          <ul class="favourites-list" id="favouritesList" role="list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= COFFEE & CABINET ======================= -->
+    <section class="section section--dark coffee" id="coffee" aria-labelledby="coffee-title">
+      <div class="wrap coffee-grid">
+        <div class="coffee-intro">
+          <header class="section-head">
+            <p class="section-index"><span class="section-no">03</span> Coffee &amp; cabinet</p>
+            <h2 id="coffee-title">Epic coffee. House-made baking, <em>every day</em>.</h2>
+          </header>
+          <p class="lede">Coffee is Café L’Affare — roasted in Wellington and poured by trained baristas. Order at the counter, and help yourself to the cabinet of house-made baking and a large selection of gluten-free, vegetarian, vegan and keto options.</p>
+          <p class="coffee-quote">“Fresh all-day meals, good food and great vibes.”</p>
+          <figure class="coffee-photo">
+            <img src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/34bf8a9e-1fde-418c-94bf-e7a72e44ede4/Cinnamon+Brioche+Harbour+House+Cafe+Whitianga.jpg?format=1000w"
+              alt="A cinnamon brioche topped with cream beside a flat white in a green cup on the deck"
+              width="1000" height="562" loading="lazy">
+          </figure>
+        </div>
+
+        <ul class="coffee-cards" role="list">
+          <li class="coffee-card">
+            <svg class="icon coffee-icon" aria-hidden="true" focusable="false"><use href="#i-coffee"/></svg>
+            <h3>Café L’Affare</h3>
+            <p>Wellington-roasted coffee, pulled by trained baristas.</p>
+          </li>
+          <li class="coffee-card">
+            <svg class="icon coffee-icon" aria-hidden="true" focusable="false"><use href="#i-cake"/></svg>
+            <h3>The cabinet</h3>
+            <p>Large cabinet selection — house-made baking and fresh food made on site daily.</p>
+          </li>
+          <li class="coffee-card">
+            <svg class="icon coffee-icon" aria-hidden="true" focusable="false"><use href="#i-leaf"/></svg>
+            <h3>From the garden</h3>
+            <p>Our own seasonal micro greens and vegetables.</p>
+          </li>
+          <li class="coffee-card">
+            <svg class="icon coffee-icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>
+            <h3>Dietary options</h3>
+            <p>Gluten-free, vegetarian, vegan and keto options available.</p>
+          </li>
+        </ul>
+
+        <ul class="gallery-strip" role="list" aria-label="Photos of food and baking at The Harbour House Cafe">
+          <li>
+            <img src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009873036-003ON3LIL0S7B8365V1E/Harbour+House+Cafe+Cake.jpeg?format=1000w"
+              alt="Salted caramel chocolate cake with whipped chocolate frosting, sliced on a white plate" width="999" height="1332" loading="lazy">
+          </li>
+          <li>
+            <img src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009868784-E7EGHVGYEFPQUR1XKR9T/Harbour+House+Cafe+Donuts.jpeg?format=1000w"
+              alt="Cream and jam filled doughnuts dusted with sugar on a dark platter" width="999" height="1332" loading="lazy">
+          </li>
+          <li>
+            <img src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009860271-ZJJZMN66CJ6R8LANXLGW/Harbour+House+Cafe+Bread.jpeg?format=1000w"
+              alt="Seeded sourdough loaves and white bread on a wooden table" width="999" height="1332" loading="lazy">
+          </li>
+          <li>
+            <img src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009862193-9CYCT0ULYPC6KAD53DYH/Harbour+House+Cafe+Beans.jpeg?format=1000w"
+              alt="House beans topped with a fried egg and grilled halloumi on a white plate" width="999" height="1500" loading="lazy">
+          </li>
+          <li>
+            <img src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009882976-TJECZ8H2P16VW33F9CHP/Harbour+House+Cafe+Salad+2.jpeg?format=1000w"
+              alt="Roast vegetable, chickpea and zucchini salad in a grey bowl" width="999" height="1332" loading="lazy">
+          </li>
+          <li>
+            <img src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009885227-EOQ6I5GHEEHH6HR20EDO/Harbour+House+Cafe+Bowl.jpeg?format=1000w"
+              alt="Salmon bowl with edamame, seaweed salad, pickled ginger and avocado" width="999" height="1500" loading="lazy">
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ==================== FUNCTIONS, CATERING & CAKES ================= -->
+    <section class="section functions" id="functions" aria-labelledby="functions-title">
+      <div class="wrap functions-grid">
+        <div class="functions-copy">
+          <header class="section-head">
+            <p class="section-index"><span class="section-no">04</span> Functions, catering &amp; cakes</p>
+            <h2 id="functions-title">Gather inside, on the deck, or <em>bring us to you</em>.</h2>
+          </header>
+          <p class="lede">From big family breakfasts and birthdays to baby showers and private functions, there is room for up to <span data-bind="business.seats"></span> guests inside and out.</p>
+          <p>Ask us about catering, birthday and speciality cakes, and cupcakes. Please note: the cafe does not hold a liquor licence.</p>
+          <div class="functions-actions">
+            <a class="btn btn--primary" data-bind-href="business.emailLink">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg>
+              Email an enquiry
+            </a>
+            <a class="btn btn--outline" data-bind-href="business.phones.0.link">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>
+              Call <span data-bind="business.phones.0.display"></span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="functions-card" aria-label="Functions at a glance">
+          <p class="functions-number"><span data-bind="business.seats"></span></p>
+          <p class="functions-number-label">seats inside &amp; out</p>
+          <hr class="rule">
+          <ul class="functions-list" role="list">
+            <li>Large bookings</li>
+            <li>Private functions</li>
+            <li>Birthdays</li>
+            <li>Baby showers</li>
+            <li>Catering</li>
+            <li>Birthday &amp; speciality cakes</li>
+            <li>Cupcakes</li>
+          </ul>
+          <p class="functions-note">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>
+            No liquor licence
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============================= REVIEWS ============================ -->
+    <section class="section section--tint reviews" id="reviews" aria-labelledby="reviews-title">
+      <div class="wrap">
+        <header class="section-head section-head--split">
+          <div>
+            <p class="section-index"><span class="section-no">05</span> Reviews</p>
+            <h2 id="reviews-title">What guests are <em>saying</em>.</h2>
+          </div>
+          <div class="reviews-summary" aria-label="Ratings summary">
+            <div class="reviews-score">
+              <span class="reviews-score-number" data-bind="rating.google.score"></span>
+              <div>
+                <span class="stars" aria-hidden="true">
+                  <svg class="icon icon--star"><use href="#i-star"/></svg>
+                  <svg class="icon icon--star"><use href="#i-star"/></svg>
+                  <svg class="icon icon--star"><use href="#i-star"/></svg>
+                  <svg class="icon icon--star"><use href="#i-star"/></svg>
+                  <svg class="icon icon--star icon--star-muted"><use href="#i-star"/></svg>
+                </span>
+                <p>Google · <span data-bind="rating.google.count"></span> reviews</p>
+              </div>
+            </div>
+            <div class="reviews-score reviews-score--fb">
+              <span class="reviews-score-number" data-bind="rating.facebook.score"></span>
+              <div>
+                <p>Facebook · <span data-bind="rating.facebook.count"></span> reviews</p>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <!-- Reviews rendered from content.js by app.js -->
+        <div class="reviews-grid" id="reviewsGrid"></div>
+        <p class="reviews-note" data-bind="reviewsNote"></p>
+      </div>
+    </section>
+
+    <!-- ============================== VISIT ============================= -->
+    <section class="section visit" id="visit" aria-labelledby="visit-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="section-index"><span class="section-no">06</span> Visit</p>
+          <h2 id="visit-title">Find us on <em>The Esplanade</em>.</h2>
+        </header>
+
+        <div class="visit-grid">
+          <div class="visit-info">
+            <div class="visit-block">
+              <h3 class="visit-label">Address</h3>
+              <p class="visit-address">
+                <span data-bind="business.address.line1"></span><br>
+                <span data-bind="business.address.line2"></span>
+              </p>
+              <a class="link-arrow" data-bind-href="links.directions" target="_blank" rel="noopener">
+                Get directions
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg>
+              </a>
+            </div>
+
+            <div class="visit-block">
+              <h3 class="visit-label">Hours</h3>
+              <table class="hours-table">
+                <caption class="sr-only">Opening hours</caption>
+                <tbody>
+                  <tr>
+                    <th scope="row" data-bind="hours.rangeLabel"></th>
+                    <td><span data-bind="hours.openTime"></span> – <span data-bind="hours.closeTime"></span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Kitchen</th>
+                    <td>Meals until <span data-bind="hours.kitchenTime"></span></td>
+                  </tr>
+                </tbody>
+              </table>
+              <p class="visit-small visit-small--note" data-bind="hours.holidayNote"></p>
+              <p class="visit-small">Live open/closed status is shown at the top of this page, on Whitianga time.</p>
+            </div>
+
+            <div class="visit-block">
+              <h3 class="visit-label">Contact</h3>
+              <ul class="contact-list" role="list">
+                <li>
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>
+                  <a data-bind-href="business.phones.0.link"><span data-bind="business.phones.0.display"></span></a>
+                  <span class="contact-tag">Cafe</span>
+                </li>
+                <li>
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg>
+                  <a data-bind-href="business.emailLink"><span data-bind="business.email"></span></a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="visit-block">
+              <h3 class="visit-label">Good to know</h3>
+              <ul class="service-list" role="list">
+                <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Order at the counter</li>
+                <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Cabinet food available</li>
+                <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Tell staff about allergies or intolerances</li>
+                <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Self-serve tap water</li>
+              </ul>
+            </div>
+          </div>
+
+          <figure class="visit-map">
+            <div class="map-frame">
+              <!-- Fallback shown behind the iframe if Google Maps is blocked or offline -->
+              <div class="map-fallback" aria-hidden="true">
+                <svg class="icon" focusable="false"><use href="#i-pin"/></svg>
+                <p><strong>Map preview</strong>11 The Esplanade, Whitianga 3510<br>Open the directions link below for the live map.</p>
+              </div>
+              <iframe
+                title="Google Map showing The Harbour House Cafe at 11 The Esplanade, Whitianga"
+                data-bind-src="links.mapEmbed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen></iframe>
+            </div>
+            <figcaption>Map via Google Maps · 11 The Esplanade, Whitianga</figcaption>
+            <a class="btn btn--primary btn--block" data-bind-href="links.directions" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg>
+              Get directions
+              <svg class="icon icon--end" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg>
+            </a>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================== FOOTER ============================= -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">The Harbour House Cafe</p>
+          <p class="footer-tag">Fresh all-day breakfast, seasonal lunch and epic coffee — on the estuary in Whitianga.</p>
+        </div>
+
+        <nav class="footer-col" aria-label="Footer">
+          <h3 class="footer-label">Explore</h3>
+          <ul role="list">
+            <li><a href="#story">Our story</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#coffee">Coffee &amp; cabinet</a></li>
+            <li><a href="#functions">Functions &amp; catering</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#visit">Visit</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-col">
+          <h3 class="footer-label">Find us</h3>
+          <p>
+            <span data-bind="business.address.line1"></span><br>
+            <span data-bind="business.address.line2"></span>
+          </p>
+          <p>
+            <a data-bind-href="business.phones.0.link"><span data-bind="business.phones.0.display"></span></a>
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-label">Elsewhere</h3>
+          <ul role="list">
+            <li>
+              <a data-bind-href="links.website" target="_blank" rel="noopener">
+                Official website
+                <svg class="icon icon--small" aria-hidden="true" focusable="false"><use href="#i-external"/></svg>
+              </a>
+            </li>
+            <li>
+              <a data-bind-href="links.facebook" target="_blank" rel="noopener">
+                Facebook
+                <svg class="icon icon--small" aria-hidden="true" focusable="false"><use href="#i-external"/></svg>
+              </a>
+            </li>
+            <li>
+              <a data-bind-href="links.instagram" target="_blank" rel="noopener">
+                Instagram
+                <svg class="icon icon--small" aria-hidden="true" focusable="false"><use href="#i-external"/></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-demo">
+        <p><strong>Concept demo.</strong> This is not the official website of The Harbour House Cafe. Menu, prices, hours and review excerpts are samples to be confirmed with the cafe before launch.</p>
+        <p class="footer-credit">
+          Concept demo by <a href="https://potowai.tech" target="_blank" rel="noopener">Alexis Fiolleau · potowai.tech</a>
+          <span aria-hidden="true"> · </span>
+          <span id="year">2026</span>
+        </p>
+        <p class="footer-photo">Photos from the cafe’s current website, demo only.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky mobile bottom bar: Call / Menu / Directions -->
+  <nav class="mobile-bar" aria-label="Quick actions">
+    <a class="mobile-bar-item mobile-bar-item--call" data-bind-href="business.phones.0.link">
+      <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>
+      <span>Call</span>
+    </a>
+    <a class="mobile-bar-item" href="#menu">
+      <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-list"/></svg>
+      <span>Menu</span>
+    </a>
+    <a class="mobile-bar-item" data-bind-href="links.directions" target="_blank" rel="noopener">
+      <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-nav"/></svg>
+      <span>Directions</span>
+    </a>
+  </nav>
+
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
