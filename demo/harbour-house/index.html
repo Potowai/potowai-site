@@ -364,6 +364,14 @@ h1 span { white-space: nowrap; }
 /* No scroll fade: content instant */
 .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
 
+/* Hero to menu transition */
+html { scroll-behavior: smooth; }
+.hero { position: sticky; top: 0; z-index: 0; }
+.hero-photo { will-change: transform; }
+main > section:not(.hero), footer { position: relative; z-index: 1; background: var(--cream); }
+#favourites { border-radius: 28px 28px 0 0; margin-top: -28px; box-shadow: 0 -18px 40px rgba(20,38,34,.18); }
+.site-header { transition: background .35s ease, box-shadow .35s ease; }
+
 </style>
 <script type="application/ld+json">
 {
@@ -1258,6 +1266,22 @@ h1 span { white-space: nowrap; }
         '<p class="loading">Menu unavailable here. Please call <a href="tel:+6478665637">07 866 5637</a>.</p>';
     });
 })();
+
+  /* Hero parallax */
+  var heroPhoto = document.querySelector(".hero-photo");
+  var heroOverlay = document.querySelector(".hero-overlay");
+  var ticking = false;
+  window.addEventListener("scroll", function () {
+    if (ticking) return; ticking = true;
+    requestAnimationFrame(function () {
+      var y = window.scrollY;
+      if (y < window.innerHeight) {
+        if (heroPhoto) heroPhoto.style.transform = "scale(1.14) translateY(" + (y * 0.28) + "px)";
+        if (heroOverlay) { heroOverlay.style.transform = "translateY(" + (y * -0.12) + "px)"; heroOverlay.style.opacity = Math.max(0, 1 - y / (window.innerHeight * 0.75)); }
+      }
+      ticking = false;
+    });
+  }, { passive: true });
 
 </script>
 </body>
