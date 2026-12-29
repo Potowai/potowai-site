@@ -399,6 +399,35 @@ main > section:not(.hero), footer { position: relative; z-index: 1; background: 
   .menu-nav { top: 68px; border-radius: 22px; }
 }
 
+/* Fix sticky hero edges */
+html, body { overflow-x: clip; }
+.hero { overflow: hidden; width: 100%; }
+main > section:not(.hero) { width: 100%; margin-left: 0; margin-right: 0; }
+#favourites { margin-top: -28px; }
+.section { max-width: none; }
+.section > * { max-width: 1080px; margin-left: auto; margin-right: auto; }
+main { max-width: none; margin: 0; padding: 0; position: relative; z-index: 1; background: var(--cream); border-radius: 28px 28px 0 0; margin-top: -28px; box-shadow: 0 -18px 40px rgba(20,38,34,.18); }
+main > section { max-width: 1120px; margin-left: auto; margin-right: auto; padding-left: 24px; padding-right: 24px; background: transparent; }
+#favourites, .favourites { margin-top: 0; box-shadow: none; border-radius: 0; }
+.menu-nav { flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; scrollbar-width: none; }
+.menu-nav::-webkit-scrollbar { display: none; }
+.menu-nav a { white-space: nowrap; }
+@media (min-width: 761px) { .menu-nav { justify-content: center; } }
+.scroll-hint { bottom: 44px; }
+@media (max-width: 760px) {
+  .menu-nav { padding: 8px 6px; gap: 2px; margin-left: -8px; margin-right: -8px; }
+  .menu-nav a { padding: 7px 9px; font-size: 12.5px; letter-spacing: 0; }
+}
+.menu-section { scroll-margin-top: 170px; }
+.menu-item-tags { white-space: nowrap; }
+.scroll-hint { display: none; }
+.site-header.scrolled { box-shadow: none; border-bottom: 1px solid var(--line); }
+
+main { width: 100%; max-width: none !important; padding: 0 !important; margin-left: 0 !important; margin-right: 0 !important; }
+body { background: var(--cream); }
+
+.favourites { scroll-margin-top: 96px; }
+
 </style>
 <script type="application/ld+json">
 {
@@ -455,7 +484,7 @@ main > section:not(.hero), footer { position: relative; z-index: 1; background: 
       </p>
     </div>
     <a class="hero-card" href="#menu">
-      <img src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009873036-003ON3LIL0S7B8365V1E/Harbour+House+Cafe+Cake.jpeg?format=750w" alt="House-made chocolate cake from the cabinet">
+      <img src="https://images.allaboutwhitianga.co.nz/thumbnail/640x640s/16/00/ad/harbour-house-cafe-whitianga-49-1599790727.webp" alt="House-made chocolate cake from the cabinet">
       <span>Cabinet cake, made here daily</span>
     </a>
     <span class="scroll-hint" aria-hidden="true">Scroll</span>
@@ -464,9 +493,9 @@ main > section:not(.hero), footer { position: relative; z-index: 1; background: 
   <section class="section favourites">
     <h2>Favourites</h2>
     <div class="fav-grid">
-      <a class="fav-card" href="#menu"><img src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009862193-9CYCT0ULYPC6KAD53DYH/Harbour+House+Cafe+Beans.jpeg?format=750w" alt="House-made beans on toast at Harbour House Cafe" loading="lazy"><span class="fav-name">The Big Breakfast</span><span class="fav-price">$26.50</span></a>
-      <a class="fav-card" href="#menu"><img src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009873036-003ON3LIL0S7B8365V1E/Harbour+House+Cafe+Cake.jpeg?format=750w" alt="Chocolate cake from the cabinet at Harbour House Cafe" loading="lazy"><span class="fav-name">Cabinet Cake</span><span class="fav-price">Daily</span></a>
-      <a class="fav-card" href="#menu"><img src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/34bf8a9e-1fde-418c-94bf-e7a72e44ede4/Cinnamon+Brioche+Harbour+House+Cafe+Whitianga.jpg?format=750w" alt="Cinnamon brioche and coffee at Harbour House Cafe" loading="lazy"><span class="fav-name">Coffee &amp; Brioche</span><span class="fav-price">L'Affare</span></a>
+      <a class="fav-card" href="#menu"><img src="https://cdn.checkle.com/venuePhotos/-NxTX_dqSbon3qU4qMiw/d355cc1a-e958-45d1-b46e-cf4acadd854c_1200x1200" alt="Big breakfast plate photographed by a customer at Harbour House Cafe" loading="lazy"><span class="fav-name">The Big Breakfast</span><span class="fav-price">$26.50</span></a>
+      <a class="fav-card" href="#menu"><img src="https://images.allaboutwhitianga.co.nz/thumbnail/640x640s/16/00/ad/harbour-house-cafe-whitianga-49-1599790727.webp" alt="Grilled halloumi and coffee photographed by a customer" loading="lazy"><span class="fav-name">Halloumi &amp; Coffee</span><span class="fav-price">Daily</span></a>
+      <a class="fav-card" href="#menu"><img src="https://itin-dev.wanderlogstatic.com/freeImage/VdT5ACJHqV1b9yPEPWZQwMUHhBrsNZqF" alt="Breakfast plate with fried eggs photographed by a customer" loading="lazy"><span class="fav-name">Eggs Your Way</span><span class="fav-price">$15</span></a>
     </div>
   </section>
 
@@ -1310,10 +1339,28 @@ main > section:not(.hero), footer { position: relative; z-index: 1; background: 
       if (y < window.innerHeight) {
         if (heroPhoto) heroPhoto.style.transform = "scale(1.14) translateY(" + (y * 0.28) + "px)";
         if (heroOverlay) { heroOverlay.style.transform = "translateY(" + (y * -0.12) + "px)"; heroOverlay.style.opacity = Math.max(0, 1 - y / (window.innerHeight * 0.75)); }
+        var heroCard = document.querySelector(".hero-card");
+        if (heroCard) heroCard.style.opacity = Math.max(0, 1 - y / (window.innerHeight * 0.45));
       }
       ticking = false;
     });
   }, { passive: true });
+
+  /* Menu nav active state */
+  function menuNavSpy() {
+    var links = document.querySelectorAll(".menu-nav a");
+    var secs = document.querySelectorAll(".menu-section[id]");
+    if (!links.length || !secs.length) return;
+    var current = secs[0].id;
+    secs.forEach(function (sec) {
+      if (sec.getBoundingClientRect().top < 220) current = sec.id;
+    });
+    links.forEach(function (a) {
+      a.classList.toggle("active", a.getAttribute("href") === "#" + current);
+    });
+  }
+  window.addEventListener("scroll", menuNavSpy, { passive: true });
+  setTimeout(menuNavSpy, 300);
 
 </script>
 </body>
