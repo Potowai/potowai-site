@@ -1,516 +1,154 @@
 <!doctype html>
 <html lang="en-NZ">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <!-- SEO / social. NOTE: these are static; keep them in sync with content.js. -->
-  <title>The Harbour House Cafe · Whitianga — Concept Demo</title>
-  <meta name="description" content="Concept demo for The Harbour House Cafe, Whitianga: fresh all-day food, house-made baking and L’Affare coffee at 11 The Esplanade, overlooking the estuary. Open daily 7am–3pm.">
-  <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#0F3F42">
-
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="The Harbour House Cafe — Concept Demo">
-  <meta property="og:title" content="The Harbour House Cafe · Whitianga — Concept Demo">
-  <meta property="og:description" content="Fresh all-day food, house-made baking and L’Affare coffee in a renovated 1947 radar station villa on Whitianga Wharf. Concept demo — menu and hours to confirm.">
-  <meta property="og:locale" content="en_NZ">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="The Harbour House Cafe · Whitianga — Concept Demo">
-  <meta name="twitter:description" content="Fresh all-day food, house-made baking and L’Affare coffee on Whitianga Wharf. Concept demo — menu and hours to confirm.">
-
-  <!-- Favicon (inline SVG, no extra request) -->
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F3F42'/%3E%3Cpath d='M12 32 32 16l20 16M18 32v16h28V32' fill='none' stroke='%23F8F2E6' stroke-width='4' stroke-linejoin='round'/%3E%3Crect x='28' y='36' width='8' height='12' fill='%23D98A5F'/%3E%3Cpath d='M8 54c4 0 4-2 8-2s4 2 8 2 4-2 8-2 4 2 8 2 4-2 8-2 4 2 8 2 4-2 8-2' fill='none' stroke='%23D98A5F' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
-
-  <!-- Fonts: Fraunces (display serif) + Inter (body) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="styles.css">
-
-  <!-- Restaurant structured data. Static: mirror any changes made in content.js. -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Restaurant",
-    "name": "The Harbour House Cafe",
-    "description": "Renovated villa cafe by Whitianga Wharf serving fresh all-day breakfast and seasonal lunch, house-made baking and Cafe L’Affare coffee.",
-    "servesCuisine": ["Cafe", "Breakfast", "Lunch"],
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "11 The Esplanade",
-      "addressLocality": "Whitianga",
-      "addressRegion": "Coromandel",
-      "postalCode": "3510",
-      "addressCountry": "NZ"
-    },
-    "telephone": "+64 7 866 5637",
-    "email": "harbourhousecafewhitianga@gmail.com",
-    "url": "https://harbourhousecafe.co.nz/",
-    "sameAs": [
-      "https://www.facebook.com/harbourhousecafewhitianga/",
-      "https://www.instagram.com/harbourhousecafe/"
-    ],
-    "openingHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-        "opens": "07:00",
-        "closes": "15:00"
-      }
-    ],
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.4",
-      "reviewCount": "564",
-      "bestRating": "5"
-    }
-  }
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harbour House Cafe | Whitianga Cafe, Breakfast, Lunch &amp; Coffee</title>
+<meta name="description" content="The Harbour House Cafe, 11 The Esplanade, Whitianga. Relaxed harbourside cafe serving breakfast and lunch daily 7am-3pm, L'Affare coffee, house-made cabinet food, gluten-free, vegetarian and vegan options. Dog and family friendly.">
+<!-- Demo only: remove noindex at launch, set canonical to https://harbourhousecafe.co.nz/ -->
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Harbour House Cafe, Whitianga">
+<meta property="og:description" content="Breakfast, lunch and L'Affare coffee by the Whitianga estuary. Open daily 7am-3pm at 11 The Esplanade.">
+<meta property="og:image" content="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009908762-WLYJ3F8BDTYRSO84DTPG/Harbour+House+Cafe+Pine+Trees.jpeg?format=1500w">
+<link rel="icon" href="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1583364595507-7R4IJA9H44G8DY0QYFWW/Harbour+House+Logo.png?format=100w">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["Restaurant", "CafeOrCoffeeShop"],
+  "name": "The Harbour House Cafe",
+  "description": "Relaxed harbourside cafe in Whitianga serving breakfast, lunch, L'Affare coffee and house-made cabinet food, with gluten-free, vegetarian, vegan and keto options.",
+  "url": "https://harbourhousecafe.co.nz/",
+  "telephone": "+64 7 866 5637",
+  "email": "harbourhousecafewhitianga@gmail.com",
+  "priceRange": "$$",
+  "servesCuisine": ["Cafe", "Breakfast", "Lunch", "Coffee"],
+  "address": {"@type": "PostalAddress", "streetAddress": "11 The Esplanade", "addressLocality": "Whitianga", "addressRegion": "Coromandel", "postalCode": "3510", "addressCountry": "NZ"},
+  "geo": {"@type": "GeoCoordinates", "latitude": -36.83297, "longitude": 175.707581},
+  "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "07:00", "closes": "15:00"}],
+  "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.4", "reviewCount": "564"},
+  "sameAs": ["https://www.facebook.com/harbourhousecafewhitianga/", "https://www.instagram.com/harbourhousecafe/"],
+  "acceptsReservations": "True",
+  "amenityFeature": [
+    {"@type": "LocationFeatureSpecification", "name": "Outdoor deck seating"},
+    {"@type": "LocationFeatureSpecification", "name": "Dog friendly"},
+    {"@type": "LocationFeatureSpecification", "name": "Family friendly, high chairs"},
+    {"@type": "LocationFeatureSpecification", "name": "Wheelchair accessible"},
+    {"@type": "LocationFeatureSpecification", "name": "Gluten-free and vegan options"}
+  ]
+}
+</script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+<p class="demo-line">Concept demo by Alexis Fiolleau, not the official site. Menu and hours to confirm.</p>
 
-  <!-- Inline SVG icon sprite (no emoji, no icon font). -->
-  <svg xmlns="http://www.w3.org/2000/svg" class="icon-sprite" aria-hidden="true" focusable="false">
-    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></symbol>
-    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
-    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
-    <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></symbol>
-    <symbol id="i-fork" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v6a2.5 2.5 0 0 0 5 0V3"/><path d="M8.5 3v18"/><path d="M17 3c-1.6 1.8-2.5 4-2.5 6.5 0 1.7.8 2.8 2 3.5V21"/><path d="M17 3v9"/></symbol>
-    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
-    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4 6.2 20.5l1.1-6.5L2.6 9.4l6.5-.9L12 2.6Z"/></symbol>
-    <symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-    <symbol id="i-arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
-    <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9"/><path d="M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
-    <symbol id="i-cake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/><path d="M7 8v3M12 8v3M17 8v3M7 4h.01M12 4h.01M17 4h.01"/></symbol>
-    <symbol id="i-coffee" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v2M10 2v2M14 2v2"/></symbol>
-    <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 4 13c0-5 4-8 16-9-1 12-5 16-9 16Z"/><path d="M4 21c3-6 7-9 12-11"/></symbol>
-    <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 11v5M12 8h.01"/></symbol>
-    <symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
-  </svg>
-
-  <!-- Required demo ribbon -->
-  <div class="demo-ribbon" role="note" aria-label="Demo notice">
-    <div class="container">
-      <p data-bind="demoNotice">Concept demo — not the official site. Menu and hours to confirm before launch.</p>
-    </div>
-  </div>
-
-  <!-- Sticky header / primary nav -->
-  <header class="site-header" id="top">
-    <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="The Harbour House Cafe — back to top">
-        <img class="brand__mark brand__mark--logo" data-bind-src="business.logoUrl" data-bind-alt="business.logoAlt" src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1583364595507-7R4IJA9H44G8DY0QYFWW/Harbour+House+Logo.png?format=750w" alt="The Harbour House Cafe logo" width="680" height="680" loading="lazy" decoding="async">
-        <span class="brand__text">
-          <span class="brand__name">The Harbour House</span>
-          <span class="brand__sub">Cafe · Whitianga</span>
-        </span>
-      </a>
-
-      <nav class="site-nav" aria-label="Primary">
-        <ul>
-          <li><a href="#story">Story</a></li>
-          <li><a href="#menu">Menu</a></li>
-          <li><a href="#coffee">Coffee</a></li>
-          <li><a href="#functions">Functions</a></li>
-          <li><a href="#reviews">Reviews</a></li>
-          <li><a href="#visit">Visit</a></li>
-        </ul>
-      </nav>
-
-      <a class="btn btn--primary header-call" data-bind-href="business.phones.0.href" href="tel:+6478665637">
-        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>
-        <span data-bind="business.phones.0.display">07 866 5637</span>
-      </a>
-    </div>
-  </header>
-
-  <main id="main">
-    <!-- ============================== HERO ============================== -->
-    <section class="hero" id="home" aria-labelledby="hero-title">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow" data-bind="hero.eyebrow">Whitianga · The Esplanade</p>
-          <h1 id="hero-title"><span data-bind="hero.titleLead">The </span><em data-bind="hero.titleEm">Harbour House</em><span data-bind="hero.titleTail"> Cafe</span></h1>
-          <p class="hero-promise" data-bind="hero.promise">Fresh all-day plates, house-made baking and epic coffee in a renovated villa on Whitianga Wharf.</p>
-
-          <div class="hero-meta">
-            <p class="status-pill" id="open-pill" role="status" aria-live="polite" data-state="loading">
-              <span class="status-pill__dot" aria-hidden="true"></span>
-              <span id="open-pill-text">Checking today’s hours…</span>
-            </p>
-            <p class="rating-badge">
-              <svg class="icon rating-badge__star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg>
-              <span class="visually-hidden">Rated</span>
-              <strong class="rating-badge__score" data-bind="rating.value">4.4</strong>
-              <span class="rating-badge__text"><span data-bind="rating.source">Google</span> · <span data-bind="rating.count">564</span> reviews</span>
-            </p>
-          </div>
-
-          <div class="hero-actions">
-            <a class="btn btn--accent" data-bind-href="business.phones.0.href" href="tel:+6478665637">
-              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>
-              <span><span data-bind="hero.callCta">Call</span> <span data-bind="business.phones.0.display">07 866 5637</span></span>
-            </a>
-            <a class="btn btn--outline" href="#menu">
-              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-down"/></svg>
-              <span data-bind="hero.menuCta">See menu</span>
-            </a>
-            <a class="link-arrow" data-bind-href="business.directionsUrl" href="https://www.google.com/maps/dir/?api=1&amp;destination=11+The+Esplanade%2C+Whitianga+3510%2C+New+Zealand" target="_blank" rel="noopener">
-              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg>
-              <span data-bind="hero.directionsCta">Directions</span>
-            </a>
-          </div>
-        </div>
-
-        <figure class="hero-art">
-          <div class="hero-art__frame">
-            <img class="hero-art__img" data-bind-src="hero.imageSrc" data-bind-alt="hero.imageAlt" src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009908762-WLYJ3F8BDTYRSO84DTPG/Harbour+House+Cafe+Pine+Trees.jpeg?format=1500w" alt="Sunny timber deck with picnic tables and palm trees at The Harbour House Cafe, Whitianga." width="1440" height="1800" fetchpriority="high" decoding="async">
-          </div>
-          <figcaption data-bind="hero.imageCaption">The deck under the palms</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- ============================ INFO STRIP ============================ -->
-    <section class="info-strip" aria-label="Cafe essentials">
-      <div class="container">
-        <ul class="info-grid" id="info-strip"></ul>
-      </div>
-    </section>
-
-    <!-- ============================== STORY ============================== -->
-    <section class="section section--paper story" id="story" aria-labelledby="story-title">
-      <div class="container split">
-        <div class="split__copy">
-          <p class="eyebrow" data-bind="story.eyebrow">Our place</p>
-          <h2 id="story-title" data-bind="story.title">A 1947 radar station, now a wharf-side villa</h2>
-          <div class="prose" id="story-paragraphs"></div>
-          <dl class="facts" id="story-facts"></dl>
-        </div>
-        <figure class="illus">
-          <div class="illus__frame">
-            <img class="illus__img" data-bind-src="story.imageSrc" data-bind-alt="story.imageAlt" src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/49eeb32f-99aa-48e9-ba1e-a5265d6166d1/Harbour+House+Cafe+Whitianga.jpg?format=1500w" alt="The deck and Whitianga waterfront at sunset, with warm lights glowing under a pink and orange sky." width="1500" height="843" loading="lazy" decoding="async">
-          </div>
-          <figcaption data-bind="story.imageCaption">The deck at sunset</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- ============================== MENU =============================== -->
-    <section class="section menu-section" id="menu" aria-labelledby="menu-title">
-      <div class="container menu-layout">
-        <div class="menu-aside">
-          <p class="eyebrow" data-bind="menu.eyebrow">All-day menu</p>
-          <h2 id="menu-title" data-bind="menu.title">Breakfast &amp; seasonal lunch</h2>
-          <p class="lead" data-bind="menu.intro">All-day breakfast and lunch, served every day until 2:30pm. Prices in NZ dollars.</p>
-
-          <h3 class="filter-heading" id="menu-filter-heading">Filter by dietary option</h3>
-          <div class="menu-filters" id="menu-filters" role="group" aria-labelledby="menu-filter-heading" data-bind-aria="menu.filtersLabel"></div>
-          <p class="menu-status" id="menu-status" role="status" aria-live="polite"></p>
-
-          <p class="fine-note" data-bind="menu.filterNote">“GF available” means a gluten-free option is available on request. “Vegan available” means a vegan version is available. Please tell staff about allergies and intolerances before ordering.</p>
-          <p class="sample-note" data-bind="menu.sampleNote">Full menu from the cafe’s official website, checked 29 Dec 2026. Prices in NZD. Confirm items and prices with the cafe before launch.</p>
-          <div class="menu-ordering" id="menu-ordering"></div>
-        </div>
-
-        <div class="menu-board" id="menu-list" aria-live="off"></div>
-      </div>
-    </section>
-
-    <!-- ========================= CABINET & COFFEE ======================== -->
-    <section class="section section--paper coffee" id="coffee" aria-labelledby="coffee-title">
-      <div class="container split split--reverse">
-        <figure class="illus illus--coffee">
-          <div class="illus__frame">
-            <img class="illus__img" data-bind-src="cabinet.imageSrc" data-bind-alt="cabinet.imageAlt" src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/34bf8a9e-1fde-418c-94bf-e7a72e44ede4/Cinnamon+Brioche+Harbour+House+Cafe+Whitianga.jpg?format=1000w" alt="A flat white coffee beside a cream-topped cinnamon brioche on a timber table." width="1000" height="563" loading="lazy" decoding="async">
-          </div>
-          <figcaption data-bind="cabinet.imageCaption">A flat white and cinnamon brioche</figcaption>
-        </figure>
-
-        <div class="split__copy">
-          <p class="eyebrow" data-bind="cabinet.eyebrow">Cabinet &amp; coffee</p>
-          <h2 id="coffee-title" data-bind="cabinet.title">House-made baking &amp; L’Affare coffee</h2>
-          <div class="prose" id="cabinet-paragraphs"></div>
-          <div class="favourites">
-            <h3 class="favourites__title" data-bind="cabinet.favouritesTitle">Reviewers often mention</h3>
-            <ul class="pill-list" id="cabinet-favourites"></ul>
-            <p class="fine-note" data-bind="cabinet.favouritesNote">Not all of these are on the menu every day — ask what is in the cabinet.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================= GALLERY ============================= -->
-    <section class="section gallery-section" id="gallery" aria-labelledby="gallery-title">
-      <div class="container">
-        <div class="section-head gallery-head">
-          <div>
-            <p class="eyebrow" data-bind="gallery.eyebrow">Gallery</p>
-            <h2 id="gallery-title" data-bind="gallery.title">From the kitchen &amp; cabinet</h2>
-          </div>
-        </div>
-        <div class="gallery-grid" id="gallery-grid"></div>
-      </div>
-    </section>
-
-    <!-- ======================= FUNCTIONS / CATERING ====================== -->
-    <section class="section section--dark functions" id="functions" aria-labelledby="functions-title">
-      <div class="container split">
-        <div class="split__copy">
-          <p class="eyebrow" data-bind="functions.eyebrow">Gather here</p>
-          <h2 id="functions-title" data-bind="functions.title">Functions, catering &amp; cakes</h2>
-          <p class="lead" data-bind="functions.intro">Book the villa for a private function, birthday or baby shower, or ask us to cater. The cafe seats up to 80 people inside and out, and large bookings are welcome.</p>
-          <ul class="feature-list" id="functions-points"></ul>
-          <p class="notice" id="functions-note">
-            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-info"/></svg>
-            <span data-bind="functions.noLiquorNote">Please note: the cafe does not hold a liquor licence.</span>
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn--light" data-bind-href="business.emailEnquiryHref" href="mailto:harbourhousecafewhitianga@gmail.com?subject=Function%20or%20catering%20enquiry">
-              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg>
-              <span data-bind="functions.emailCta">Email an enquiry</span>
-            </a>
-            <a class="btn btn--outline-light" data-bind-href="business.phones.0.href" href="tel:+6478665637">
-              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>
-              <span><span data-bind="functions.callCta">Call</span> <span data-bind="business.phones.0.display">07 866 5637</span></span>
-            </a>
-          </div>
-        </div>
-        <figure class="illus illus--dark">
-          <!-- REAL PHOTO DROP-IN: replace the <svg> below with
-               <img class="illus__img" src="images/deck.jpg" alt="The deck at The Harbour House Cafe" width="1040" height="800"> -->
-          <div class="illus__frame">
-            <svg viewBox="0 0 520 400" role="img" data-bind-aria="functions.imageAlt" aria-label="Illustration of the cafe deck with a table, two chairs and an umbrella, looking out over the estuary." preserveAspectRatio="xMidYMid slice">
-              <rect width="520" height="400" fill="#F4E7D2"/>
-              <circle cx="420" cy="82" r="40" fill="#DA8A5F"/>
-              <g fill="#FBF4E7">
-                <rect x="46" y="60" width="92" height="13" rx="6.5"/>
-                <rect x="70" y="47" width="50" height="13" rx="6.5"/>
-              </g>
-              <g fill="none" stroke="#1F4C4D" stroke-width="2.2" stroke-linecap="round">
-                <path d="M130 96c6-6 12-6 18 0 6-6 12-6 18 0"/>
-              </g>
-              <path d="M0 190c64-30 120-42 184-28 58 12 96 32 150 28 62-4 112-38 186-32v88H0Z" fill="#A9C1B2"/>
-              <path d="M0 216c80-24 150-22 224-4 60 14 110 16 164 2 52-14 94-22 132-16v58H0Z" fill="#7C9F94"/>
-              <rect y="248" width="520" height="76" fill="#2E6E6C"/>
-              <path d="M0 266c52-8 96 8 148 0s96-8 148 0 96 8 148 0 52-4 76 0v9c-52-6-96 6-148 6s-96-6-148 0-96 4-148 0-52-4-76 0Z" fill="#3C7E7A"/>
-              <g fill="none" stroke="#8FC0B6" stroke-width="3" stroke-linecap="round" opacity=".75">
-                <path d="M40 284h44"/>
-                <path d="M430 280h40"/>
-              </g>
-              <!-- deck railing -->
-              <rect x="24" y="220" width="472" height="8" rx="3" fill="#7A5034"/>
-              <g fill="#7A5034">
-                <rect x="24" y="220" width="10" height="86"/>
-                <rect x="160" y="220" width="10" height="86"/>
-                <rect x="350" y="220" width="10" height="86"/>
-                <rect x="486" y="220" width="10" height="86"/>
-              </g>
-              <g stroke="#8C5E3B" stroke-width="3">
-                <path d="M56 228v70M88 228v70M120 228v70M200 228v70M236 228v70M272 228v70M308 228v70M386 228v70M422 228v70M456 228v70"/>
-              </g>
-              <!-- deck floor -->
-              <path d="M24 306h472l24 94H0Z" fill="#C99B69"/>
-              <path d="M24 306h472v9H24Z" fill="#8C5E3B"/>
-              <g stroke="#A87C50" stroke-width="3">
-                <path d="M70 315 48 400M150 315l-16 85M250 315v85M350 315l16 85M430 315l24 85"/>
-              </g>
-              <!-- umbrella -->
-              <path d="M264 312V150" stroke="#143C3E" stroke-width="6" stroke-linecap="round"/>
-              <path d="M138 170c18-64 72-96 126-96s108 32 126 96Z" fill="#B44E2B"/>
-              <path d="M264 74c-22 20-38 56-44 96M264 74c22 20 38 56 44 96M264 74v96" fill="none" stroke="#F8F2E6" stroke-width="4" stroke-linecap="round"/>
-              <path d="M138 170h252" stroke="#8F3618" stroke-width="5" stroke-linecap="round"/>
-              <circle cx="264" cy="70" r="7" fill="#143C3E"/>
-              <!-- table -->
-              <ellipse cx="264" cy="318" rx="76" ry="16" fill="#FBF3E3" stroke="#143C3E" stroke-width="4"/>
-              <path d="M252 334h24l6 62h-36Z" fill="#8C5E3B" stroke="#143C3E" stroke-width="3.5"/>
-              <ellipse cx="264" cy="392" rx="42" ry="8" fill="#8C5E3B"/>
-              <!-- cup on table -->
-              <rect x="244" y="296" width="16" height="14" rx="3" fill="#F8F2E6" stroke="#143C3E" stroke-width="2.5"/>
-              <path d="M260 300c7 0 7 8 0 8" fill="none" stroke="#143C3E" stroke-width="2.5"/>
-              <!-- chairs -->
-              <g stroke="#143C3E" stroke-width="3.5" fill="#2F6E68" stroke-linejoin="round">
-                <path d="M150 304h40v40h-40Z"/>
-                <path d="M150 344v34M190 344v34M190 304l16-30h-40l16 30Z"/>
-                <path d="M338 304h40v40h-40Z"/>
-                <path d="M338 344v34M378 344v34M338 304l16-30h-46l16 30Z"/>
-              </g>
-              <!-- potted plant -->
-              <g>
-                <path d="M444 396h34l-5-30h-24Z" fill="#B44E2B" stroke="#143C3E" stroke-width="3"/>
-                <path d="M461 366c-14-16-14-34-4-52 6 14 8 32 4 52 8-18 20-28 36-30-6 20-18 30-36 30Z" fill="#2F6E68" stroke="#143C3E" stroke-width="3" stroke-linejoin="round"/>
-              </g>
-              <!-- foreground grass -->
-              <path d="M0 400v-28c20 6 32 16 40 28Z" fill="#1C5252"/>
-            </svg>
-          </div>
-          <figcaption data-bind="functions.imageCaption">Illustrated: the deck at The Harbour House</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- ============================= REVIEWS ============================= -->
-    <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <p class="eyebrow" data-bind="reviews.eyebrow">Google reviews</p>
-            <h2 id="reviews-title" data-bind="reviews.title">What guests are saying</h2>
-          </div>
-          <p class="section-head__intro" data-bind="reviews.intro">A few recent comments from Google and the cafe’s website. Ratings checked 29 Dec 2026.</p>
-        </div>
-        <div class="reviews-grid" id="reviews-grid"></div>
-        <p class="fine-note reviews-note" data-bind="reviews.note">Google excerpts are lightly edited for length, names as shown on Google. Reviews marked “via cafe website” are paraphrased from the cafe’s About page.</p>
-      </div>
-    </section>
-
-    <!-- ============================== VISIT ============================== -->
-    <section class="section section--paper visit" id="visit" aria-labelledby="visit-title">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <p class="eyebrow" data-bind="visit.eyebrow">Visit</p>
-            <h2 id="visit-title" data-bind="visit.title">Find us on The Esplanade</h2>
-          </div>
-          <p class="section-head__intro" data-bind="visit.intro">Right beside Whitianga Wharf, overlooking the estuary. An easy walk from the Whitianga Ferry (Flaxmill Bay / Cooks Beach) and close to the pirate ship playground.</p>
-        </div>
-
-        <div class="visit-grid">
-          <div class="visit-info">
-            <div class="visit-block">
-              <h3 id="hours-title"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><span data-bind="visit.hoursTitle">Opening hours</span></h3>
-              <table class="hours-table" aria-labelledby="hours-title">
-                <caption class="visually-hidden">Opening hours by day</caption>
-                <tbody id="hours-body"></tbody>
-              </table>
-              <ul class="visit-notes" id="hours-notes"></ul>
-            </div>
-
-            <div class="visit-block">
-              <h3><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg><span data-bind="visit.contactTitle">Contact</span></h3>
-              <address class="contact-block">
-                <p class="contact-address">
-                  <span data-bind="business.address.line1">11 The Esplanade</span><br>
-                  <span data-bind="business.address.line2">Whitianga 3510</span><br>
-                  <span data-bind="business.address.region">Coromandel, New Zealand</span>
-                </p>
-                <ul class="contact-list" id="visit-phones"></ul>
-                <p class="contact-list">
-                  <a class="contact-link" data-bind-href="business.emailHref" href="mailto:harbourhousecafewhitianga@gmail.com">
-                    <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg>
-                    <span data-bind-email="business.email">harbourhousecafewhitianga@gmail.com</span>
-                  </a>
-                </p>
-              </address>
-              <p class="visit-directions">
-                <a class="btn btn--primary" data-bind-href="business.directionsUrl" href="https://www.google.com/maps/dir/?api=1&amp;destination=11+The+Esplanade%2C+Whitianga+3510%2C+New+Zealand" target="_blank" rel="noopener">
-                  <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg>
-                  <span data-bind="visit.directionsCta">Get directions</span>
-                </a>
-                <span class="fine-note" data-bind="visit.directionsNote">Opens in Google Maps.</span>
-              </p>
-            </div>
-          </div>
-
-          <div class="visit-map">
-            <div class="visit-map__frame">
-              <iframe id="map-frame" data-bind-src="business.mapEmbedUrl" data-bind-title="visit.mapTitle" title="Google map showing The Harbour House Cafe at 11 The Esplanade, Whitianga" src="https://www.google.com/maps?q=11+The+Esplanade%2C+Whitianga+3510%2C+New+Zealand&amp;z=15&amp;output=embed" width="600" height="480" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-            </div>
-            <p class="fine-note map-note"><span data-bind="visit.mapNote">Map loads from Google Maps.</span> <a href="https://www.google.com/maps/dir/?api=1&amp;destination=11+The+Esplanade%2C+Whitianga+3510%2C+New+Zealand" target="_blank" rel="noopener" data-bind-href="business.directionsUrl">Get directions<span class="visually-hidden"> (opens in a new tab)</span></a></p>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- ============================== FOOTER ============================== -->
-  <footer class="site-footer" aria-label="Site footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a class="brand brand--footer" href="#top" aria-label="The Harbour House Cafe — back to top">
-            <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
-              <rect width="48" height="48" rx="12" fill="#F8F2E6"/>
-              <path d="M10 22 24 10l14 12" fill="none" stroke="#0F3F42" stroke-width="2.6" stroke-linejoin="round"/>
-              <path d="M14 22v14h20V22" fill="none" stroke="#0F3F42" stroke-width="2.6" stroke-linejoin="round"/>
-              <rect x="21" y="27" width="6" height="9" fill="#B44E2B"/>
-              <path d="M8 40c3 0 3-2 6-2s3 2 6 2 3-2 6-2 3 2 6 2 3-2 6-2 3 2 6 2" fill="none" stroke="#D98A5F" stroke-width="2" stroke-linecap="round"/>
-            </svg>
-            <span class="brand__text">
-              <span class="brand__name">The Harbour House</span>
-              <span class="brand__sub">Cafe · Whitianga</span>
-            </span>
-          </a>
-          <p class="footer-blurb" data-bind="footer.blurb">Fresh all-day food, house-made baking and epic coffee beside Whitianga Wharf.</p>
-        </div>
-
-        <nav class="footer-col" aria-label="Footer navigation">
-          <h2 class="footer-heading" data-bind="footer.exploreTitle">Explore</h2>
-          <ul>
-            <li><a href="#story">Story</a></li>
-            <li><a href="#menu">Menu</a></li>
-            <li><a href="#coffee">Cabinet &amp; coffee</a></li>
-            <li><a href="#functions">Functions &amp; catering</a></li>
-            <li><a href="#reviews">Reviews</a></li>
-            <li><a href="#visit">Visit</a></li>
-          </ul>
-        </nav>
-
-        <div class="footer-col">
-          <h2 class="footer-heading" data-bind="footer.contactTitle">Contact</h2>
-          <ul>
-            <li><a data-bind-href="business.phones.0.href" href="tel:+6478665637"><span data-bind="business.phones.0.display">07 866 5637</span></a></li>
-            <li><a data-bind-href="business.emailHref" href="mailto:harbourhousecafewhitianga@gmail.com"><span data-bind="business.email">harbourhousecafewhitianga@gmail.com</span></a></li>
-            <li class="footer-address"><span data-bind="business.address.line1">11 The Esplanade</span><br><span data-bind="business.address.line2">Whitianga 3510</span></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h2 class="footer-heading" data-bind="footer.followTitle">Links</h2>
-          <ul>
-            <li><a data-bind-href="business.officialSite.url" href="https://harbourhousecafe.co.nz/" target="_blank" rel="noopener"><span data-bind="business.officialSite.label">harbourhousecafe.co.nz</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
-            <li><a data-bind-href="business.facebook.url" href="https://www.facebook.com/harbourhousecafewhitianga/" target="_blank" rel="noopener"><span data-bind="business.facebook.label">Facebook</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
-            <li><a data-bind-href="business.instagram.url" href="https://www.instagram.com/harbourhousecafe/" target="_blank" rel="noopener"><span data-bind="business.instagram.label">Instagram</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="footer-demo" role="note" aria-label="Demo disclosure">
-        <p><strong data-bind="footer.demoTitle">Concept demo</strong> <span data-bind="footer.demoText">This is a concept demo for The Harbour House Cafe. It is not the official website, and the menu, hours and details shown here must be confirmed with the cafe before launch.</span></p>
-      </div>
-
-      <div class="footer-bottom">
-        <p class="footer-photo" data-bind="footer.photoCredit">Photos from the cafe’s current website, demo only.</p>
-        <p data-bind="footer.updated">Content checked 29 Dec 2026 from public listings and the cafe’s website.</p>
-        <p class="footer-credit">
-          <span data-bind="footer.creditLead">Demo design by</span>
-          <a data-bind-href="footer.creditUrl" href="https://potowai.tech" target="_blank" rel="noopener"><span data-bind="footer.creditName">Alexis Fiolleau</span> · <span data-bind="footer.creditSite">potowai.tech</span></a>
-        </p>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Sticky mobile bottom bar: Call, Menu, Directions -->
-  <nav class="mobile-bar" aria-label="Quick actions">
-    <a class="mobile-bar__item" data-bind-href="business.phones.0.href" href="tel:+6478665637">
-      <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>
-      <span>Call</span>
-    </a>
-    <a class="mobile-bar__item" href="#menu">
-      <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-book"/></svg>
-      <span>Menu</span>
-    </a>
-    <a class="mobile-bar__item" data-bind-href="business.directionsUrl" href="https://www.google.com/maps/dir/?api=1&amp;destination=11+The+Esplanade%2C+Whitianga+3510%2C+New+Zealand" target="_blank" rel="noopener">
-      <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg>
-      <span>Directions</span>
-    </a>
+<header class="site-header">
+  <a class="logo" href="#top" aria-label="Harbour House Cafe, home">
+    <img src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1583364595507-7R4IJA9H44G8DY0QYFWW/Harbour+House+Logo.png?format=750w" alt="Harbour House Cafe logo" width="120" height="120">
+  </a>
+  <nav class="main-nav" aria-label="Main">
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#functions">Functions</a>
+    <a href="#hours">Hours</a>
+    <a href="#contact">Contact</a>
   </nav>
+  <a class="header-phone" href="tel:+6478665637">07 866 5637</a>
+</header>
 
-  <!-- content.js first (all editable data), then app.js (renders the page). -->
-  <script src="content.js"></script>
-  <script src="app.js"></script>
+<main id="top">
+  <section class="hero">
+    <img class="hero-photo" src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009908762-WLYJ3F8BDTYRSO84DTPG/Harbour+House+Cafe+Pine+Trees.jpeg?format=1500w" alt="Picnic tables on the sunlit deck at Harbour House Cafe, with palm trees and the Whitianga hills behind" fetchpriority="high">
+    <h1>The Harbour House Cafe</h1>
+    <p class="hero-sub">11 The Esplanade, Whitianga</p>
+    <p class="hero-hours">Open 7 days &nbsp;·&nbsp; 7am – 3pm <span id="open-status" class="open-status" aria-live="polite"></span></p>
+    <p class="hero-rating">Rated 4.4 on Google from 564 reviews</p>
+    <p class="hero-actions">
+      <a class="button" href="#menu">View menu</a>
+      <a class="button button-outline" href="tel:+6478665637">Call us</a>
+      <a class="button button-outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=The+Harbour+House+Cafe+11+The+Esplanade+Whitianga" target="_blank" rel="noopener">Directions</a>
+    </p>
+  </section>
+
+  <section class="section welcome">
+    <p id="welcome-text">The Harbour House Cafe is a relaxed, family-friendly cafe on The Esplanade in Whitianga, overlooking the estuary. We serve breakfast and lunch every day, with L'Affare coffee, house-made baking and fresh cabinet food. Gluten-free, vegetarian, vegan and keto options, a big sunny deck, and dogs welcome.</p>
+  </section>
+
+  <section class="section" id="menu">
+    <h2>Menu</h2>
+    <p class="section-intro" id="menu-intro">Breakfast and lunch served until 2:30pm. Order at the counter.</p>
+    <p class="filters" role="group" aria-label="Filter menu by dietary option">
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="vegetarian" aria-pressed="false">Vegetarian</button>
+      <button type="button" data-filter="vegan" aria-pressed="false">Vegan</button>
+      <button type="button" data-filter="gluten-free" aria-pressed="false">Gluten-free</button>
+      <button type="button" data-filter="kids" aria-pressed="false">Kids</button>
+    </p>
+    <div id="menu-list"><p class="loading">Loading menu…</p></div>
+    <p class="menu-key">GF gluten free &nbsp;·&nbsp; GFA gluten free available &nbsp;·&nbsp; V vegetarian &nbsp;·&nbsp; VG vegan &nbsp;·&nbsp; VGA vegan available. Please tell staff about allergies or intolerances.</p>
+  </section>
+
+  <section class="section" id="about">
+    <h2>About</h2>
+    <img class="wide-photo" id="about-photo" src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/49eeb32f-99aa-48e9-ba1e-a5265d6166d1/Harbour+House+Cafe+Whitianga.jpg?format=1500w" alt="Sunset over the deck and estuary at Harbour House Cafe, with string lights and picnic tables" loading="lazy">
+    <div id="about-text"></div>
+  </section>
+
+  <section class="section" id="coffee">
+    <h2>Coffee &amp; Cabinet</h2>
+    <div id="coffee-text"></div>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <section class="section" id="functions">
+    <h2>Functions &amp; Catering</h2>
+    <div id="functions-text"></div>
+    <p><a class="button" href="tel:+6478665637">Call 07 866 5637</a></p>
+  </section>
+
+  <section class="section" id="reviews">
+    <h2>Reviews</h2>
+    <p class="section-intro">4.4 on Google, 564 reviews. 4.8 on Facebook.</p>
+    <div id="reviews-list"></div>
+  </section>
+
+  <section class="section" id="faq">
+    <h2>Good to Know</h2>
+    <div id="faq-list"></div>
+  </section>
+
+  <section class="section" id="hours">
+    <h2>Hours</h2>
+    <p class="hours-big">Monday – Sunday<br>7am – 3pm</p>
+    <p>Kitchen and menu until 2:30pm.<br>Public holidays may differ, please check our Facebook or Instagram.</p>
+  </section>
+
+  <section class="section" id="contact">
+    <h2>Contact</h2>
+    <p class="contact-lines">
+      11 The Esplanade, Whitianga 3510<br>
+      <a href="tel:+6478665637">07 866 5637</a><br>
+      <a href="mailto:harbourhousecafewhitianga@gmail.com">harbourhousecafewhitianga@gmail.com</a>
+    </p>
+    <p class="social-links">
+      <a href="https://www.facebook.com/harbourhousecafewhitianga/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.instagram.com/harbourhousecafe/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.google.com/maps/dir/?api=1&amp;destination=The+Harbour+House+Cafe+11+The+Esplanade+Whitianga" target="_blank" rel="noopener">Get directions</a>
+    </p>
+    <iframe class="map" title="Map, The Harbour House Cafe, 11 The Esplanade, Whitianga" src="https://maps.google.com/maps?q=The%20Harbour%20House%20Cafe%2C%2011%20The%20Esplanade%2C%20Whitianga%203510&amp;z=16&amp;output=embed" loading="lazy"></iframe>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <img src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1583364595507-7R4IJA9H44G8DY0QYFWW/Harbour+House+Logo.png?format=750w" alt="" width="90" height="90" loading="lazy">
+  <p>The Harbour House Cafe · 11 The Esplanade, Whitianga · <a href="tel:+6478665637">07 866 5637</a></p>
+  <p class="footer-small">Concept demo by <a href="https://potowai.tech" target="_blank" rel="noopener">Alexis Fiolleau</a>. Photos from the cafe's current website.</p>
+</footer>
+
+<script src="app.js"></script>
 </body>
 </html>
