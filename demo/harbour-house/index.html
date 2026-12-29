@@ -15,7 +15,195 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Jost:wght@300;400;500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<style>
+/* Harbour House Cafe. Warm, clean, friendly. Their identity, done properly. */
+:root {
+  --ink: #22302c;
+  --green: #23423c;
+  --green-soft: #e9efec;
+  --cream: #faf7f1;
+  --terra: #c2703d;
+  --grey: #6f7a75;
+  --line: #e7dfd2;
+  --card: #ffffff;
+  --radius: 18px;
+  --shadow: 0 10px 30px rgba(35, 66, 60, .08);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--cream); color: var(--ink);
+  font-family: Inter, -apple-system, "Segoe UI", sans-serif;
+  font-size: 17px; line-height: 1.7; font-weight: 400;
+}
+img { max-width: 100%; display: block; }
+a { color: var(--green); }
+:focus-visible { outline: 2px solid var(--terra); outline-offset: 3px; }
+.demo-line {
+  margin: 0; padding: 8px 16px; text-align: center;
+  background: var(--green); color: #e9efec; font-size: 13px; letter-spacing: .03em;
+}
+.site-header {
+  position: sticky; top: 0; z-index: 20;
+  display: flex; align-items: center; justify-content: space-between; gap: 24px;
+  padding: 10px 36px; background: rgba(250, 247, 241, .92);
+  backdrop-filter: blur(10px); border-bottom: 1px solid var(--line);
+}
+.logo img { width: 76px; height: auto; border-radius: 50%; }
+.main-nav { display: flex; gap: 34px; }
+.main-nav a {
+  text-decoration: none; color: var(--ink); font-family: Jost, Inter, sans-serif;
+  font-size: 14px; letter-spacing: .2em; text-transform: uppercase; padding: 8px 0;
+  border-bottom: 2px solid transparent;
+}
+.main-nav a:hover { border-bottom-color: var(--terra); }
+.header-phone {
+  text-decoration: none; background: var(--green); color: #fff;
+  padding: 10px 22px; border-radius: 999px; font-weight: 500; font-size: 15px; white-space: nowrap;
+}
+.header-phone:hover { background: var(--terra); }
+main { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.hero { position: relative; margin: 24px 0 0; border-radius: 24px; overflow: hidden; box-shadow: var(--shadow); }
+.hero-photo { width: 100%; height: min(78vh, 700px); object-fit: cover; }
+.hero::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(100deg, rgba(20, 38, 34, .68) 0%, rgba(20, 38, 34, .38) 46%, rgba(20, 38, 34, 0) 75%);
+}
+.hero-overlay {
+  position: absolute; z-index: 2; left: clamp(24px, 6vw, 72px);
+  top: 50%; transform: translateY(-50%); color: #fff; max-width: 560px;
+}
+.hero-eyebrow {
+  font-family: Jost, sans-serif; letter-spacing: .34em; text-transform: uppercase;
+  font-size: 13px; margin: 0 0 14px; color: #f0d9c4;
+}
+h1 {
+  font-family: Fraunces, Georgia, serif; font-weight: 500;
+  font-size: clamp(44px, 7vw, 76px); line-height: 1.04; margin: 0 0 18px;
+}
+.hero-tagline { font-size: clamp(17px, 2.4vw, 21px); line-height: 1.55; margin: 0 0 30px; color: #f5f1e8; }
+.hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin: 0; }
+.button {
+  display: inline-block; padding: 14px 32px; min-height: 52px; border-radius: 999px;
+  background: var(--terra); color: #fff; text-decoration: none; font-weight: 600;
+  font-size: 15px; letter-spacing: .06em; border: 1px solid var(--terra);
+}
+.button:hover { background: #a85d30; }
+.button-light { background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.75); color: #fff; }
+.button-light:hover { background: #fff; color: var(--green); }
+.info-strip {
+  display: flex; flex-wrap: wrap; gap: 10px 34px; justify-content: center; align-items: center;
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow); padding: 18px 26px; margin: -34px 28px 0; position: relative; z-index: 3;
+  font-size: 15.5px;
+}
+.info-strip a { font-weight: 600; text-decoration: none; }
+.open-status { color: var(--terra); font-style: normal; font-weight: 600; }
+.section { padding: 84px 0 8px; }
+h2 {
+  font-family: Fraunces, Georgia, serif; font-weight: 500; text-align: center;
+  font-size: clamp(32px, 4.6vw, 44px); margin: 0 0 12px; color: var(--green);
+}
+h2::after {
+  content: ""; display: block; width: 52px; height: 3px; border-radius: 2px;
+  background: var(--terra); margin: 16px auto 0;
+}
+.section-intro { text-align: center; color: var(--grey); margin: 14px auto 36px; }
+.section p { max-width: 760px; margin-left: auto; margin-right: auto; }
+#functions p, #hours p, #contact p { text-align: center; }
+.welcome { padding-top: 64px; }
+.welcome p {
+  max-width: 800px; margin: 0 auto; text-align: center;
+  font-family: Fraunces, Georgia, serif; font-size: clamp(21px, 3vw, 27px);
+  line-height: 1.55; color: var(--green);
+}
+.wide-photo {
+  width: 100%; height: min(58vh, 540px); object-fit: cover;
+  border-radius: 24px; box-shadow: var(--shadow); margin: 30px 0 38px;
+}
+.filters { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin: 6px 0 40px; }
+.filters button {
+  cursor: pointer; padding: 10px 22px; min-height: 46px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--card); color: var(--grey);
+  font-family: Jost, sans-serif; font-size: 13.5px; letter-spacing: .16em; text-transform: uppercase;
+}
+.filters button:hover { border-color: var(--green); color: var(--green); }
+.filters button[aria-pressed="true"] { background: var(--green); border-color: var(--green); color: #fff; }
+.menu-section {
+  background: var(--card); border: 1px solid var(--line); border-radius: 24px;
+  box-shadow: var(--shadow); padding: clamp(26px, 4vw, 44px); margin: 0 auto 26px; max-width: 920px;
+}
+.menu-section h3 {
+  font-family: Jost, sans-serif; font-weight: 500; font-size: 15px; letter-spacing: .3em;
+  text-transform: uppercase; text-align: center; color: var(--terra); margin: 0 0 24px;
+}
+.menu-item { padding: 14px 0; border-bottom: 1px solid #f0e9db; }
+.menu-item:last-child { border-bottom: 0; }
+.menu-item-head { display: flex; align-items: baseline; gap: 12px; }
+.menu-item-name { font-weight: 600; }
+.menu-item-dots { flex: 1; border-bottom: 1px dotted #d8cdb6; transform: translateY(-4px); }
+.menu-item-price { font-family: Fraunces, serif; font-size: 19px; color: var(--green); white-space: nowrap; }
+.menu-item-desc { color: var(--grey); font-size: 15px; margin: 3px 0 0; max-width: none; }
+.menu-item-tags {
+  color: var(--green); background: var(--green-soft); border-radius: 999px;
+  font-size: 11.5px; font-weight: 600; letter-spacing: .06em; padding: 2px 9px; vertical-align: 2px;
+}
+.menu-variant { display: flex; align-items: baseline; gap: 12px; padding: 4px 0 4px 18px; }
+.addons-line { text-align: center; line-height: 2; }
+.menu-key { text-align: center; color: var(--grey); font-size: 14px; margin-top: 18px; }
+.loading { text-align: center; color: var(--grey); }
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 38px; }
+.gallery img { width: 100%; height: 250px; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow); }
+#functions-text p strong { color: var(--green); }
+#reviews-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; margin-top: 36px; }
+.review {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow); padding: 28px; text-align: left;
+}
+.review-stars { color: var(--terra); letter-spacing: .28em; margin: 0 0 12px; }
+.review-text { font-family: Fraunces, serif; font-size: 19px; line-height: 1.5; margin: 0 0 14px; max-width: none; }
+.review-name { color: var(--grey); font-size: 13px; letter-spacing: .12em; text-transform: uppercase; margin: 0; }
+.faq-item {
+  max-width: 800px; margin: 0 auto 14px; background: var(--card);
+  border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 28px;
+}
+.faq-item h3 { font-weight: 600; font-size: 17px; margin: 0 0 5px; color: var(--green); }
+.faq-item p { margin: 0; color: #3d4a45; max-width: none; }
+.hours-big { font-family: Fraunces, serif; font-size: clamp(28px, 4vw, 38px); color: var(--green); line-height: 1.45; }
+.contact-lines { font-size: 19px; }
+.social-links { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 24px; }
+.social-links a {
+  text-decoration: none; border: 1px solid var(--green); color: var(--green);
+  padding: 10px 24px; border-radius: 999px; font-family: Jost, sans-serif;
+  font-size: 13.5px; letter-spacing: .16em; text-transform: uppercase;
+}
+.social-links a:hover { background: var(--green); color: #fff; }
+.map { width: 100%; height: 400px; border: 0; border-radius: 24px; margin: 36px 0 84px; box-shadow: var(--shadow); }
+.site-footer { background: var(--green); color: #dfe8e3; text-align: center; padding: 54px 24px 60px; }
+.site-footer img { width: 92px; height: auto; margin: 0 auto 16px; border-radius: 50%; background: #fff; }
+.site-footer a { color: #fff; }
+.footer-small { font-size: 13px; color: #a9bcb3; }
+@media (max-width: 760px) {
+  body { font-size: 16px; }
+  .site-header { flex-wrap: wrap; justify-content: center; padding: 10px 14px; gap: 6px 16px; }
+  .logo img { width: 58px; }
+  .main-nav { order: 3; width: 100%; justify-content: center; gap: 17px; }
+  .main-nav a { font-size: 12px; letter-spacing: .12em; padding: 8px 0; }
+  .header-phone { padding: 8px 18px; font-size: 14px; }
+  main { padding: 0 16px; }
+  .hero { margin-top: 14px; border-radius: 18px; }
+  .hero-photo { height: 72vh; }
+  .hero::after { background: linear-gradient(180deg, rgba(20,38,34,.15) 0%, rgba(20,38,34,.72) 78%); }
+  .hero-overlay { left: 22px; right: 22px; top: auto; bottom: 28px; transform: none; }
+  .info-strip { margin: 16px 0 0; gap: 6px 18px; font-size: 14.5px; padding: 16px; }
+  .section { padding: 60px 0 4px; }
+  .gallery { grid-template-columns: repeat(2, 1fr); }
+  .gallery img { height: 165px; }
+  .menu-section { padding: 24px 20px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -155,6 +343,713 @@
   <p class="footer-small">Concept demo by <a href="https://potowai.tech" target="_blank" rel="noopener">Alexis Fiolleau</a>. Photos from the cafe's current website.</p>
 </footer>
 
-<script src="app.js"></script>
+<script>window.MENU_DATA = {
+  "business": {
+    "name": "The Harbour House Cafe",
+    "address": {
+      "street": "11 The Esplanade",
+      "locality": "Whitianga",
+      "region": "Coromandel",
+      "postalCode": "3510",
+      "country": "New Zealand"
+    },
+    "geo": {
+      "latitude": -36.83297,
+      "longitude": 175.707581
+    },
+    "phone": "07 866 5637",
+    "email": "harbourhousecafewhitianga@gmail.com",
+    "website": "https://harbourhousecafe.co.nz/",
+    "priceRange": "$$",
+    "cuisine": [
+      "Cafe",
+      "Breakfast",
+      "Lunch",
+      "Coffee"
+    ],
+    "rating": {
+      "value": 4.4,
+      "count": 564,
+      "source": "Google"
+    },
+    "facebookRating": {
+      "value": 4.8,
+      "count": 77
+    },
+    "social": {
+      "facebook": "https://www.facebook.com/harbourhousecafewhitianga/",
+      "instagram": "https://www.instagram.com/harbourhousecafe/"
+    },
+    "images": {
+      "logo": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1583364595507-7R4IJA9H44G8DY0QYFWW/Harbour+House+Logo.png?format=750w",
+      "hero": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009908762-WLYJ3F8BDTYRSO84DTPG/Harbour+House+Cafe+Pine+Trees.jpeg?format=1500w"
+    }
+  },
+  "hours": {
+    "days": "Monday – Sunday",
+    "opens": "07:00",
+    "closes": "15:00",
+    "display": "7am – 3pm daily",
+    "kitchen": "Kitchen and menu until 2:30pm",
+    "holidayNote": "Public holidays may differ — check our Facebook or Instagram."
+  },
+  "heroImage": {
+    "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009908762-WLYJ3F8BDTYRSO84DTPG/Harbour+House+Cafe+Pine+Trees.jpeg?format=1500w",
+    "alt": "Picnic tables on the sunlit deck at Harbour House Cafe, with palm trees and the Whitianga hills behind"
+  },
+  "welcome": "The Harbour House Cafe is a relaxed, family-friendly cafe on The Esplanade in Whitianga, overlooking the estuary. We serve breakfast and lunch every day from 7am until 2:30pm, with L'Affare coffee and a cabinet of fresh house-made food. Order at the counter, then find a seat inside or on the deck.",
+  "about": {
+    "paragraphs": [
+      "The building is part of Whitianga's history. It was moved here from Opito Bay in 1947 and began life as a wartime radar station. Today it is a renovated villa cafe at the heart of town, beside Whitianga Wharf.",
+      "Inside there are warm rooms and a fire for cooler months. Outside, the large deck looks over the estuary — an easy walk from the pirate ship playground and the Whitianga Ferry to Flaxmill Bay and Cooks Beach.",
+      "Food is made fresh here every day, including our own seasonal micro greens and vegetables. We can seat up to 80 inside and out, and children and dogs are welcome."
+    ],
+    "image": {
+      "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/49eeb32f-99aa-48e9-ba1e-a5265d6166d1/Harbour+House+Cafe+Whitianga.jpg?format=1500w",
+      "alt": "Pink sunset over the Harbour House Cafe building, deck and water in Whitianga",
+      "caption": "Sunset on the deck"
+    }
+  },
+  "coffee": {
+    "paragraphs": [
+      "Our coffee is Cafe L'Affare, made by trained baristas. Espresso drinks are all double shot.",
+      "The cabinet is filled daily with house-made baking and seasonal dishes, with gluten-free, vegetarian, vegan and keto options. Order at the counter and help yourself to tap water."
+    ],
+    "notes": [
+      "Order at the counter",
+      "Cabinet food available",
+      "Self-serve tap water",
+      "Tell staff about allergies or intolerances"
+    ],
+    "image": {
+      "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/34bf8a9e-1fde-418c-94bf-e7a72e44ede4/Cinnamon+Brioche+Harbour+House+Cafe+Whitianga.jpg?format=1000w",
+      "alt": "A cinnamon brioche bun topped with cream beside a flat white in a green cup on a sunny deck table",
+      "caption": "Cinnamon brioche and a flat white"
+    }
+  },
+  "gallery": [
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009873036-003ON3LIL0S7B8365V1E/Harbour+House+Cafe+Cake.jpeg?format=1000w",
+      "alt": "Sliced chocolate cake topped with caramel, chocolate and chopped nuts on a blue plate"
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009868784-E7EGHVGYEFPQUR1XKR9T/Harbour+House+Cafe+Donuts.jpeg?format=1000w",
+      "alt": "Cream-filled donuts topped with strawberry and passionfruit on a dark tray"
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009860271-ZJJZMN66CJ6R8LANXLGW/Harbour+House+Cafe+Bread.jpeg?format=1000w",
+      "alt": "Fresh seeded and floured loaves of bread on a wooden board"
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009885227-EOQ6I5GHEEHH6HR20EDO/Harbour+House+Cafe+Bowl.jpeg?format=1000w",
+      "alt": "A colourful bowl of salmon, edamame, radish, greens and grains"
+    }
+  ],
+  "functions": {
+    "intro": "From a long lunch to a celebration, our villa and deck can be yours. Get in touch and we will help you plan something simple and relaxed.",
+    "items": [
+      {
+        "title": "Functions",
+        "text": "Large bookings, private functions, birthdays and baby showers. Our villa and deck seat up to 80 inside and out. No liquor licence."
+      },
+      {
+        "title": "Catering & cakes",
+        "text": "Catering for your next occasion, plus birthday and specialty cakes and cupcakes. Call or email to talk through what you have in mind."
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "name": "Luke V",
+      "source": "Google",
+      "rating": 5,
+      "date": "Aug 2026",
+      "text": "Great gluten-free options, generous portions and excellent food. The staff were friendly and the service was quick."
+    },
+    {
+      "name": "Helga N",
+      "source": "Google",
+      "rating": 5,
+      "date": "Oct 2026",
+      "text": "Warm atmosphere, a lovely view, great coffee and delicious food."
+    },
+    {
+      "name": "Kenny B",
+      "source": "Google",
+      "rating": 5,
+      "date": "Sep 2026",
+      "text": "The friendliest staff — nothing was too much trouble, and the food was fantastic."
+    },
+    {
+      "name": "Claire K",
+      "source": "Google",
+      "rating": 5,
+      "date": "Oct 2026",
+      "text": "Keto friendly, with a great atmosphere, friendly staff and lovely water views. The keto bliss ball was delicious."
+    },
+    {
+      "name": "Arthur C",
+      "source": "Google",
+      "rating": 5,
+      "date": "Apr 2026",
+      "text": "Fantastic friendliness and perfect recommendations. We had a relaxed time and loved the views from the large windows."
+    },
+    {
+      "name": "Gabi",
+      "source": "cafe website",
+      "rating": 5,
+      "date": "",
+      "text": "Friendly staff, a beautiful view and awesome food. The avocado toast and vegetarian nachos stood out."
+    },
+    {
+      "name": "Isabella",
+      "source": "cafe website",
+      "rating": 5,
+      "date": "",
+      "text": "A lovely breakfast with friendly staff and a sea view. Child friendly too, with the playground nearby and a kids menu."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Where is the cafe?",
+      "answer": "The Harbour House Cafe is at 11 The Esplanade, Whitianga 3510, in the Coromandel. We are in a renovated villa beside Whitianga Wharf, overlooking the estuary, with indoor seating and a large deck. The cafe is wheelchair accessible."
+    },
+    {
+      "question": "What are your hours?",
+      "answer": "We are open every day from 7am to 3pm. Breakfast and lunch are served until 2:30pm. Public holidays may differ, so please check our Facebook or Instagram."
+    },
+    {
+      "question": "Is there parking nearby?",
+      "answer": "Yes. There is free street parking and a public car park a short walk away. Current listings describe parking as free."
+    },
+    {
+      "question": "Are dogs welcome?",
+      "answer": "Yes, dogs are welcome at the cafe."
+    },
+    {
+      "question": "Is the cafe suitable for children?",
+      "answer": "Yes. We are child friendly, with a kids menu and high chairs. The pirate ship playground is a short walk away."
+    },
+    {
+      "question": "Do you have gluten-free, vegan and vegetarian options?",
+      "answer": "Yes. Our menu includes gluten-free, gluten-free-available, vegetarian and vegan options, and the cabinet usually has gluten-free, vegetarian, vegan and keto choices. Please tell staff about any allergies or intolerances."
+    },
+    {
+      "question": "Can you host functions or cater an event?",
+      "answer": "Yes. We take large bookings and host private functions, birthdays and baby showers for up to 80 guests inside and out. We also offer catering, birthday and specialty cakes, and cupcakes. There is no liquor licence. Call 07 866 5637 or email harbourhousecafewhitianga@gmail.com."
+    },
+    {
+      "question": "What coffee do you serve?",
+      "answer": "We serve Cafe L'Affare coffee, made by trained baristas. Espresso drinks are all double shot."
+    }
+  ],
+  "menu": {
+    "intro": "Breakfast and lunch are made fresh to order until 2:30pm. Cabinet food is also available — please tell our staff about any allergies or intolerances.",
+    "specials": [
+      {
+        "name": "Seasonal specials",
+        "description": "Ask at the counter or check our Facebook and Instagram for today's seasonal specials.",
+        "price": null
+      }
+    ],
+    "dietaryKey": [
+      {
+        "tag": "GF",
+        "label": "gluten free"
+      },
+      {
+        "tag": "GFA",
+        "label": "gluten free available"
+      },
+      {
+        "tag": "V",
+        "label": "vegetarian"
+      },
+      {
+        "tag": "VG",
+        "label": "vegan"
+      },
+      {
+        "tag": "VGA",
+        "label": "vegan available"
+      }
+    ],
+    "sections": [
+      {
+        "id": "breakfast",
+        "title": "All day breakfast",
+        "note": "Served until 2:30pm",
+        "items": [
+          {
+            "name": "The Big Breakfast",
+            "description": "Eggs, bacon, kransky, mushroom, beans, potato, tomato and sourdough.",
+            "price": 26.5,
+            "tags": [],
+            "favourite": true
+          },
+          {
+            "name": "Eggs Benedict",
+            "description": "Turkish bread, with your choice of:",
+            "price": null,
+            "variants": [
+              {
+                "name": "Salmon",
+                "price": 24.5,
+                "label": ""
+              },
+              {
+                "name": "Bacon",
+                "price": 23.5,
+                "label": ""
+              },
+              {
+                "name": "Portobello mushroom",
+                "price": 23.5,
+                "label": "V"
+              }
+            ],
+            "tags": [
+              "V"
+            ],
+            "favourite": true
+          },
+          {
+            "name": "Brioche French Toast",
+            "description": "Seasonal fruit, bacon, maple, whipped cream and gingerbread crumb.",
+            "price": 24,
+            "tags": []
+          },
+          {
+            "name": "Toasted Muesli",
+            "description": "Seasonal fruit, yoghurt and milk.",
+            "price": 16,
+            "tags": [
+              "GF",
+              "V"
+            ]
+          },
+          {
+            "name": "Free-range Eggs Your Way",
+            "description": "Five-grain toast, poached, scrambled or fried.",
+            "price": 15,
+            "tags": [
+              "GFA",
+              "V"
+            ]
+          },
+          {
+            "name": "Bagel Bacon and Sunny Egg",
+            "description": "Tomato, cream cheese, pesto, pickles and side salad.",
+            "price": 23.5,
+            "tags": []
+          },
+          {
+            "name": "Bagel Salmon and Capers",
+            "description": "Tomato, cream cheese, pesto, dukkah and side salad.",
+            "price": 24.5,
+            "tags": []
+          },
+          {
+            "name": "Breakfast Burrito",
+            "description": "House beans, scrambled eggs, chorizo, spinach and cheese. Vegan version: beans, potato, mushrooms, spinach and vegan cheese.",
+            "price": 22.5,
+            "tags": [
+              "VGA"
+            ]
+          },
+          {
+            "name": "Smashed Avocado",
+            "description": "Two poached eggs, five-grain, feta, rocket and dukkah.",
+            "price": 24,
+            "tags": [
+              "GFA",
+              "V"
+            ]
+          },
+          {
+            "name": "Creamy Mushrooms",
+            "description": "Spinach, pine nuts, poached egg and sourdough.",
+            "price": 22.5,
+            "tags": [
+              "GFA",
+              "V"
+            ],
+            "favourite": true
+          },
+          {
+            "name": "Homemade Beans on Toast",
+            "description": "Baby spinach, fried egg and halloumi.",
+            "price": 24,
+            "tags": [
+              "GFA",
+              "V"
+            ]
+          },
+          {
+            "name": "Vegan Beans on Toast",
+            "description": "Baby spinach, vegan cheese and five-grain.",
+            "price": 24,
+            "tags": [
+              "GFA",
+              "VG"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lunch",
+        "title": "Lunch",
+        "note": "",
+        "items": [
+          {
+            "name": "Salmon Open Sandwich",
+            "description": "Pesto, cream cheese, capers, feta, greens and cherry tomatoes.",
+            "price": 26.5,
+            "tags": [
+              "GFA"
+            ]
+          },
+          {
+            "name": "Corn Fritter",
+            "description": "Bacon, spinach, salsa, sweet chilli, sour cream and fried egg.",
+            "price": 21.5,
+            "tags": [
+              "GF"
+            ]
+          },
+          {
+            "name": "Crispy Potato and Bacon Salad",
+            "description": "Parmesan, aioli and poached egg.",
+            "price": 23,
+            "tags": [
+              "GF"
+            ]
+          },
+          {
+            "name": "Prime Beef Nachos",
+            "description": "Cheese, jalapenos, sour cream and sweet chilli.",
+            "price": 23,
+            "tags": [
+              "GF"
+            ]
+          },
+          {
+            "name": "Vegetarian Nachos",
+            "description": "Beans, jalapenos, sweet chilli, sour cream and cheese.",
+            "price": 23,
+            "tags": [
+              "GF",
+              "VGA",
+              "V"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kids",
+        "title": "Kids",
+        "note": "All $13 unless noted",
+        "items": [
+          {
+            "name": "Poached Egg, Toast and Sausage",
+            "description": "",
+            "price": 13,
+            "tags": []
+          },
+          {
+            "name": "Chicken Nuggets and Chips",
+            "description": "",
+            "price": 13,
+            "tags": []
+          },
+          {
+            "name": "Hot Dog and Chips",
+            "description": "",
+            "price": 13,
+            "tags": []
+          },
+          {
+            "name": "Mac and Cheese",
+            "description": "",
+            "price": 13,
+            "tags": [
+              "V"
+            ]
+          },
+          {
+            "name": "Pikelets",
+            "description": "Seasonal fruit, maple syrup and whipped cream.",
+            "price": 13,
+            "tags": [
+              "V"
+            ]
+          },
+          {
+            "name": "Kids Sundae",
+            "description": "Vanilla ice cream, chocolate sauce and marshmallows.",
+            "price": 6.5,
+            "tags": [
+              "V"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sides",
+        "title": "Sides",
+        "note": "",
+        "items": [
+          {
+            "name": "Fries",
+            "description": "Aioli or tomato sauce.",
+            "price": 9,
+            "tags": [
+              "V"
+            ]
+          },
+          {
+            "name": "Sauteed Potatoes",
+            "description": "Aioli.",
+            "price": 8,
+            "tags": []
+          },
+          {
+            "name": "Side Salad",
+            "description": "Greens, cucumber, onion and vinaigrette.",
+            "price": 8,
+            "tags": []
+          },
+          {
+            "name": "Sourdough Bagel",
+            "description": "Cream cheese and jam.",
+            "price": 12,
+            "tags": [
+              "V"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "beverages",
+        "title": "Beverages",
+        "note": "Beverage prices are confirmed in the cafe.",
+        "items": [
+          {
+            "name": "Espresso coffee",
+            "description": "All double shot, made with L'Affare coffee.",
+            "price": null,
+            "tags": []
+          },
+          {
+            "name": "Tea",
+            "description": "English Breakfast, Earl Grey, Peppermint, China Jasmine, Chamomile, Chai, Lemongrass and Ginger, Pomegranate, Peach or Sencha.",
+            "price": null,
+            "tags": []
+          },
+          {
+            "name": "Smoothies",
+            "description": "Spirulina (banana, spirulina, orange juice, honey), Berries and Orange, or Banana (yoghurt, milk, vanilla).",
+            "price": null,
+            "tags": []
+          },
+          {
+            "name": "Iced drinks",
+            "description": "Iced Coffee, Iced Chocolate or Iced Mocha, blended with ice-cream; Iced Latte or Iced Chai over ice.",
+            "price": null,
+            "tags": []
+          }
+        ]
+      }
+    ],
+    "addons": {
+      "title": "Add-ons",
+      "note": "Add to any breakfast or lunch",
+      "items": [
+        {
+          "name": "Avocado",
+          "price": 4
+        },
+        {
+          "name": "Salmon",
+          "price": 8
+        },
+        {
+          "name": "Halloumi",
+          "price": 7
+        },
+        {
+          "name": "Field Mushroom",
+          "price": 5
+        },
+        {
+          "name": "Herb Roasted Tomatoes",
+          "price": 5
+        },
+        {
+          "name": "Bacon",
+          "price": 5
+        },
+        {
+          "name": "Double Bacon",
+          "price": 8
+        },
+        {
+          "name": "Kransky",
+          "price": 5
+        },
+        {
+          "name": "Egg",
+          "price": 3
+        },
+        {
+          "name": "Beans",
+          "price": 6
+        }
+      ]
+    }
+  }
+}
+;</script>
+<script>
+/* Harbour House Cafe demo.
+   All editable content lives in menu.json. See EDITING.md or open admin.html. */
+(function () {
+  "use strict";
+
+  var FILTERS = {
+    all: function () { return true; },
+    vegetarian: function (tags) { return tags.indexOf("V") > -1 || tags.indexOf("VG") > -1 || tags.indexOf("VGA") > -1; },
+    vegan: function (tags) { return tags.indexOf("VG") > -1 || tags.indexOf("VGA") > -1; },
+    "gluten-free": function (tags) { return tags.indexOf("GF") > -1 || tags.indexOf("GFA") > -1; },
+    kids: function (tags, sectionTitle) { return /kids/i.test(sectionTitle); }
+  };
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function price(p) {
+    if (p === null || p === undefined) return "";
+    return "$" + (Number.isInteger(p) ? p : p.toFixed(2));
+  }
+
+  function openStatus(hours) {
+    var el = document.getElementById("open-status");
+    if (!el || !hours) return;
+    try {
+      var now = new Date(new Date().toLocaleString("en-US", { timeZone: "Pacific/Auckland" }));
+      var mins = now.getHours() * 60 + now.getMinutes();
+      var open = parseInt(hours.opens.slice(0, 2), 10) * 60 + parseInt(hours.opens.slice(3), 10);
+      var close = parseInt(hours.closes.slice(0, 2), 10) * 60 + parseInt(hours.closes.slice(3), 10);
+      el.textContent = mins >= open && mins < close ? "· Open now" : "· Opens 7am";
+    } catch (e) { /* keep quiet */ }
+  }
+
+  function itemHtml(item) {
+    var tags = item.tags || [];
+    var tagText = tags.length ? ' <span class="menu-item-tags">' + esc(tags.join(" · ")) + "</span>" : "";
+    var html = '<div class="menu-item"><div class="menu-item-head">' +
+      '<span class="menu-item-name">' + esc(item.name) + tagText + "</span>" +
+      '<span class="menu-item-dots"></span>' +
+      '<span class="menu-item-price">' + esc(price(item.price)) + "</span></div>";
+    if (item.description) html += '<p class="menu-item-desc">' + esc(item.description) + "</p>";
+    (item.variants || []).forEach(function (v) {
+      html += '<div class="menu-variant"><span>' + esc(v.name) +
+        (v.label ? ' <span class="menu-item-tags">' + esc(v.label) + "</span>" : "") +
+        '</span><span class="menu-item-dots"></span><span>' + esc(price(v.price)) + "</span></div>";
+    });
+    return html + "</div>";
+  }
+
+  function renderMenu(data, filter) {
+    var list = document.getElementById("menu-list");
+    var test = FILTERS[filter] || FILTERS.all;
+    var html = "";
+    (data.menu.sections || []).forEach(function (section) {
+      var items = (section.items || []).filter(function (item) {
+        return test(item.tags || [], section.title || "");
+      });
+      if (!items.length) return;
+      html += '<div class="menu-section"><h3>' + esc(section.title) + "</h3>" +
+        items.map(itemHtml).join("") + "</div>";
+    });
+    if (filter === "all" && data.menu.addons) {
+      var addons = data.menu.addons.items.map(function (a) {
+        return esc(a.name) + " " + esc(price(a.price));
+      }).join(" &nbsp;·&nbsp; ");
+      html += '<div class="menu-section"><h3>' + esc(data.menu.addons.title) + "</h3>" +
+        '<p class="addons-line">' + addons + "</p></div>";
+    }
+    list.innerHTML = html || '<p class="loading">Nothing in this filter today. Ask us, we can usually adapt a dish.</p>';
+  }
+
+  function paragraphs(el, texts) {
+    if (!el) return;
+    el.innerHTML = (texts || []).map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("");
+  }
+
+  function render(data) {
+    openStatus(data.hours);
+    if (data.welcome) document.getElementById("welcome-text").textContent = data.welcome;
+    if (data.menu && data.menu.intro) document.getElementById("menu-intro").textContent = data.menu.intro;
+    paragraphs(document.getElementById("about-text"), data.about && data.about.paragraphs);
+    paragraphs(document.getElementById("coffee-text"), data.coffee && data.coffee.paragraphs);
+    if (data.functions) {
+      var f = document.getElementById("functions-text");
+      f.innerHTML = "<p>" + esc(data.functions.intro || "") + "</p>" +
+        (data.functions.items || []).map(function (i) {
+          return "<p><strong>" + esc(i.title) + ".</strong> " + esc(i.text) + "</p>";
+        }).join("");
+    }
+    var gallery = document.getElementById("gallery");
+    gallery.innerHTML = (data.gallery || []).slice(0, 6).map(function (g) {
+      return '<img src="' + esc(g.url) + '" alt="' + esc(g.alt) + '" loading="lazy">';
+    }).join("");
+    document.getElementById("reviews-list").innerHTML = (data.reviews || []).map(function (r) {
+      return '<div class="review"><p class="review-stars" aria-label="' + esc(r.rating) + ' out of 5 stars">★★★★★</p>' +
+        '<p class="review-text">“' + esc(r.text) + '”</p>' +
+        '<p class="review-name">' + esc(r.name) + " · " + esc(r.source) + (r.date ? " · " + esc(r.date) : "") + "</p></div>";
+    }).join("");
+    document.getElementById("faq-list").innerHTML = (data.faqs || []).map(function (f) {
+      return '<div class="faq-item"><h3>' + esc(f.question) + "</h3><p>" + esc(f.answer) + "</p></div>";
+    }).join("");
+    renderMenu(data, "all");
+
+    document.querySelectorAll(".filters button").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        document.querySelectorAll(".filters button").forEach(function (b) {
+          b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+        });
+        renderMenu(data, btn.getAttribute("data-filter"));
+      });
+    });
+
+    /* FAQ structured data, built from the same content. */
+    var faqLd = {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": (data.faqs || []).map(function (f) {
+        return { "@type": "Question", "name": f.question,
+                 "acceptedAnswer": { "@type": "Answer", "text": f.answer } };
+      })
+    };
+    var script = document.createElement("script");
+    script.type = "application/ld+json";
+    script.textContent = JSON.stringify(faqLd);
+    document.head.appendChild(script);
+  }
+
+  if (window.MENU_DATA) { render(window.MENU_DATA); return; }
+  fetch("menu.json")
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(render)
+    .catch(function () {
+      document.getElementById("menu-list").innerHTML =
+        '<p class="loading">Menu unavailable here. Please call <a href="tel:+6478665637">07 866 5637</a>.</p>';
+    });
+})();
+
+</script>
 </body>
 </html>

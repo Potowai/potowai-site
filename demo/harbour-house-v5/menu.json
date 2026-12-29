@@ -1,0 +1,566 @@
+{
+  "business": {
+    "name": "The Harbour House Cafe",
+    "address": {
+      "street": "11 The Esplanade",
+      "locality": "Whitianga",
+      "region": "Coromandel",
+      "postalCode": "3510",
+      "country": "New Zealand"
+    },
+    "geo": {
+      "latitude": -36.83297,
+      "longitude": 175.707581
+    },
+    "phone": "07 866 5637",
+    "email": "harbourhousecafewhitianga@gmail.com",
+    "website": "https://harbourhousecafe.co.nz/",
+    "priceRange": "$$",
+    "cuisine": [
+      "Cafe",
+      "Breakfast",
+      "Lunch",
+      "Coffee"
+    ],
+    "rating": {
+      "value": 4.4,
+      "count": 564,
+      "source": "Google"
+    },
+    "facebookRating": {
+      "value": 4.8,
+      "count": 77
+    },
+    "social": {
+      "facebook": "https://www.facebook.com/harbourhousecafewhitianga/",
+      "instagram": "https://www.instagram.com/harbourhousecafe/"
+    },
+    "images": {
+      "logo": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1583364595507-7R4IJA9H44G8DY0QYFWW/Harbour+House+Logo.png?format=750w",
+      "hero": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009908762-WLYJ3F8BDTYRSO84DTPG/Harbour+House+Cafe+Pine+Trees.jpeg?format=1500w"
+    }
+  },
+  "hours": {
+    "days": "Monday – Sunday",
+    "opens": "07:00",
+    "closes": "15:00",
+    "display": "7am – 3pm daily",
+    "kitchen": "Kitchen and menu until 2:30pm",
+    "holidayNote": "Public holidays may differ — check our Facebook or Instagram."
+  },
+  "heroImage": {
+    "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009908762-WLYJ3F8BDTYRSO84DTPG/Harbour+House+Cafe+Pine+Trees.jpeg?format=1500w",
+    "alt": "Picnic tables on the sunlit deck at Harbour House Cafe, with palm trees and the Whitianga hills behind"
+  },
+  "welcome": "The Harbour House Cafe is a relaxed, family-friendly cafe on The Esplanade in Whitianga, overlooking the estuary. We serve breakfast and lunch every day from 7am until 2:30pm, with L'Affare coffee and a cabinet of fresh house-made food. Order at the counter, then find a seat inside or on the deck.",
+  "about": {
+    "paragraphs": [
+      "The building is part of Whitianga's history. It was moved here from Opito Bay in 1947 and began life as a wartime radar station. Today it is a renovated villa cafe at the heart of town, beside Whitianga Wharf.",
+      "Inside there are warm rooms and a fire for cooler months. Outside, the large deck looks over the estuary — an easy walk from the pirate ship playground and the Whitianga Ferry to Flaxmill Bay and Cooks Beach.",
+      "Food is made fresh here every day, including our own seasonal micro greens and vegetables. We can seat up to 80 inside and out, and children and dogs are welcome."
+    ],
+    "image": {
+      "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/49eeb32f-99aa-48e9-ba1e-a5265d6166d1/Harbour+House+Cafe+Whitianga.jpg?format=1500w",
+      "alt": "Pink sunset over the Harbour House Cafe building, deck and water in Whitianga",
+      "caption": "Sunset on the deck"
+    }
+  },
+  "coffee": {
+    "paragraphs": [
+      "Our coffee is Cafe L'Affare, made by trained baristas. Espresso drinks are all double shot.",
+      "The cabinet is filled daily with house-made baking and seasonal dishes, with gluten-free, vegetarian, vegan and keto options. Order at the counter and help yourself to tap water."
+    ],
+    "notes": [
+      "Order at the counter",
+      "Cabinet food available",
+      "Self-serve tap water",
+      "Tell staff about allergies or intolerances"
+    ],
+    "image": {
+      "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/34bf8a9e-1fde-418c-94bf-e7a72e44ede4/Cinnamon+Brioche+Harbour+House+Cafe+Whitianga.jpg?format=1000w",
+      "alt": "A cinnamon brioche bun topped with cream beside a flat white in a green cup on a sunny deck table",
+      "caption": "Cinnamon brioche and a flat white"
+    }
+  },
+  "gallery": [
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009873036-003ON3LIL0S7B8365V1E/Harbour+House+Cafe+Cake.jpeg?format=1000w",
+      "alt": "Sliced chocolate cake topped with caramel, chocolate and chopped nuts on a blue plate"
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009868784-E7EGHVGYEFPQUR1XKR9T/Harbour+House+Cafe+Donuts.jpeg?format=1000w",
+      "alt": "Cream-filled donuts topped with strawberry and passionfruit on a dark tray"
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009860271-ZJJZMN66CJ6R8LANXLGW/Harbour+House+Cafe+Bread.jpeg?format=1000w",
+      "alt": "Fresh seeded and floured loaves of bread on a wooden board"
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009885227-EOQ6I5GHEEHH6HR20EDO/Harbour+House+Cafe+Bowl.jpeg?format=1000w",
+      "alt": "A colourful bowl of salmon, edamame, radish, greens and grains"
+    }
+  ],
+  "functions": {
+    "intro": "From a long lunch to a celebration, our villa and deck can be yours. Get in touch and we will help you plan something simple and relaxed.",
+    "items": [
+      {
+        "title": "Functions",
+        "text": "Large bookings, private functions, birthdays and baby showers. Our villa and deck seat up to 80 inside and out. No liquor licence."
+      },
+      {
+        "title": "Catering & cakes",
+        "text": "Catering for your next occasion, plus birthday and specialty cakes and cupcakes. Call or email to talk through what you have in mind."
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "name": "Luke V",
+      "source": "Google",
+      "rating": 5,
+      "date": "Aug 2026",
+      "text": "Great gluten-free options, generous portions and excellent food. The staff were friendly and the service was quick."
+    },
+    {
+      "name": "Helga N",
+      "source": "Google",
+      "rating": 5,
+      "date": "Oct 2026",
+      "text": "Warm atmosphere, a lovely view, great coffee and delicious food."
+    },
+    {
+      "name": "Kenny B",
+      "source": "Google",
+      "rating": 5,
+      "date": "Sep 2026",
+      "text": "The friendliest staff — nothing was too much trouble, and the food was fantastic."
+    },
+    {
+      "name": "Claire K",
+      "source": "Google",
+      "rating": 5,
+      "date": "Oct 2026",
+      "text": "Keto friendly, with a great atmosphere, friendly staff and lovely water views. The keto bliss ball was delicious."
+    },
+    {
+      "name": "Arthur C",
+      "source": "Google",
+      "rating": 5,
+      "date": "Apr 2026",
+      "text": "Fantastic friendliness and perfect recommendations. We had a relaxed time and loved the views from the large windows."
+    },
+    {
+      "name": "Gabi",
+      "source": "cafe website",
+      "rating": 5,
+      "date": "",
+      "text": "Friendly staff, a beautiful view and awesome food. The avocado toast and vegetarian nachos stood out."
+    },
+    {
+      "name": "Isabella",
+      "source": "cafe website",
+      "rating": 5,
+      "date": "",
+      "text": "A lovely breakfast with friendly staff and a sea view. Child friendly too, with the playground nearby and a kids menu."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Where is the cafe?",
+      "answer": "The Harbour House Cafe is at 11 The Esplanade, Whitianga 3510, in the Coromandel. We are in a renovated villa beside Whitianga Wharf, overlooking the estuary, with indoor seating and a large deck. The cafe is wheelchair accessible."
+    },
+    {
+      "question": "What are your hours?",
+      "answer": "We are open every day from 7am to 3pm. Breakfast and lunch are served until 2:30pm. Public holidays may differ, so please check our Facebook or Instagram."
+    },
+    {
+      "question": "Is there parking nearby?",
+      "answer": "Yes. There is free street parking and a public car park a short walk away. Current listings describe parking as free."
+    },
+    {
+      "question": "Are dogs welcome?",
+      "answer": "Yes, dogs are welcome at the cafe."
+    },
+    {
+      "question": "Is the cafe suitable for children?",
+      "answer": "Yes. We are child friendly, with a kids menu and high chairs. The pirate ship playground is a short walk away."
+    },
+    {
+      "question": "Do you have gluten-free, vegan and vegetarian options?",
+      "answer": "Yes. Our menu includes gluten-free, gluten-free-available, vegetarian and vegan options, and the cabinet usually has gluten-free, vegetarian, vegan and keto choices. Please tell staff about any allergies or intolerances."
+    },
+    {
+      "question": "Can you host functions or cater an event?",
+      "answer": "Yes. We take large bookings and host private functions, birthdays and baby showers for up to 80 guests inside and out. We also offer catering, birthday and specialty cakes, and cupcakes. There is no liquor licence. Call 07 866 5637 or email harbourhousecafewhitianga@gmail.com."
+    },
+    {
+      "question": "What coffee do you serve?",
+      "answer": "We serve Cafe L'Affare coffee, made by trained baristas. Espresso drinks are all double shot."
+    }
+  ],
+  "menu": {
+    "intro": "Breakfast and lunch are made fresh to order until 2:30pm. Cabinet food is also available — please tell our staff about any allergies or intolerances.",
+    "specials": [
+      {
+        "name": "Seasonal specials",
+        "description": "Ask at the counter or check our Facebook and Instagram for today's seasonal specials.",
+        "price": null
+      }
+    ],
+    "dietaryKey": [
+      {
+        "tag": "GF",
+        "label": "gluten free"
+      },
+      {
+        "tag": "GFA",
+        "label": "gluten free available"
+      },
+      {
+        "tag": "V",
+        "label": "vegetarian"
+      },
+      {
+        "tag": "VG",
+        "label": "vegan"
+      },
+      {
+        "tag": "VGA",
+        "label": "vegan available"
+      }
+    ],
+    "sections": [
+      {
+        "id": "breakfast",
+        "title": "All day breakfast",
+        "note": "Served until 2:30pm",
+        "items": [
+          {
+            "name": "The Big Breakfast",
+            "description": "Eggs, bacon, kransky, mushroom, beans, potato, tomato and sourdough.",
+            "price": 26.5,
+            "tags": [],
+            "favourite": true
+          },
+          {
+            "name": "Eggs Benedict",
+            "description": "Turkish bread, with your choice of:",
+            "price": null,
+            "variants": [
+              {
+                "name": "Salmon",
+                "price": 24.5,
+                "label": ""
+              },
+              {
+                "name": "Bacon",
+                "price": 23.5,
+                "label": ""
+              },
+              {
+                "name": "Portobello mushroom",
+                "price": 23.5,
+                "label": "V"
+              }
+            ],
+            "tags": [
+              "V"
+            ],
+            "favourite": true
+          },
+          {
+            "name": "Brioche French Toast",
+            "description": "Seasonal fruit, bacon, maple, whipped cream and gingerbread crumb.",
+            "price": 24,
+            "tags": []
+          },
+          {
+            "name": "Toasted Muesli",
+            "description": "Seasonal fruit, yoghurt and milk.",
+            "price": 16,
+            "tags": [
+              "GF",
+              "V"
+            ]
+          },
+          {
+            "name": "Free-range Eggs Your Way",
+            "description": "Five-grain toast, poached, scrambled or fried.",
+            "price": 15,
+            "tags": [
+              "GFA",
+              "V"
+            ]
+          },
+          {
+            "name": "Bagel Bacon and Sunny Egg",
+            "description": "Tomato, cream cheese, pesto, pickles and side salad.",
+            "price": 23.5,
+            "tags": []
+          },
+          {
+            "name": "Bagel Salmon and Capers",
+            "description": "Tomato, cream cheese, pesto, dukkah and side salad.",
+            "price": 24.5,
+            "tags": []
+          },
+          {
+            "name": "Breakfast Burrito",
+            "description": "House beans, scrambled eggs, chorizo, spinach and cheese. Vegan version: beans, potato, mushrooms, spinach and vegan cheese.",
+            "price": 22.5,
+            "tags": [
+              "VGA"
+            ]
+          },
+          {
+            "name": "Smashed Avocado",
+            "description": "Two poached eggs, five-grain, feta, rocket and dukkah.",
+            "price": 24,
+            "tags": [
+              "GFA",
+              "V"
+            ]
+          },
+          {
+            "name": "Creamy Mushrooms",
+            "description": "Spinach, pine nuts, poached egg and sourdough.",
+            "price": 22.5,
+            "tags": [
+              "GFA",
+              "V"
+            ],
+            "favourite": true
+          },
+          {
+            "name": "Homemade Beans on Toast",
+            "description": "Baby spinach, fried egg and halloumi.",
+            "price": 24,
+            "tags": [
+              "GFA",
+              "V"
+            ]
+          },
+          {
+            "name": "Vegan Beans on Toast",
+            "description": "Baby spinach, vegan cheese and five-grain.",
+            "price": 24,
+            "tags": [
+              "GFA",
+              "VG"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lunch",
+        "title": "Lunch",
+        "note": "",
+        "items": [
+          {
+            "name": "Salmon Open Sandwich",
+            "description": "Pesto, cream cheese, capers, feta, greens and cherry tomatoes.",
+            "price": 26.5,
+            "tags": [
+              "GFA"
+            ]
+          },
+          {
+            "name": "Corn Fritter",
+            "description": "Bacon, spinach, salsa, sweet chilli, sour cream and fried egg.",
+            "price": 21.5,
+            "tags": [
+              "GF"
+            ]
+          },
+          {
+            "name": "Crispy Potato and Bacon Salad",
+            "description": "Parmesan, aioli and poached egg.",
+            "price": 23,
+            "tags": [
+              "GF"
+            ]
+          },
+          {
+            "name": "Prime Beef Nachos",
+            "description": "Cheese, jalapenos, sour cream and sweet chilli.",
+            "price": 23,
+            "tags": [
+              "GF"
+            ]
+          },
+          {
+            "name": "Vegetarian Nachos",
+            "description": "Beans, jalapenos, sweet chilli, sour cream and cheese.",
+            "price": 23,
+            "tags": [
+              "GF",
+              "VGA",
+              "V"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kids",
+        "title": "Kids",
+        "note": "All $13 unless noted",
+        "items": [
+          {
+            "name": "Poached Egg, Toast and Sausage",
+            "description": "",
+            "price": 13,
+            "tags": []
+          },
+          {
+            "name": "Chicken Nuggets and Chips",
+            "description": "",
+            "price": 13,
+            "tags": []
+          },
+          {
+            "name": "Hot Dog and Chips",
+            "description": "",
+            "price": 13,
+            "tags": []
+          },
+          {
+            "name": "Mac and Cheese",
+            "description": "",
+            "price": 13,
+            "tags": [
+              "V"
+            ]
+          },
+          {
+            "name": "Pikelets",
+            "description": "Seasonal fruit, maple syrup and whipped cream.",
+            "price": 13,
+            "tags": [
+              "V"
+            ]
+          },
+          {
+            "name": "Kids Sundae",
+            "description": "Vanilla ice cream, chocolate sauce and marshmallows.",
+            "price": 6.5,
+            "tags": [
+              "V"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sides",
+        "title": "Sides",
+        "note": "",
+        "items": [
+          {
+            "name": "Fries",
+            "description": "Aioli or tomato sauce.",
+            "price": 9,
+            "tags": [
+              "V"
+            ]
+          },
+          {
+            "name": "Sauteed Potatoes",
+            "description": "Aioli.",
+            "price": 8,
+            "tags": []
+          },
+          {
+            "name": "Side Salad",
+            "description": "Greens, cucumber, onion and vinaigrette.",
+            "price": 8,
+            "tags": []
+          },
+          {
+            "name": "Sourdough Bagel",
+            "description": "Cream cheese and jam.",
+            "price": 12,
+            "tags": [
+              "V"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "beverages",
+        "title": "Beverages",
+        "note": "Beverage prices are confirmed in the cafe.",
+        "items": [
+          {
+            "name": "Espresso coffee",
+            "description": "All double shot, made with L'Affare coffee.",
+            "price": null,
+            "tags": []
+          },
+          {
+            "name": "Tea",
+            "description": "English Breakfast, Earl Grey, Peppermint, China Jasmine, Chamomile, Chai, Lemongrass and Ginger, Pomegranate, Peach or Sencha.",
+            "price": null,
+            "tags": []
+          },
+          {
+            "name": "Smoothies",
+            "description": "Spirulina (banana, spirulina, orange juice, honey), Berries and Orange, or Banana (yoghurt, milk, vanilla).",
+            "price": null,
+            "tags": []
+          },
+          {
+            "name": "Iced drinks",
+            "description": "Iced Coffee, Iced Chocolate or Iced Mocha, blended with ice-cream; Iced Latte or Iced Chai over ice.",
+            "price": null,
+            "tags": []
+          }
+        ]
+      }
+    ],
+    "addons": {
+      "title": "Add-ons",
+      "note": "Add to any breakfast or lunch",
+      "items": [
+        {
+          "name": "Avocado",
+          "price": 4
+        },
+        {
+          "name": "Salmon",
+          "price": 8
+        },
+        {
+          "name": "Halloumi",
+          "price": 7
+        },
+        {
+          "name": "Field Mushroom",
+          "price": 5
+        },
+        {
+          "name": "Herb Roasted Tomatoes",
+          "price": 5
+        },
+        {
+          "name": "Bacon",
+          "price": 5
+        },
+        {
+          "name": "Double Bacon",
+          "price": 8
+        },
+        {
+          "name": "Kransky",
+          "price": 5
+        },
+        {
+          "name": "Egg",
+          "price": 3
+        },
+        {
+          "name": "Beans",
+          "price": 6
+        }
+      ]
+    }
+  }
+}
