@@ -4,438 +4,816 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Harbour House Cafe | Whitianga Cafe, Breakfast, Lunch &amp; Coffee</title>
-<meta name="description" content="The Harbour House Cafe, 11 The Esplanade, Whitianga. Relaxed harbourside cafe serving breakfast and lunch daily 7am-3pm, L'Affare coffee, house-made cabinet food, gluten-free, vegetarian and vegan options. Dog and family friendly.">
-<!-- Demo only: remove noindex at launch, set canonical to https://harbourhousecafe.co.nz/ -->
+<meta name="description" content="Harbour House Cafe, 11 The Esplanade, Whitianga. Breakfast, lunch and L'Affare coffee daily 7am-3pm. Gluten-free, vegan and dog friendly.">
+<!-- Demo only: remove noindex at launch and uncomment canonical -->
 <meta name="robots" content="noindex, nofollow">
+<!-- <link rel="canonical" href="https://harbourhousecafe.co.nz/"> -->
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://harbourhousecafe.co.nz/">
+<meta property="og:site_name" content="Harbour House Cafe">
 <meta property="og:title" content="Harbour House Cafe, Whitianga">
 <meta property="og:description" content="Breakfast, lunch and L'Affare coffee by the Whitianga estuary. Open daily 7am-3pm at 11 The Esplanade.">
 <meta property="og:image" content="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009908762-WLYJ3F8BDTYRSO84DTPG/Harbour+House+Cafe+Pine+Trees.jpeg?format=750w">
+<meta property="og:image:alt" content="Picnic tables on the sunlit deck at Harbour House Cafe under palm trees">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Harbour House Cafe, Whitianga">
+<meta name="twitter:description" content="Breakfast, lunch and L'Affare coffee by the Whitianga estuary. Open daily 7am-3pm at 11 The Esplanade.">
+<meta name="twitter:image" content="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009908762-WLYJ3F8BDTYRSO84DTPG/Harbour+House+Cafe+Pine+Trees.jpeg?format=750w">
 <link rel="icon" href="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1583364595507-7R4IJA9H44G8DY0QYFWW/Harbour+House+Logo.png?format=100w">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600" rel="stylesheet">
+<link rel="preload" as="image" href="hero-960.webp" imagesrcset="hero-640.webp 640w, hero-960.webp 960w, hero-1440.webp 1440w" imagesizes="100vw" fetchpriority="high">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* Harbour House Cafe. Warm, clean, friendly. Their identity, done properly. */
+/* Harbour House Cafe — single clean stylesheet */
+@font-face {
+  font-family: "Jost Fallback";
+  src: local("Arial"), local("Helvetica Neue"), local("Helvetica");
+  size-adjust: 97%;
+  ascent-override: 102%;
+  descent-override: 32%;
+  line-gap-override: 0%;
+}
+
 :root {
   --ink: #22302c;
   --green: #23423c;
   --green-soft: #e9efec;
   --cream: #faf7f1;
-  --terra: #c2703d;
-  --grey: #6f7a75;
+  --terra: #a65728;
+  --terra-dark: #8c471e;
+  --grey: #57625d;
   --line: #e7dfd2;
   --card: #ffffff;
   --radius: 18px;
   --shadow: 0 10px 30px rgba(35, 66, 60, .08);
+  --demo-h: 28px;
+  --font-sans: Jost, "Jost Fallback", -apple-system, "Segoe UI", sans-serif;
 }
+
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; overflow-x: clip; }
 body {
-  margin: 0; background: var(--cream); color: var(--ink);
-  font-family: Jost, -apple-system, "Segoe UI", sans-serif;
-  font-size: 17px; line-height: 1.7; font-weight: 400;
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 1.7;
+  font-weight: 400;
+  overflow-x: clip;
 }
 img { max-width: 100%; display: block; }
 a { color: var(--green); }
+::selection { background: var(--green); color: #fff; }
+h1, h2, h3, .section-intro, .hours-big { text-wrap: balance; }
+p, .menu-item-desc { text-wrap: pretty; }
 :focus-visible { outline: 2px solid var(--terra); outline-offset: 3px; }
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 60;
+  background: var(--green);
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 0 0 10px 0;
+  text-decoration: none;
+  font-weight: 500;
+}
+.skip-link:focus { left: 0; top: 0; }
+
+/* Demo bar */
 .demo-line {
-  margin: 0; padding: 8px 16px; text-align: center;
-  background: var(--green); color: #e9efec; font-size: 13px; letter-spacing: .03em;
+  position: relative;
+  z-index: 30;
+  margin: 0;
+  height: var(--demo-h);
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--green);
+  color: #f3ede2;
+  font-size: 12px;
+  letter-spacing: .04em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
+
+/* Header */
 .site-header {
-  position: sticky; top: 0; z-index: 20;
-  display: flex; align-items: center; justify-content: space-between; gap: 24px;
-  padding: 10px 36px; background: rgba(250, 247, 241, .92);
-  backdrop-filter: blur(10px); border-bottom: 1px solid var(--line);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  padding: 21px 36px;
+  background: transparent;
+  border-bottom: 1px solid transparent;
+  transform: translateY(var(--demo-h));
+  transition: background .18s ease, border-color .18s ease, padding .18s ease;
 }
-.logo img { width: 76px; height: auto; border-radius: 50%; }
-.main-nav { display: flex; gap: 34px; }
+.site-header.scrolled {
+  padding-top: 5px;
+  padding-bottom: 5px;
+  background: var(--cream);
+  border-bottom-color: var(--line);
+}
+.logo {
+  position: relative;
+  flex-shrink: 0;
+  width: 50px;
+  height: 50px;
+  display: inline-flex;
+  align-items: center;
+}
+.logo img {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 72px;
+  height: 72px;
+  max-width: none;
+  border-radius: 50%;
+  background: rgba(250, 247, 241, .94);
+  transform: translateY(-50%) scale(1);
+  transform-origin: left center;
+  transition: transform .18s ease;
+}
+.site-header.scrolled .logo img { transform: translateY(-50%) scale(0.6944); }
+
+.main-nav {
+  display: flex;
+  gap: 28px;
+  background: rgba(20, 38, 34, .62);
+  border: 1px solid rgba(255, 255, 255, .14);
+  backdrop-filter: blur(8px);
+  border-radius: 999px;
+  padding: 6px 26px;
+}
+.site-header.scrolled .main-nav {
+  background: transparent;
+  border-color: transparent;
+  backdrop-filter: none;
+  padding: 0;
+}
 .main-nav a {
-  text-decoration: none; color: var(--ink); font-family: Jost, sans-serif;
-  font-size: 14px; letter-spacing: .2em; text-transform: uppercase; padding: 8px 0;
-  border-bottom: 2px solid transparent;
+  position: relative;
+  text-decoration: none;
+  color: #fff;
+  font-size: 14px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  padding: 8px 0;
+  transition: color .18s ease;
 }
-.main-nav a:hover { border-bottom-color: var(--terra); }
+.site-header.scrolled .main-nav a { color: var(--ink); }
+.main-nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 2px;
+  height: 2px;
+  background: var(--terra);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform .18s ease;
+}
+.main-nav a:hover::after, .main-nav a.active::after { transform: scaleX(1); }
+.site-header.scrolled .main-nav a.active { color: var(--terra); }
+
 .header-phone {
-  text-decoration: none; background: var(--green); color: #fff;
-  padding: 10px 22px; border-radius: 999px; font-weight: 500; font-size: 15px; white-space: nowrap;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  background: var(--green);
+  color: #fff;
+  padding: 10px 22px;
+  border-radius: 999px;
+  font-weight: 500;
+  font-size: 15px;
+  white-space: nowrap;
+  transition: background .18s ease, transform .18s ease;
 }
 .header-phone:hover { background: var(--terra); }
-main { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
-.hero { position: relative; margin: 24px 0 0; border-radius: 24px; overflow: hidden; box-shadow: var(--shadow); }
-.hero-photo { width: 100%; height: min(78vh, 700px); object-fit: cover; }
+
+.burger {
+  display: none;
+  background: none;
+  border: 0;
+  font-size: 26px;
+  line-height: 1;
+  color: #fff;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, .4);
+  cursor: pointer;
+  padding: 8px;
+  flex-shrink: 0;
+}
+.site-header.scrolled .burger { color: var(--green); text-shadow: none; }
+
+/* Main layout */
+main { width: 100%; margin: 0; padding: 0; }
+
+/* Hero */
+.hero {
+  position: sticky;
+  top: 0;
+  z-index: 0;
+  overflow: hidden;
+  width: 100%;
+  margin: 0;
+}
+.hero-photo {
+  width: 100%;
+  height: 100svh;
+  min-height: 600px;
+  object-fit: cover;
+  object-position: 62% 62%;
+  transform: scale(1.08);
+  transform-origin: 62% 62%;
+}
 .hero::after {
-  content: ""; position: absolute; inset: 0;
-  background: linear-gradient(100deg, rgba(20, 38, 34, .68) 0%, rgba(20, 38, 34, .38) 46%, rgba(20, 38, 34, 0) 75%);
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(20, 38, 34, .44) 0%, rgba(20, 38, 34, 0) 34%, rgba(20, 38, 34, 0) 52%, rgba(20, 38, 34, .78) 100%);
+  pointer-events: none;
 }
 .hero-overlay {
-  position: absolute; z-index: 2; left: clamp(24px, 6vw, 72px);
-  top: 50%; transform: translateY(-50%); color: #fff; max-width: 560px;
-}
-.hero-eyebrow {
-  font-family: Jost, sans-serif; letter-spacing: .34em; text-transform: uppercase;
-  font-size: 13px; margin: 0 0 14px; color: #f0d9c4;
+  position: absolute;
+  z-index: 2;
+  left: clamp(22px, 6vw, 84px);
+  right: 22px;
+  bottom: 84px;
+  color: #fff;
+  animation: none;
+  opacity: 1;
+  translate: none;
 }
 h1 {
-  font-family: Jost, sans-serif; font-weight: 500;
-  font-size: clamp(44px, 7vw, 76px); line-height: 1.04; margin: 0 0 18px;
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: clamp(36px, 4.6vw, 58px);
+  line-height: 1.08;
+  letter-spacing: .04em;
+  margin: 0 0 14px;
+  white-space: nowrap;
 }
-.hero-tagline { font-size: clamp(17px, 2.4vw, 21px); line-height: 1.55; margin: 0 0 30px; color: #f5f1e8; }
+h1 span { white-space: nowrap; }
+.hero-place {
+  color: #f5f1e8;
+  font-size: 16px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  margin: 0 0 26px;
+}
+.hero-status {
+  display: inline-block;
+  color: #fff;
+  font-weight: 500;
+}
 .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin: 0; }
+
 .button {
-  display: inline-block; padding: 14px 32px; min-height: 52px; border-radius: 999px;
-  background: var(--terra); color: #fff; text-decoration: none; font-weight: 600;
-  font-size: 15px; letter-spacing: .06em; border: 1px solid var(--terra);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 32px;
+  min-height: 48px;
+  border-radius: 999px;
+  background: var(--terra);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: .04em;
+  border: 1px solid var(--terra);
+  transition: transform .18s ease, background .18s ease, border-color .18s ease, color .18s ease;
 }
-.button:hover { background: #a85d30; }
-.button-light { background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.75); color: #fff; }
-.button-light:hover { background: #fff; color: var(--green); }
-.info-strip {
-  display: flex; flex-wrap: wrap; gap: 10px 34px; justify-content: center; align-items: center;
-  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
-  box-shadow: var(--shadow); padding: 18px 26px; margin: -34px 28px 0; position: relative; z-index: 3;
-  font-size: 15.5px;
+.button:hover { background: var(--terra-dark); border-color: var(--terra-dark); transform: translateY(-2px); }
+.button:active, .filters button:active, .header-phone:active, .social-links a:active { transform: scale(0.97); }
+.button-outline { background: transparent; color: var(--green); border-color: var(--green); }
+.button-outline:hover { background: var(--green); color: #fff; border-color: var(--green); }
+.hero .button { background: var(--cream); color: var(--green); border-color: var(--cream); }
+.hero .button:hover { background: var(--terra); color: #fff; border-color: var(--terra); }
+
+.hero-card {
+  position: absolute;
+  z-index: 3;
+  right: clamp(22px, 5vw, 64px);
+  bottom: 64px;
+  width: 248px;
+  background: var(--cream);
+  border-radius: var(--radius);
+  overflow: hidden;
+  text-decoration: none;
+  box-shadow: 0 20px 44px rgba(20, 38, 34, .32);
+  transform: rotate(2deg);
+  transition: transform .18s ease;
 }
-.info-strip a { font-weight: 600; text-decoration: none; }
-.open-status { color: var(--terra); font-style: normal; font-weight: 600; }
-.section { padding: 84px 0 8px; }
+.hero-card:hover { transform: rotate(0deg) translateY(-4px); }
+.hero-card img { width: 100%; height: 168px; object-fit: cover; }
+.hero-card span {
+  display: block;
+  padding: 12px 16px;
+  color: var(--green);
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: .04em;
+}
+
+@media (min-width: 1021px) {
+  .hero-overlay { right: calc(clamp(22px, 5vw, 64px) + 280px); }
+}
+@media (max-width: 1020px) {
+  .hero-card { display: none; }
+}
+
+/* Content sheet rising cleanly over sticky hero */
+.content-sheet {
+  position: relative;
+  z-index: 1;
+  background: var(--cream);
+  border-radius: 20px 20px 0 0;
+  margin-top: -20px;
+}
+
+/* Sections */
+.section {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 84px 24px 8px;
+  scroll-margin-top: 62px;
+}
+.section > * { max-width: 1080px; margin-left: auto; margin-right: auto; }
+.favourites { padding-top: 68px; scroll-margin-top: 62px; }
+
 h2 {
-  font-family: Jost, sans-serif; font-weight: 500; text-align: center;
-  font-size: clamp(32px, 4.6vw, 44px); margin: 0 0 12px; color: var(--green);
+  font-family: var(--font-sans);
+  font-weight: 500;
+  text-align: center;
+  font-size: clamp(32px, 4.6vw, 44px);
+  line-height: 1.15;
+  margin: 0 0 12px;
+  color: var(--green);
 }
 h2::after {
-  content: ""; display: block; width: 52px; height: 3px; border-radius: 2px;
-  background: var(--terra); margin: 16px auto 0;
+  content: "";
+  display: block;
+  width: 52px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--terra);
+  margin: 16px auto 0;
 }
-.section-intro { text-align: center; color: var(--grey); margin: 14px auto 36px; }
+.section-intro { text-align: center; color: var(--grey); margin: 14px auto 36px; max-width: 720px; }
 .section p { max-width: 760px; margin-left: auto; margin-right: auto; }
 #functions p, #hours p, #contact p { text-align: center; }
-.welcome { padding-top: 64px; }
-.welcome p {
-  max-width: 800px; margin: 0 auto; text-align: center;
-  font-family: Jost, sans-serif; font-size: clamp(21px, 3vw, 27px);
-  line-height: 1.55; color: var(--green);
+
+/* Favourites */
+.fav-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 34px; }
+.fav-card {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  text-decoration: none;
+  box-shadow: var(--shadow);
+  display: block;
 }
-.wide-photo {
-  width: 100%; height: min(58vh, 540px); object-fit: cover;
-  border-radius: 24px; box-shadow: var(--shadow); margin: 30px 0 38px;
+.fav-card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  height: auto;
+  object-fit: cover;
+  transition: transform .18s ease;
 }
-.filters { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin: 6px 0 40px; }
+.fav-card:hover img { transform: scale(1.04); }
+.fav-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 40%, rgba(16, 30, 27, .88) 100%);
+  pointer-events: none;
+}
+.fav-card-meta {
+  position: absolute;
+  z-index: 2;
+  inset: auto 20px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+.fav-name { color: #fff; font-size: 20px; font-weight: 500; letter-spacing: .04em; line-height: 1.25; }
+.fav-price { color: #fff; font-size: 16px; font-weight: 500; letter-spacing: .04em; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+/* Menu */
+.filters { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin: 6px 0 34px; }
 .filters button {
-  cursor: pointer; padding: 10px 22px; min-height: 46px; border-radius: 999px;
-  border: 1px solid var(--line); background: var(--card); color: var(--grey);
-  font-family: Jost, sans-serif; font-size: 13.5px; letter-spacing: .16em; text-transform: uppercase;
+  cursor: pointer;
+  padding: 10px 22px;
+  min-height: 46px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--grey);
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  transition: background .18s ease, border-color .18s ease, color .18s ease, transform .18s ease;
 }
 .filters button:hover { border-color: var(--green); color: var(--green); }
 .filters button[aria-pressed="true"] { background: var(--green); border-color: var(--green); color: #fff; }
+
+.menu-nav {
+  position: sticky;
+  top: 61px;
+  z-index: 5;
+  display: flex;
+  gap: 8px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  justify-content: center;
+  padding: 10px 14px;
+  margin: 0 auto 24px;
+  max-width: 780px;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+.menu-nav::-webkit-scrollbar { display: none; }
+.menu-nav a {
+  white-space: nowrap;
+  padding: 8px 16px;
+  border-radius: 999px;
+  text-decoration: none;
+  color: var(--green);
+  font-size: 14px;
+  letter-spacing: .04em;
+  font-weight: 500;
+  transition: background .18s ease, color .18s ease;
+}
+.menu-nav a:hover, .menu-nav a.active { background: var(--green); color: #fff; }
+
 .menu-section {
-  background: var(--card); border: 1px solid var(--line); border-radius: 24px;
-  box-shadow: var(--shadow); padding: clamp(26px, 4vw, 44px); margin: 0 auto 26px; max-width: 920px;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  padding: 18px 0 12px;
+  margin: 0 auto 20px;
+  max-width: 1040px;
+  scroll-margin-top: 136px;
 }
 .menu-section h3 {
-  font-family: Jost, sans-serif; font-weight: 500; font-size: 15px; letter-spacing: .3em;
-  text-transform: uppercase; text-align: center; color: var(--terra); margin: 0 0 24px;
+  font-weight: 500;
+  font-size: 15px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  text-align: center;
+  color: var(--terra);
+  margin: 0 0 18px;
 }
-.menu-item { padding: 14px 0; border-bottom: 1px solid #f0e9db; }
-.menu-item:last-child { border-bottom: 0; }
+.menu-section h3:has(+ .menu-section-note) { margin-bottom: 4px; }
+.menu-section-note {
+  text-align: center;
+  color: var(--grey);
+  font-size: 14px;
+  margin: 0 auto 18px;
+}
+.menu-items { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.menu-item {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 16px 18px;
+}
 .menu-item-head { display: flex; align-items: baseline; gap: 12px; }
 .menu-item-name { font-weight: 600; }
 .menu-item-dots { flex: 1; border-bottom: 1px dotted #d8cdb6; transform: translateY(-4px); }
-.menu-item-price { font-family: Jost, sans-serif; font-size: 19px; color: var(--green); white-space: nowrap; }
-.menu-item-desc { color: var(--grey); font-size: 15px; margin: 3px 0 0; max-width: none; }
+.menu-item-head:has(.menu-item-price:empty) .menu-item-dots { display: none; }
+.menu-item-price { font-size: 18px; color: var(--green); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.menu-item-desc { color: var(--grey); font-size: 15px; margin: 4px 0 0; max-width: none; }
+.menu-item-tag-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
 .menu-item-tags {
-  color: var(--green); background: var(--green-soft); border-radius: 999px;
-  font-size: 11.5px; font-weight: 600; letter-spacing: .06em; padding: 2px 9px; vertical-align: 2px;
+  display: inline-block;
+  color: var(--green);
+  background: var(--green-soft);
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  padding: 2px 8px;
+  line-height: 1.4;
+  vertical-align: 1px;
+  white-space: nowrap;
 }
-.menu-variant { display: flex; align-items: baseline; gap: 12px; padding: 4px 0 4px 18px; }
-.addons-line { text-align: center; line-height: 2; }
-.menu-key { text-align: center; color: var(--grey); font-size: 14px; margin-top: 18px; }
+.menu-variant { display: flex; align-items: baseline; gap: 12px; padding: 4px 0 4px 16px; }
+.menu-variant > span:last-child { font-size: 18px; color: var(--green); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.addons-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 18px 22px;
+}
+.addons-line { text-align: center; line-height: 2; margin: 0; max-width: none; font-variant-numeric: tabular-nums; }
+.menu-key { text-align: center; color: var(--grey); font-size: 14px; margin-top: 20px; }
 .loading { text-align: center; color: var(--grey); }
-.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 38px; }
-.gallery img { width: 100%; height: 250px; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow); }
-#functions-text p strong { color: var(--green); }
-#reviews-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; margin-top: 36px; }
-.review {
-  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
-  box-shadow: var(--shadow); padding: 28px; text-align: left;
+
+/* About & Coffee */
+.wide-figure { margin: 28px 0 36px; }
+.wide-photo {
+  width: 100%;
+  height: min(58vh, 540px);
+  object-fit: cover;
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+  margin: 0;
 }
-.review-stars { color: var(--terra); letter-spacing: .28em; margin: 0 0 12px; }
-.review-text { font-family: Jost, sans-serif; font-size: 19px; line-height: 1.5; margin: 0 0 14px; max-width: none; }
-.review-name { color: var(--grey); font-size: 13px; letter-spacing: .12em; text-transform: uppercase; margin: 0; }
+.wide-figure figcaption {
+  margin-top: 10px;
+  text-align: center;
+  color: var(--grey);
+  font-size: 14px;
+  letter-spacing: .04em;
+}
+.coffee-notes {
+  text-align: center;
+  color: var(--grey);
+  font-size: 14px;
+  margin: 8px auto 0;
+}
+.coffee-feature {
+  max-width: 720px;
+  margin: 28px auto 0;
+  text-align: center;
+}
+.coffee-feature img {
+  width: 100%;
+  aspect-ratio: 750 / 422;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.coffee-feature figcaption {
+  margin-top: 10px;
+  color: var(--grey);
+  font-size: 14px;
+  letter-spacing: .04em;
+}
+.gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 34px; }
+.gallery img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  height: auto;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+/* Functions */
+#functions-text p strong { color: var(--green); }
+#functions-text p { overflow-wrap: anywhere; }
+.functions-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 22px; }
+
+/* Reviews */
+#reviews-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 18px;
+  margin-top: 34px;
+}
+.review {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 26px;
+  text-align: left;
+}
+.review-stars { color: var(--terra); letter-spacing: .16em; margin: 0 0 10px; }
+.review-text { font-size: 18.5px; line-height: 1.5; margin: 0 0 14px; max-width: none; }
+.review-name { color: var(--grey); font-size: 13px; letter-spacing: .1em; text-transform: uppercase; margin: 0; }
+
+/* Balance lone trailing review card without trimming reviews */
+@media (min-width: 924px) {
+  #reviews-list .review:last-child:nth-child(3n+1) {
+    grid-column: 1 / -1;
+    max-width: 680px;
+    width: 100%;
+    justify-self: center;
+  }
+}
+@media (min-width: 626px) and (max-width: 923px) {
+  #reviews-list .review:last-child:nth-child(2n+1) {
+    grid-column: 1 / -1;
+    max-width: 560px;
+    width: 100%;
+    justify-self: center;
+  }
+}
+
+/* FAQ */
 .faq-item {
-  max-width: 800px; margin: 0 auto 14px; background: var(--card);
-  border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 28px;
+  max-width: 800px;
+  margin: 0 auto 14px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 22px 28px;
 }
 .faq-item h3 { font-weight: 600; font-size: 17px; margin: 0 0 5px; color: var(--green); }
-.faq-item p { margin: 0; color: #3d4a45; max-width: none; }
-.hours-big { font-family: Jost, sans-serif; font-size: clamp(28px, 4vw, 38px); color: var(--green); line-height: 1.45; }
+.faq-item p { margin: 0; color: #3d4a45; max-width: none; overflow-wrap: anywhere; }
+
+/* Hours & Contact */
+.hours-big { font-size: clamp(28px, 4vw, 38px); color: var(--green); line-height: 1.45; margin-top: 24px; }
 .contact-lines { font-size: 19px; }
+.contact-lines a { overflow-wrap: anywhere; }
 .social-links { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 24px; }
 .social-links a {
-  text-decoration: none; border: 1px solid var(--green); color: var(--green);
-  padding: 10px 24px; border-radius: 999px; font-family: Jost, sans-serif;
-  font-size: 13.5px; letter-spacing: .16em; text-transform: uppercase;
+  text-decoration: none;
+  border: 1px solid var(--green);
+  color: var(--green);
+  padding: 10px 24px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  font-size: 13.5px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  transition: background .18s ease, color .18s ease, transform .18s ease;
 }
 .social-links a:hover { background: var(--green); color: #fff; }
-.map { width: 100%; height: 400px; border: 0; border-radius: 24px; margin: 36px 0 84px; box-shadow: var(--shadow); }
-.site-footer { background: var(--green); color: #dfe8e3; text-align: center; padding: 54px 24px 60px; }
-.site-footer img { width: 92px; height: auto; margin: 0 auto 16px; border-radius: 50%; background: #fff; }
+.map {
+  width: 100%;
+  height: 400px;
+  border: 0;
+  border-radius: 20px;
+  margin: 34px 0 80px;
+  box-shadow: var(--shadow);
+}
+.map.osm { filter: sepia(.28) saturate(.75) hue-rotate(-8deg) contrast(1.02); }
+
+/* Footer */
+.site-footer {
+  position: relative;
+  z-index: 1;
+  background: var(--green);
+  color: #dfe8e3;
+  text-align: center;
+  padding: 54px 24px 60px;
+}
+.site-footer img { width: 90px; height: 90px; margin: 0 auto 16px; border-radius: 50%; background: #fff; }
 .site-footer a { color: #fff; }
-.footer-small { font-size: 13px; color: #a9bcb3; }
+.site-footer :focus-visible { outline-color: #fff; }
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 18px;
+  margin: 10px auto 14px;
+  font-size: 14px;
+  letter-spacing: .04em;
+}
+.footer-links a { text-decoration: none; padding: 4px 2px; }
+.footer-links a:hover { text-decoration: underline; }
+.footer-small { font-size: 13px; color: #b8c9c0; }
+
+/* Responsive: tablet nav collapse fix (burger <= 900px) */
+@media (max-width: 900px) {
+  .site-header { flex-wrap: wrap; padding: 12px 16px; gap: 8px 14px; }
+  .logo img { transform: translateY(-50%) scale(0.8056); }
+  .header-phone { margin-left: auto; min-height: 44px; padding: 8px 16px; font-size: 14px; }
+  .fav-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .gallery { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .burger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .main-nav {
+    display: none;
+    background: transparent;
+    border: 0;
+    backdrop-filter: none;
+    padding: 0;
+  }
+  .main-nav.open {
+    display: flex;
+    order: 4;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    padding: 10px 0;
+    background: rgba(20, 38, 34, .86);
+    border: 1px solid rgba(255, 255, 255, .14);
+    border-radius: 18px;
+    box-shadow: 0 14px 32px rgba(20, 38, 34, .28);
+    backdrop-filter: blur(8px);
+  }
+  .site-header.scrolled .main-nav.open {
+    background: var(--cream);
+    border: 1px solid var(--line);
+    box-shadow: 0 10px 24px rgba(35, 66, 60, .12);
+    backdrop-filter: none;
+  }
+  .main-nav.open a { padding: 12px 20px; min-height: 46px; display: inline-flex; align-items: center; }
+  .main-nav.open a.active { color: var(--cream); }
+}
+
+@media (min-width: 761px) and (max-width: 900px) {
+  .fav-grid .fav-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .fav-grid .fav-card:last-child:nth-child(odd) img { aspect-ratio: 2 / 1; }
+}
+
+/* Responsive: mobile portrait */
 @media (max-width: 760px) {
   body { font-size: 16px; }
-  .site-header { flex-wrap: wrap; justify-content: center; padding: 10px 14px; gap: 6px 16px; }
-  .logo img { width: 58px; }
-  .main-nav { order: 3; width: 100%; justify-content: center; gap: 17px; }
-  .main-nav a { font-size: 12px; letter-spacing: .12em; padding: 8px 0; }
-  .header-phone { padding: 8px 18px; font-size: 14px; }
-  main { padding: 0 16px; }
-  .hero { margin-top: 14px; border-radius: 18px; }
-  .hero-photo { height: 72vh; }
-  .hero::after { background: linear-gradient(180deg, rgba(20,38,34,.15) 0%, rgba(20,38,34,.72) 78%); }
-  .hero-overlay { left: 22px; right: 22px; top: auto; bottom: 28px; transform: none; }
-  .info-strip { margin: 16px 0 0; gap: 6px 18px; font-size: 14.5px; padding: 16px; }
-  .section { padding: 60px 0 4px; }
-  .gallery { grid-template-columns: repeat(2, 1fr); }
-  .gallery img { height: 165px; }
-  .menu-section { padding: 24px 20px; }
-}
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-
-/* Animations, scrollspy, reveal */
-section[id] { scroll-margin-top: 110px; }
-.hero-photo { animation: heroZoom 7s ease-out both; }
-@keyframes heroZoom { from { transform: scale(1.08); } to { transform: scale(1); } }
-.hero-overlay { animation: fadeUp .55s ease .1s both; }
-@keyframes fadeUp { from { opacity: 0; translate: 0 24px; } to { opacity: 1; translate: 0 0; } }
-.reveal { opacity: 0; translate: 0 28px; transition: opacity .4s ease, translate .4s ease; }
-.reveal.in { opacity: 1; translate: 0 0; }
-.main-nav a { position: relative; transition: color .3s; border-bottom: 0; }
-.main-nav a::after {
-  content: ""; position: absolute; left: 0; right: 100%; bottom: 2px; height: 2px;
-  background: var(--terra); transition: right .35s ease;
-}
-.main-nav a:hover::after, .main-nav a.active::after { right: 0; }
-.main-nav a.active { color: var(--terra); }
-.site-header { transition: padding .3s ease, box-shadow .3s ease; }
-.site-header.scrolled { padding-top: 4px; padding-bottom: 4px; box-shadow: 0 6px 24px rgba(35,66,60,.10); }
-.site-header.scrolled .logo img { width: 54px; }
-.logo img { transition: width .3s ease; }
-.button { transition: transform .25s ease, background .25s ease, color .25s ease; }
-.button:hover { transform: translateY(-2px); }
-.gallery img { transition: transform .5s ease; }
-.gallery img:hover { transform: scale(1.04); }
-.menu-item { transition: background .25s ease; border-radius: 10px; }
-.menu-item:hover { background: var(--cream); }
-.review, .faq-item, .menu-section { transition: transform .3s ease, box-shadow .3s ease; }
-.review:hover, .faq-item:hover { transform: translateY(-3px); }
-@media (prefers-reduced-motion: reduce) {
-  .hero-photo, .hero-overlay { animation: none; }
-  .reveal { opacity: 1; translate: none; transition: none; }
-}
-
-/* V7 exceptional homepage */
-.hero { margin: 0; border-radius: 0; box-shadow: none; }
-.hero-photo { height: calc(100svh - 205px); min-height: 520px; }
-.hero::after { background: linear-gradient(180deg, rgba(20,38,34,.18) 0%, rgba(20,38,34,0) 38%, rgba(20,38,34,.78) 100%); }
-.hero-overlay { left: clamp(22px, 6vw, 84px); right: 22px; top: auto; bottom: 118px; transform: none; max-width: none; }
-h1 { font-size: clamp(52px, 10vw, 118px); font-weight: 500; letter-spacing: .02em; line-height: .98; text-transform: uppercase; }
-.info-strip { margin: 26px auto 0; max-width: 1060px; }
-.ticker { background: var(--green); color: #f3ede2; overflow: hidden; padding: 13px 0; }
-.ticker-track { display: flex; gap: 0; width: max-content; animation: ticker 20s linear infinite; }
-.ticker-track span { font-family: Jost, sans-serif; letter-spacing: .3em; text-transform: uppercase; font-size: 13px; padding: 0 28px; white-space: nowrap; }
-.ticker-track span::after { content: "·"; margin-left: 56px; color: var(--terra); }
-@keyframes ticker { to { transform: translateX(-50%); } }
-.favourites { padding-top: 72px; }
-.fav-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 36px; }
-.fav-card { position: relative; border-radius: 20px; overflow: hidden; text-decoration: none; box-shadow: var(--shadow); display: block; }
-.fav-card img { width: 100%; height: 340px; object-fit: cover; transition: transform .45s ease; }
-.fav-card:hover img { transform: scale(1.06); }
-.fav-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 52%, rgba(20,38,34,.78)); }
-.fav-name { position: absolute; z-index: 2; left: 22px; bottom: 20px; color: #fff; font-size: 21px; font-weight: 500; letter-spacing: .03em; }
-.fav-price { position: absolute; z-index: 2; right: 22px; bottom: 22px; color: #f0d9c4; font-size: 16px; letter-spacing: .08em; }
-@media (max-width: 760px) {
-  .hero-photo { height: calc(100svh - 245px); min-height: 460px; }
-  .hero-overlay { bottom: 96px; }
-  .info-strip { margin: 18px 16px 0; }
-  .fav-grid { grid-template-columns: 1fr; }
-  .fav-card img { height: 230px; }
-}
-@media (prefers-reduced-motion: reduce) { .ticker-track { animation: none; } }
-
-/* Reviewer fixes */
-h1 { font-size: clamp(38px, 5.6vw, 68px); text-transform: none; letter-spacing: .01em; line-height: 1.08; max-width: 640px; }
-.hero-overlay { bottom: 92px; }
-@media (max-width: 760px) {
-  .site-header { justify-content: space-between; padding: 8px 16px; }
-  .logo img { width: 48px; }
-  .main-nav { gap: 15px; padding-top: 2px; }
-  .hero-overlay { bottom: 76px; }
-  h1 { font-size: 40px; }
-}
-
-/* 10/10 pass */
-h1 { font-size: clamp(36px, 4.6vw, 58px); max-width: none; white-space: nowrap; }
-.hero-place { color: #f5f1e8; font-size: 16.5px; letter-spacing: .14em; text-transform: uppercase; margin: 14px 0 26px; }
-.hero .button { background: #faf7f1; color: var(--green); border-color: #faf7f1; border-radius: 999px; }
-.hero .button:hover { background: var(--terra); color: #fff; border-color: var(--terra); }
-.ticker { -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
-@media (max-width: 760px) {
-  .demo-line { font-size: 11.5px; padding: 6px 10px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  h1 { font-size: 34px; white-space: normal; }
-  .hero-place { font-size: 13px; letter-spacing: .1em; }
-}
-
-/* Reviewer round 3 */
-.burger { display: none; background: none; border: 0; font-size: 26px; color: var(--green); cursor: pointer; padding: 8px; }
-h1 span { white-space: nowrap; }
-@media (max-width: 760px) {
-  .burger { display: block; }
-  .main-nav { display: none; }
-  .main-nav.open { display: flex; order: 4; width: 100%; flex-direction: column; align-items: center; gap: 4px; padding: 10px 0; }
-  .site-header { flex-wrap: wrap; }
-  h1 { font-size: 38px; }
-}
-
-@media (max-width: 760px) {
-  .logo img { width: 62px; }
-  .header-phone { padding: 8px 16px; font-size: 13.5px; }
-}
-
-/* 10/10 attempt: immersive hero */
-.demo-line { position: absolute; top: 0; left: 0; right: 0; z-index: 30; background: transparent; color: rgba(255,255,255,.85); text-shadow: 0 1px 8px rgba(0,0,0,.45); font-size: 12px; }
-.site-header { position: absolute; top: 30px; left: 0; right: 0; background: transparent; border-bottom: 0; backdrop-filter: none; }
-.site-header.scrolled { position: fixed; top: 0; background: rgba(250,247,241,.94); backdrop-filter: blur(10px); box-shadow: 0 6px 24px rgba(35,66,60,.10); }
-.main-nav a { color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.4); }
-.site-header.scrolled .main-nav a { color: var(--ink); text-shadow: none; }
-.logo img { background: rgba(250,247,241,.92); }
-.hero-photo { height: 100svh; min-height: 620px; }
-.hero::after { background: linear-gradient(180deg, rgba(20,38,34,.42) 0%, rgba(20,38,34,0) 34%, rgba(20,38,34,0) 55%, rgba(20,38,34,.72) 100%); }
-.hero-overlay { bottom: 84px; }
-.hero-card {
-  position: absolute; z-index: 3; right: clamp(22px, 5vw, 64px); bottom: 64px; width: 250px;
-  background: #faf7f1; border-radius: 18px; overflow: hidden; text-decoration: none;
-  box-shadow: 0 24px 50px rgba(20,38,34,.35); transform: rotate(2deg);
-  transition: transform .35s ease;
-}
-.hero-card:hover { transform: rotate(0deg) translateY(-4px); }
-.hero-card img { width: 100%; height: 170px; object-fit: cover; }
-.hero-card span { display: block; padding: 13px 16px; color: var(--green); font-size: 15px; font-weight: 500; letter-spacing: .02em; }
-.scroll-hint {
-  position: absolute; z-index: 3; left: 50%; bottom: 22px; transform: translateX(-50%);
-  color: rgba(255,255,255,.85); font-size: 11px; letter-spacing: .34em; text-transform: uppercase;
-  animation: hint 1.8s ease-in-out infinite;
-}
-@keyframes hint { 0%,100% { translate: 0 0; opacity: .7; } 50% { translate: 0 6px; opacity: 1; } }
-@media (max-width: 760px) {
-  .site-header { top: 26px; }
-  .hero-photo { height: 100svh; min-height: 600px; }
-  .hero-card { display: none; }
-  .hero-overlay { bottom: 72px; }
-  .burger { color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.4); }
-  .site-header.scrolled .burger { color: var(--green); text-shadow: none; }
-}
-
-/* Photo crop + readability */
-.hero-photo { object-position: 62% 62%; transform: scale(1.14); transform-origin: 62% 62%; animation: none; }
-.main-nav { background: rgba(20,38,34,.38); backdrop-filter: blur(8px); border-radius: 999px; padding: 8px 26px; }
-.site-header.scrolled .main-nav { background: transparent; backdrop-filter: none; }
-@media (max-width: 760px) {
-  .main-nav { background: transparent; backdrop-filter: none; padding: 0; }
-  .main-nav.open { background: rgba(20,38,34,.55); backdrop-filter: blur(8px); border-radius: 18px; }
-  .hero-card { display: block; width: 132px; right: 16px; bottom: 96px; }
-  .hero-card img { height: 92px; }
-  .hero-card span { font-size: 12px; padding: 8px 10px; }
+  .demo-line { font-size: 12px; justify-content: center; }
+  .hero-overlay { bottom: 72px; left: 22px; right: 22px; }
+  h1 { font-size: 38px; white-space: normal; }
   h1 span { display: block; }
-  .hero-place { font-size: 12px; }
-}
-
-.demo-line { text-align: left; padding-left: 18px; }
-@media (max-width: 760px) {
-  .hero-card { bottom: auto; top: 118px; right: 14px; width: 118px; }
-  .hero-card img { height: 80px; }
-  .demo-line { text-align: center; padding-left: 10px; }
-}
-@media (max-width: 760px) {
-  .hero-card { top: 104px; bottom: auto; }
-}
-
-/* No scroll fade: content instant */
-.reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
-
-/* Hero to menu transition */
-html { scroll-behavior: smooth; }
-.hero { position: sticky; top: 0; z-index: 0; }
-.hero-photo { will-change: transform; }
-main > section:not(.hero), footer { position: relative; z-index: 1; background: var(--cream); }
-#favourites { border-radius: 28px 28px 0 0; margin-top: -28px; box-shadow: 0 -18px 40px rgba(20,38,34,.18); }
-.site-header { transition: background .35s ease, box-shadow .35s ease; }
-
-/* OSM map skin */
-.map.osm { filter: sepia(.28) saturate(.75) hue-rotate(-8deg) contrast(1.02); border-radius: 20px; }
-/* Menu mini nav + cards */
-.menu-nav {
-  position: sticky; top: 76px; z-index: 5; display: flex; gap: 8px; flex-wrap: wrap;
-  justify-content: center; padding: 12px; margin: 0 auto 26px; max-width: 760px;
-  background: rgba(250,247,241,.92); backdrop-filter: blur(10px);
-  border: 1px solid var(--line); border-radius: 999px;
-}
-.menu-nav a {
-  padding: 8px 18px; border-radius: 999px; text-decoration: none;
-  color: var(--green); font-size: 14px; letter-spacing: .06em; font-weight: 500;
-  transition: background .2s ease, color .2s ease;
-}
-.menu-nav a:hover, .menu-nav a.active { background: var(--green); color: #fff; }
-.menu-section { scroll-margin-top: 150px; }
-.menu-items { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-.menu-item {
-  background: #fff; border: 1px solid var(--line); border-radius: 16px;
-  padding: 18px 20px; transition: transform .2s ease, box-shadow .2s ease;
-}
-.menu-item:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(35,66,60,.10); }
-@media (max-width: 760px) {
+  .hero-place { font-size: 12.5px; letter-spacing: .04em; }
+  .section { padding: 56px 16px 4px; }
+  .favourites { padding-top: 40px; }
+  .fav-grid { grid-template-columns: 1fr; gap: 14px; }
+  .fav-card img { aspect-ratio: 4 / 3; height: auto; object-position: center 60%; }
+  .fav-card-meta { inset: auto 14px 12px; gap: 8px; }
+  .contact-lines { font-size: clamp(16px, 4.6vw, 19px); }
+  .footer-links { gap: 4px 8px; }
+  .footer-links a { display: inline-flex; align-items: center; min-height: 44px; padding: 10px 8px; }
+  .menu-nav {
+    justify-content: flex-start;
+    padding: 6px;
+    gap: 2px;
+    margin-left: -4px;
+    margin-right: -4px;
+    border-radius: 22px;
+    -webkit-mask-image: linear-gradient(to right, #000 88%, transparent);
+    mask-image: linear-gradient(to right, #000 88%, transparent);
+  }
+  .menu-nav.at-end { -webkit-mask-image: none; mask-image: none; }
+  .menu-nav a { padding: 12px 10px; font-size: 12.5px; letter-spacing: 0; }
   .menu-items { grid-template-columns: 1fr; }
-  .menu-nav { top: 68px; border-radius: 22px; }
+  .menu-section { padding: 14px 0 8px; scroll-margin-top: 132px; }
+  .gallery { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .gallery img { aspect-ratio: 1 / 1; height: auto; }
+  .faq-item { padding: 18px; }
 }
 
-/* Fix sticky hero edges */
-html, body { overflow-x: clip; }
-.hero { overflow: hidden; width: 100%; }
-main > section:not(.hero) { width: 100%; margin-left: 0; margin-right: 0; }
-#favourites { margin-top: -28px; }
-.section { max-width: none; }
-.section > * { max-width: 1080px; margin-left: auto; margin-right: auto; }
-main { max-width: none; margin: 0; padding: 0; position: relative; z-index: 1; background: var(--cream); border-radius: 28px 28px 0 0; margin-top: -28px; box-shadow: 0 -18px 40px rgba(20,38,34,.18); }
-main > section { max-width: 1120px; margin-left: auto; margin-right: auto; padding-left: 24px; padding-right: 24px; background: transparent; }
-#favourites, .favourites { margin-top: 0; box-shadow: none; border-radius: 0; }
-.menu-nav { flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; scrollbar-width: none; }
-.menu-nav::-webkit-scrollbar { display: none; }
-.menu-nav a { white-space: nowrap; }
-@media (min-width: 761px) { .menu-nav { justify-content: center; } }
-.scroll-hint { bottom: 44px; }
-@media (max-width: 760px) {
-  .menu-nav { padding: 8px 6px; gap: 2px; margin-left: -8px; margin-right: -8px; }
-  .menu-nav a { padding: 7px 9px; font-size: 12.5px; letter-spacing: 0; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .menu-nav { scroll-behavior: auto; }
+  .gallery img, .fav-card img, .hero-card, .button, .filters button, .header-phone, .social-links a, .main-nav a::after, .site-header, .logo img, .menu-nav a {
+    transition: none;
+  }
+  .hero-photo, .hero-overlay, .hero-card { transform: none; opacity: 1; }
+  .button:hover, .hero-card:hover, .fav-card:hover img { transform: none; }
 }
-.menu-section { scroll-margin-top: 170px; }
-.menu-item-tags { white-space: nowrap; }
-.scroll-hint { display: none; }
-.site-header.scrolled { box-shadow: none; border-bottom: 1px solid var(--line); }
-
-main { width: 100%; max-width: none !important; padding: 0 !important; margin-left: 0 !important; margin-right: 0 !important; }
-body { background: var(--cream); }
-
-.favourites { scroll-margin-top: 96px; }
-
 </style>
-<script type="application/ld+json">
+<script id="ld-business" type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": ["Restaurant", "CafeOrCoffeeShop"],
+  "@id": "https://harbourhousecafe.co.nz/#restaurant",
   "name": "The Harbour House Cafe",
   "description": "Relaxed harbourside cafe in Whitianga serving breakfast, lunch, L'Affare coffee and house-made cabinet food, with gluten-free, vegetarian, vegan and keto options.",
   "url": "https://harbourhousecafe.co.nz/",
+  "hasMenu": "https://harbourhousecafe.co.nz/#menu",
+  "logo": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1583364595507-7R4IJA9H44G8DY0QYFWW/Harbour+House+Logo.png?format=750w",
+  "image": [
+    "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009908762-WLYJ3F8BDTYRSO84DTPG/Harbour+House+Cafe+Pine+Trees.jpeg?format=1500w",
+    "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/49eeb32f-99aa-48e9-ba1e-a5265d6166d1/Harbour+House+Cafe+Whitianga.jpg?format=1500w",
+    "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009873036-003ON3LIL0S7B8365V1E/Harbour+House+Cafe+Cake.jpeg?format=500w"
+  ],
   "telephone": "+64 7 866 5637",
   "email": "harbourhousecafewhitianga@gmail.com",
   "priceRange": "$$",
@@ -445,7 +823,6 @@ body { background: var(--cream); }
   "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "07:00", "closes": "15:00"}],
   "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.4", "reviewCount": "564"},
   "sameAs": ["https://www.facebook.com/harbourhousecafewhitianga/", "https://www.instagram.com/harbourhousecafe/"],
-  "acceptsReservations": "True",
   "amenityFeature": [
     {"@type": "LocationFeatureSpecification", "name": "Outdoor deck seating"},
     {"@type": "LocationFeatureSpecification", "name": "Dog friendly"},
@@ -457,691 +834,143 @@ body { background: var(--cream); }
 </script>
 </head>
 <body>
+<a class="skip-link" href="#menu">Skip to menu</a>
 <p class="demo-line">Concept demo by Alexis Fiolleau, not the official site.</p>
 
 <header class="site-header">
   <a class="logo" href="#top" aria-label="Harbour House Cafe, home">
-    <img src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1583364595507-7R4IJA9H44G8DY0QYFWW/Harbour+House+Logo.png?format=750w" alt="Harbour House Cafe logo" width="120" height="120">
+    <img src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1583364595507-7R4IJA9H44G8DY0QYFWW/Harbour+House+Logo.png?format=750w" alt="Harbour House Cafe logo" width="72" height="72">
   </a>
-  <nav class="main-nav" aria-label="Main">
+  <nav class="main-nav" id="main-nav" aria-label="Main">
     <a href="#menu">Menu</a>
     <a href="#about">About</a>
     <a href="#functions">Functions</a>
     <a href="#hours">Hours</a>
     <a href="#contact">Contact</a>
   </nav>
-  <a class="header-phone" href="tel:+6478665637">07 866 5637</a>
-  <button class="burger" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+  <a class="header-phone" id="header-phone" data-phone-link data-phone href="tel:+6478665637">07 866 5637</a>
+  <button class="burger" type="button" aria-label="Menu" aria-controls="main-nav" aria-expanded="false">☰</button>
 </header>
 
-  <section class="hero">
-    <img class="hero-photo" src="https://images.allaboutwhitianga.co.nz/original/f3/56/ef/harbour-house-cafe-whitianga-89-1599790872.webp" alt="Morning sun over the deck at Harbour House Cafe, palm trees and the Whitianga estuary" fetchpriority="high">
+<main>
+  <section class="hero" id="top">
+    <img class="hero-photo" src="hero-960.webp" srcset="hero-640.webp 640w, hero-960.webp 960w, hero-1440.webp 1440w" sizes="100vw" width="1440" height="1440" fetchpriority="high" decoding="async" alt="Morning sun over the deck at Harbour House Cafe, palm trees and the Whitianga estuary">
     <div class="hero-overlay">
       <h1>The Harbour <span>House Cafe</span></h1>
-      <p class="hero-place">Whitianga &nbsp;·&nbsp; Open daily 7am – 3pm</p>
+      <p class="hero-place" id="hero-place">Whitianga &nbsp;·&nbsp; Open daily 7am – 3pm</p>
       <p class="hero-actions">
         <a class="button" href="#menu">View menu</a>
       </p>
     </div>
-    <a class="hero-card" href="#menu">
-      <img src="https://images.allaboutwhitianga.co.nz/thumbnail/640x640s/16/00/ad/harbour-house-cafe-whitianga-49-1599790727.webp" alt="House-made chocolate cake from the cabinet">
-      <span>Cabinet cake, made here daily</span>
+    <a class="hero-card" id="hero-card" href="#coffee">
+      <picture>
+        <source id="hero-card-source" media="(min-width: 1021px)" srcset="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009873036-003ON3LIL0S7B8365V1E/Harbour+House+Cafe+Cake.jpeg?format=500w">
+        <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="Sliced chocolate cake topped with caramel, chocolate and chopped nuts on a blue plate" width="500" height="667" loading="lazy" decoding="async">
+      </picture>
+      <span>Cabinet cake daily</span>
     </a>
-    <span class="scroll-hint" aria-hidden="true">Scroll</span>
-  </section>
-<main id="top">
-  <section class="section favourites">
-    <h2>Favourites</h2>
-    <div class="fav-grid">
-      <a class="fav-card" href="#menu"><img src="https://cdn.checkle.com/venuePhotos/-NxTX_dqSbon3qU4qMiw/d355cc1a-e958-45d1-b46e-cf4acadd854c_1200x1200" alt="Big breakfast plate photographed by a customer at Harbour House Cafe" loading="lazy"><span class="fav-name">The Big Breakfast</span><span class="fav-price">$26.50</span></a>
-      <a class="fav-card" href="#menu"><img src="https://images.allaboutwhitianga.co.nz/thumbnail/640x640s/16/00/ad/harbour-house-cafe-whitianga-49-1599790727.webp" alt="Grilled halloumi and coffee photographed by a customer" loading="lazy"><span class="fav-name">Halloumi &amp; Coffee</span><span class="fav-price">Daily</span></a>
-      <a class="fav-card" href="#menu"><img src="https://itin-dev.wanderlogstatic.com/freeImage/VdT5ACJHqV1b9yPEPWZQwMUHhBrsNZqF" alt="Breakfast plate with fried eggs photographed by a customer" loading="lazy"><span class="fav-name">Eggs Your Way</span><span class="fav-price">$15</span></a>
-    </div>
   </section>
 
+  <div class="content-sheet">
+    <section class="section favourites">
+      <h2>Favourites</h2>
+      <div class="fav-grid" id="fav-grid">
+        <a class="fav-card" href="#menu-breakfast"><img src="https://cdn.checkle.com/venuePhotos/-NxTX_dqSbon3qU4qMiw/d355cc1a-e958-45d1-b46e-cf4acadd854c_1200x1200" alt="The Big Breakfast plate at Harbour House Cafe" width="1200" height="1200" loading="lazy" decoding="async"><span class="fav-card-meta"><span class="fav-name">The Big Breakfast</span><span class="fav-price">$26.50</span></span></a>
+        <a class="fav-card" href="#menu-breakfast"><img src="https://images.allaboutwhitianga.co.nz/thumbnail/640x640s/16/00/ad/harbour-house-cafe-whitianga-49-1599790727.webp" alt="Eggs Benedict plate at Harbour House Cafe" width="640" height="640" loading="lazy" decoding="async"><span class="fav-card-meta"><span class="fav-name">Eggs Benedict</span><span class="fav-price">from $23.50</span></span></a>
+        <a class="fav-card" href="#menu-breakfast"><img src="https://itin-dev.wanderlogstatic.com/freeImage/VdT5ACJHqV1b9yPEPWZQwMUHhBrsNZqF" alt="Creamy mushrooms on toast at Harbour House Cafe" width="800" height="600" loading="lazy" decoding="async"><span class="fav-card-meta"><span class="fav-name">Creamy Mushrooms</span><span class="fav-price">$22.50</span></span></a>
+      </div>
+    </section>
 
+    <section class="section" id="menu">
+      <h2>Menu</h2>
+      <p class="section-intro" id="menu-intro">Breakfast and lunch served until 2:30pm. Order at the counter.</p>
+      <p class="filters" role="group" aria-label="Filter menu by dietary option">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="vegetarian" aria-pressed="false">Vegetarian</button>
+        <button type="button" data-filter="vegan" aria-pressed="false">Vegan</button>
+        <button type="button" data-filter="gluten-free" aria-pressed="false">Gluten-free</button>
+        <button type="button" data-filter="kids" aria-pressed="false">Kids</button>
+      </p>
+      <div id="menu-list"><p class="loading">Loading menu…</p></div>
+      <p id="menu-status" role="status" aria-live="polite" class="sr-only"></p>
+      <p class="menu-key" id="menu-key">GF gluten free &nbsp;·&nbsp; GFA gluten free available &nbsp;·&nbsp; V vegetarian &nbsp;·&nbsp; VG vegan &nbsp;·&nbsp; VGA vegan available. Please tell staff about allergies or intolerances.</p>
+    </section>
 
-  <section class="section" id="menu">
-    <h2>Menu</h2>
-    <p class="section-intro" id="menu-intro">Breakfast and lunch served until 2:30pm. Order at the counter.</p>
-    <p class="filters" role="group" aria-label="Filter menu by dietary option">
-      <button type="button" data-filter="all" aria-pressed="true">All</button>
-      <button type="button" data-filter="vegetarian" aria-pressed="false">Vegetarian</button>
-      <button type="button" data-filter="vegan" aria-pressed="false">Vegan</button>
-      <button type="button" data-filter="gluten-free" aria-pressed="false">Gluten-free</button>
-      <button type="button" data-filter="kids" aria-pressed="false">Kids</button>
-    </p>
-    <div id="menu-list"><p class="loading">Loading menu…</p></div>
-    <p class="menu-key">GF gluten free &nbsp;·&nbsp; GFA gluten free available &nbsp;·&nbsp; V vegetarian &nbsp;·&nbsp; VG vegan &nbsp;·&nbsp; VGA vegan available. Please tell staff about allergies or intolerances.</p>
-  </section>
+    <section class="section" id="about">
+      <h2>About</h2>
+      <figure class="wide-figure">
+        <img class="wide-photo" id="about-photo" src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/49eeb32f-99aa-48e9-ba1e-a5265d6166d1/Harbour+House+Cafe+Whitianga.jpg?format=1500w" srcset="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/49eeb32f-99aa-48e9-ba1e-a5265d6166d1/Harbour+House+Cafe+Whitianga.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/49eeb32f-99aa-48e9-ba1e-a5265d6166d1/Harbour+House+Cafe+Whitianga.jpg?format=1500w 1500w" sizes="(max-width: 1120px) 100vw, 1072px" width="1500" height="844" alt="Pink sunset over the Harbour House Cafe building, deck and water in Whitianga" loading="lazy" decoding="async">
+        <figcaption id="about-caption">Sunset on the deck</figcaption>
+      </figure>
+      <div id="about-text"></div>
+    </section>
 
-  <section class="section" id="about">
-    <h2>About</h2>
-    <img class="wide-photo" id="about-photo" src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/49eeb32f-99aa-48e9-ba1e-a5265d6166d1/Harbour+House+Cafe+Whitianga.jpg?format=750w" alt="Sunset over the deck and estuary at Harbour House Cafe, with string lights and picnic tables" loading="lazy">
-    <div id="about-text"></div>
-  </section>
+    <section class="section" id="coffee">
+      <h2>Coffee &amp; Cabinet</h2>
+      <div id="coffee-text"></div>
+      <div id="coffee-notes"></div>
+      <div id="coffee-feature"></div>
+      <div class="gallery" id="gallery"></div>
+    </section>
 
-  <section class="section" id="coffee">
-    <h2>Coffee &amp; Cabinet</h2>
-    <div id="coffee-text"></div>
-    <div class="gallery" id="gallery"></div>
-  </section>
+    <section class="section" id="functions">
+      <h2>Functions &amp; Catering</h2>
+      <div id="functions-text"></div>
+      <p class="functions-actions">
+        <a class="button" data-phone-link href="tel:+6478665637"><span>Call <span data-phone>07 866 5637</span></span></a>
+        <a class="button button-outline" data-email-link href="mailto:harbourhousecafewhitianga@gmail.com">Email us</a>
+      </p>
+    </section>
 
-  <section class="section" id="functions">
-    <h2>Functions &amp; Catering</h2>
-    <div id="functions-text"></div>
-    <p><a class="button" href="tel:+6478665637">Call 07 866 5637</a></p>
-  </section>
+    <section class="section" id="reviews">
+      <h2>Reviews</h2>
+      <p class="section-intro" id="reviews-intro">4.4 on Google, 564 reviews. 4.8 on Facebook, 77 reviews.</p>
+      <div id="reviews-list"></div>
+    </section>
 
-  <section class="section" id="reviews">
-    <h2>Reviews</h2>
-    <p class="section-intro">4.4 on Google, 564 reviews. 4.8 on Facebook.</p>
-    <div id="reviews-list"></div>
-  </section>
+    <section class="section" id="faq">
+      <h2>Good to Know</h2>
+      <div id="faq-list"></div>
+    </section>
 
-  <section class="section" id="faq">
-    <h2>Good to Know</h2>
-    <div id="faq-list"></div>
-  </section>
+    <section class="section" id="hours">
+      <h2>Hours</h2>
+      <p class="hours-big" id="hours-big">Monday – Sunday<br>7am – 3pm</p>
+      <p id="hours-note">Kitchen and menu until 2:30pm.<br>Public holidays may differ, please check our Facebook or Instagram.</p>
+    </section>
 
-  <section class="section" id="hours">
-    <h2>Hours</h2>
-    <p class="hours-big">Monday – Sunday<br>7am – 3pm</p>
-    <p>Kitchen and menu until 2:30pm.<br>Public holidays may differ, please check our Facebook or Instagram.</p>
-  </section>
-
-  <section class="section" id="contact">
-    <h2>Contact</h2>
-    <p class="contact-lines">
-      11 The Esplanade, Whitianga 3510<br>
-      <a href="tel:+6478665637">07 866 5637</a><br>
-      <a href="mailto:harbourhousecafewhitianga@gmail.com">harbourhousecafewhitianga@gmail.com</a>
-    </p>
-    <p class="social-links">
-      <a href="https://www.facebook.com/harbourhousecafewhitianga/" target="_blank" rel="noopener">Facebook</a>
-      <a href="https://www.instagram.com/harbourhousecafe/" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://www.google.com/maps/dir/?api=1&amp;destination=The+Harbour+House+Cafe+11+The+Esplanade+Whitianga" target="_blank" rel="noopener">Get directions</a>
-    </p>
-    <iframe class="map osm" title="Map, The Harbour House Cafe, 11 The Esplanade, Whitianga" src="https://www.openstreetmap.org/export/embed.html?bbox=175.6976%2C-36.8380%2C175.7176%2C-36.8280&amp;layer=mapnik&amp;marker=-36.83297%2C175.70758" loading="lazy"></iframe>
-  </section>
+    <section class="section" id="contact">
+      <h2>Contact</h2>
+      <p class="contact-lines">
+        11 The Esplanade, Whitianga 3510<br>
+        <a data-phone-link data-phone href="tel:+6478665637">07 866 5637</a><br>
+        <a data-email-link data-email href="mailto:harbourhousecafewhitianga@gmail.com">harbourhousecafewhitianga@gmail.com</a>
+      </p>
+      <p class="social-links">
+        <a data-social="facebook" href="https://www.facebook.com/harbourhousecafewhitianga/" target="_blank" rel="noopener">Facebook<span class="sr-only"> (opens in a new tab)</span></a>
+        <a data-social="instagram" href="https://www.instagram.com/harbourhousecafe/" target="_blank" rel="noopener">Instagram<span class="sr-only"> (opens in a new tab)</span></a>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=The+Harbour+House+Cafe+11+The+Esplanade+Whitianga" target="_blank" rel="noopener">Get directions<span class="sr-only"> (opens in a new tab)</span></a>
+      </p>
+      <iframe class="map osm" title="Map, The Harbour House Cafe, 11 The Esplanade, Whitianga" src="https://www.openstreetmap.org/export/embed.html?bbox=175.6976%2C-36.8380%2C175.7176%2C-36.8280&amp;layer=mapnik&amp;marker=-36.83297%2C175.70758" loading="lazy"></iframe>
+    </section>
+  </div>
 </main>
 
 <footer class="site-footer">
-  <img src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1583364595507-7R4IJA9H44G8DY0QYFWW/Harbour+House+Logo.png?format=750w" alt="" width="90" height="90" loading="lazy">
-  <p>The Harbour House Cafe · 11 The Esplanade, Whitianga · <a href="tel:+6478665637">07 866 5637</a></p>
-  <p class="footer-small">Concept demo by <a href="https://potowai.tech" target="_blank" rel="noopener">Alexis Fiolleau</a>. Photos from the cafe's current website and public listings, demo only.</p>
+  <img src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1583364595507-7R4IJA9H44G8DY0QYFWW/Harbour+House+Logo.png?format=750w" alt="" width="90" height="90" loading="lazy" decoding="async">
+  <p>The Harbour House Cafe · 11 The Esplanade, Whitianga · <a data-phone-link data-phone href="tel:+6478665637">07 866 5637</a></p>
+  <nav class="footer-links" aria-label="Footer">
+    <a href="#menu">Menu</a>
+    <a href="#hours">Hours</a>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=The+Harbour+House+Cafe+11+The+Esplanade+Whitianga" target="_blank" rel="noopener">Directions<span class="sr-only"> (opens in a new tab)</span></a>
+    <a data-social="instagram" href="https://www.instagram.com/harbourhousecafe/" target="_blank" rel="noopener">Instagram<span class="sr-only"> (opens in a new tab)</span></a>
+    <a data-social="facebook" href="https://www.facebook.com/harbourhousecafewhitianga/" target="_blank" rel="noopener">Facebook<span class="sr-only"> (opens in a new tab)</span></a>
+  </nav>
+  <p class="footer-small">Concept demo by <a href="https://potowai.tech" target="_blank" rel="noopener">Alexis Fiolleau<span class="sr-only"> (opens in a new tab)</span></a>. Photos from the cafe's current website and public listings, demo only.</p>
 </footer>
 
-<script>window.MENU_DATA = {
-  "business": {
-    "name": "The Harbour House Cafe",
-    "address": {
-      "street": "11 The Esplanade",
-      "locality": "Whitianga",
-      "region": "Coromandel",
-      "postalCode": "3510",
-      "country": "New Zealand"
-    },
-    "geo": {
-      "latitude": -36.83297,
-      "longitude": 175.707581
-    },
-    "phone": "07 866 5637",
-    "email": "harbourhousecafewhitianga@gmail.com",
-    "website": "https://harbourhousecafe.co.nz/",
-    "priceRange": "$$",
-    "cuisine": [
-      "Cafe",
-      "Breakfast",
-      "Lunch",
-      "Coffee"
-    ],
-    "rating": {
-      "value": 4.4,
-      "count": 564,
-      "source": "Google"
-    },
-    "facebookRating": {
-      "value": 4.8,
-      "count": 77
-    },
-    "social": {
-      "facebook": "https://www.facebook.com/harbourhousecafewhitianga/",
-      "instagram": "https://www.instagram.com/harbourhousecafe/"
-    },
-    "images": {
-      "logo": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1583364595507-7R4IJA9H44G8DY0QYFWW/Harbour+House+Logo.png?format=750w",
-      "hero": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009908762-WLYJ3F8BDTYRSO84DTPG/Harbour+House+Cafe+Pine+Trees.jpeg?format=1500w"
-    }
-  },
-  "hours": {
-    "days": "Monday – Sunday",
-    "opens": "07:00",
-    "closes": "15:00",
-    "display": "7am – 3pm daily",
-    "kitchen": "Kitchen and menu until 2:30pm",
-    "holidayNote": "Public holidays may differ — check our Facebook or Instagram."
-  },
-  "heroImage": {
-    "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009908762-WLYJ3F8BDTYRSO84DTPG/Harbour+House+Cafe+Pine+Trees.jpeg?format=1500w",
-    "alt": "Picnic tables on the sunlit deck at Harbour House Cafe, with palm trees and the Whitianga hills behind"
-  },
-  "welcome": "The Harbour House Cafe is a relaxed, family-friendly cafe on The Esplanade in Whitianga, overlooking the estuary. We serve breakfast and lunch every day from 7am until 2:30pm, with L'Affare coffee and a cabinet of fresh house-made food. Order at the counter, then find a seat inside or on the deck.",
-  "about": {
-    "paragraphs": [
-      "The building is part of Whitianga's history. It was moved here from Opito Bay in 1947 and began life as a wartime radar station. Today it is a renovated villa cafe at the heart of town, beside Whitianga Wharf.",
-      "Inside there are warm rooms and a fire for cooler months. Outside, the large deck looks over the estuary — an easy walk from the pirate ship playground and the Whitianga Ferry to Flaxmill Bay and Cooks Beach.",
-      "Food is made fresh here every day, including our own seasonal micro greens and vegetables. We can seat up to 80 inside and out, and children and dogs are welcome."
-    ],
-    "image": {
-      "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/49eeb32f-99aa-48e9-ba1e-a5265d6166d1/Harbour+House+Cafe+Whitianga.jpg?format=1500w",
-      "alt": "Pink sunset over the Harbour House Cafe building, deck and water in Whitianga",
-      "caption": "Sunset on the deck"
-    }
-  },
-  "coffee": {
-    "paragraphs": [
-      "Our coffee is Cafe L'Affare, made by trained baristas. Espresso drinks are all double shot.",
-      "The cabinet is filled daily with house-made baking and seasonal dishes, with gluten-free, vegetarian, vegan and keto options. Order at the counter and help yourself to tap water."
-    ],
-    "notes": [
-      "Order at the counter",
-      "Cabinet food available",
-      "Self-serve tap water",
-      "Tell staff about allergies or intolerances"
-    ],
-    "image": {
-      "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/34bf8a9e-1fde-418c-94bf-e7a72e44ede4/Cinnamon+Brioche+Harbour+House+Cafe+Whitianga.jpg?format=1000w",
-      "alt": "A cinnamon brioche bun topped with cream beside a flat white in a green cup on a sunny deck table",
-      "caption": "Cinnamon brioche and a flat white"
-    }
-  },
-  "gallery": [
-    {
-      "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009873036-003ON3LIL0S7B8365V1E/Harbour+House+Cafe+Cake.jpeg?format=1000w",
-      "alt": "Sliced chocolate cake topped with caramel, chocolate and chopped nuts on a blue plate"
-    },
-    {
-      "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009868784-E7EGHVGYEFPQUR1XKR9T/Harbour+House+Cafe+Donuts.jpeg?format=1000w",
-      "alt": "Cream-filled donuts topped with strawberry and passionfruit on a dark tray"
-    },
-    {
-      "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009860271-ZJJZMN66CJ6R8LANXLGW/Harbour+House+Cafe+Bread.jpeg?format=1000w",
-      "alt": "Fresh seeded and floured loaves of bread on a wooden board"
-    },
-    {
-      "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009885227-EOQ6I5GHEEHH6HR20EDO/Harbour+House+Cafe+Bowl.jpeg?format=1000w",
-      "alt": "A colourful bowl of salmon, edamame, radish, greens and grains"
-    }
-  ],
-  "functions": {
-    "intro": "From a long lunch to a celebration, our villa and deck can be yours. Get in touch and we will help you plan something simple and relaxed.",
-    "items": [
-      {
-        "title": "Functions",
-        "text": "Large bookings, private functions, birthdays and baby showers. Our villa and deck seat up to 80 inside and out. No liquor licence."
-      },
-      {
-        "title": "Catering & cakes",
-        "text": "Catering for your next occasion, plus birthday and specialty cakes and cupcakes. Call or email to talk through what you have in mind."
-      }
-    ]
-  },
-  "reviews": [
-    {
-      "name": "Luke V",
-      "source": "Google",
-      "rating": 5,
-      "date": "Aug 2026",
-      "text": "Great gluten-free options, generous portions and excellent food. The staff were friendly and the service was quick."
-    },
-    {
-      "name": "Helga N",
-      "source": "Google",
-      "rating": 5,
-      "date": "Oct 2026",
-      "text": "Warm atmosphere, a lovely view, great coffee and delicious food."
-    },
-    {
-      "name": "Kenny B",
-      "source": "Google",
-      "rating": 5,
-      "date": "Sep 2026",
-      "text": "The friendliest staff — nothing was too much trouble, and the food was fantastic."
-    },
-    {
-      "name": "Claire K",
-      "source": "Google",
-      "rating": 5,
-      "date": "Oct 2026",
-      "text": "Keto friendly, with a great atmosphere, friendly staff and lovely water views. The keto bliss ball was delicious."
-    },
-    {
-      "name": "Arthur C",
-      "source": "Google",
-      "rating": 5,
-      "date": "Apr 2026",
-      "text": "Fantastic friendliness and perfect recommendations. We had a relaxed time and loved the views from the large windows."
-    },
-    {
-      "name": "Gabi",
-      "source": "cafe website",
-      "rating": 5,
-      "date": "",
-      "text": "Friendly staff, a beautiful view and awesome food. The avocado toast and vegetarian nachos stood out."
-    },
-    {
-      "name": "Isabella",
-      "source": "cafe website",
-      "rating": 5,
-      "date": "",
-      "text": "A lovely breakfast with friendly staff and a sea view. Child friendly too, with the playground nearby and a kids menu."
-    }
-  ],
-  "faqs": [
-    {
-      "question": "Where is the cafe?",
-      "answer": "The Harbour House Cafe is at 11 The Esplanade, Whitianga 3510, in the Coromandel. We are in a renovated villa beside Whitianga Wharf, overlooking the estuary, with indoor seating and a large deck. The cafe is wheelchair accessible."
-    },
-    {
-      "question": "What are your hours?",
-      "answer": "We are open every day from 7am to 3pm. Breakfast and lunch are served until 2:30pm. Public holidays may differ, so please check our Facebook or Instagram."
-    },
-    {
-      "question": "Is there parking nearby?",
-      "answer": "Yes. There is free street parking and a public car park a short walk away. Current listings describe parking as free."
-    },
-    {
-      "question": "Are dogs welcome?",
-      "answer": "Yes, dogs are welcome at the cafe."
-    },
-    {
-      "question": "Is the cafe suitable for children?",
-      "answer": "Yes. We are child friendly, with a kids menu and high chairs. The pirate ship playground is a short walk away."
-    },
-    {
-      "question": "Do you have gluten-free, vegan and vegetarian options?",
-      "answer": "Yes. Our menu includes gluten-free, gluten-free-available, vegetarian and vegan options, and the cabinet usually has gluten-free, vegetarian, vegan and keto choices. Please tell staff about any allergies or intolerances."
-    },
-    {
-      "question": "Can you host functions or cater an event?",
-      "answer": "Yes. We take large bookings and host private functions, birthdays and baby showers for up to 80 guests inside and out. We also offer catering, birthday and specialty cakes, and cupcakes. There is no liquor licence. Call 07 866 5637 or email harbourhousecafewhitianga@gmail.com."
-    },
-    {
-      "question": "What coffee do you serve?",
-      "answer": "We serve Cafe L'Affare coffee, made by trained baristas. Espresso drinks are all double shot."
-    }
-  ],
-  "menu": {
-    "intro": "Breakfast and lunch are made fresh to order until 2:30pm. Cabinet food is also available — please tell our staff about any allergies or intolerances.",
-    "specials": [
-      {
-        "name": "Seasonal specials",
-        "description": "Ask at the counter or check our Facebook and Instagram for today's seasonal specials.",
-        "price": null
-      }
-    ],
-    "dietaryKey": [
-      {
-        "tag": "GF",
-        "label": "gluten free"
-      },
-      {
-        "tag": "GFA",
-        "label": "gluten free available"
-      },
-      {
-        "tag": "V",
-        "label": "vegetarian"
-      },
-      {
-        "tag": "VG",
-        "label": "vegan"
-      },
-      {
-        "tag": "VGA",
-        "label": "vegan available"
-      }
-    ],
-    "sections": [
-      {
-        "id": "breakfast",
-        "title": "All day breakfast",
-        "note": "Served until 2:30pm",
-        "items": [
-          {
-            "name": "The Big Breakfast",
-            "description": "Eggs, bacon, kransky, mushroom, beans, potato, tomato and sourdough.",
-            "price": 26.5,
-            "tags": [],
-            "favourite": true
-          },
-          {
-            "name": "Eggs Benedict",
-            "description": "Turkish bread, with your choice of:",
-            "price": null,
-            "variants": [
-              {
-                "name": "Salmon",
-                "price": 24.5,
-                "label": ""
-              },
-              {
-                "name": "Bacon",
-                "price": 23.5,
-                "label": ""
-              },
-              {
-                "name": "Portobello mushroom",
-                "price": 23.5,
-                "label": "V"
-              }
-            ],
-            "tags": [
-              "V"
-            ],
-            "favourite": true
-          },
-          {
-            "name": "Brioche French Toast",
-            "description": "Seasonal fruit, bacon, maple, whipped cream and gingerbread crumb.",
-            "price": 24,
-            "tags": []
-          },
-          {
-            "name": "Toasted Muesli",
-            "description": "Seasonal fruit, yoghurt and milk.",
-            "price": 16,
-            "tags": [
-              "GF",
-              "V"
-            ]
-          },
-          {
-            "name": "Free-range Eggs Your Way",
-            "description": "Five-grain toast, poached, scrambled or fried.",
-            "price": 15,
-            "tags": [
-              "GFA",
-              "V"
-            ]
-          },
-          {
-            "name": "Bagel Bacon and Sunny Egg",
-            "description": "Tomato, cream cheese, pesto, pickles and side salad.",
-            "price": 23.5,
-            "tags": []
-          },
-          {
-            "name": "Bagel Salmon and Capers",
-            "description": "Tomato, cream cheese, pesto, dukkah and side salad.",
-            "price": 24.5,
-            "tags": []
-          },
-          {
-            "name": "Breakfast Burrito",
-            "description": "House beans, scrambled eggs, chorizo, spinach and cheese. Vegan version: beans, potato, mushrooms, spinach and vegan cheese.",
-            "price": 22.5,
-            "tags": [
-              "VGA"
-            ]
-          },
-          {
-            "name": "Smashed Avocado",
-            "description": "Two poached eggs, five-grain, feta, rocket and dukkah.",
-            "price": 24,
-            "tags": [
-              "GFA",
-              "V"
-            ]
-          },
-          {
-            "name": "Creamy Mushrooms",
-            "description": "Spinach, pine nuts, poached egg and sourdough.",
-            "price": 22.5,
-            "tags": [
-              "GFA",
-              "V"
-            ],
-            "favourite": true
-          },
-          {
-            "name": "Homemade Beans on Toast",
-            "description": "Baby spinach, fried egg and halloumi.",
-            "price": 24,
-            "tags": [
-              "GFA",
-              "V"
-            ]
-          },
-          {
-            "name": "Vegan Beans on Toast",
-            "description": "Baby spinach, vegan cheese and five-grain.",
-            "price": 24,
-            "tags": [
-              "GFA",
-              "VG"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "lunch",
-        "title": "Lunch",
-        "note": "",
-        "items": [
-          {
-            "name": "Salmon Open Sandwich",
-            "description": "Pesto, cream cheese, capers, feta, greens and cherry tomatoes.",
-            "price": 26.5,
-            "tags": [
-              "GFA"
-            ]
-          },
-          {
-            "name": "Corn Fritter",
-            "description": "Bacon, spinach, salsa, sweet chilli, sour cream and fried egg.",
-            "price": 21.5,
-            "tags": [
-              "GF"
-            ]
-          },
-          {
-            "name": "Crispy Potato and Bacon Salad",
-            "description": "Parmesan, aioli and poached egg.",
-            "price": 23,
-            "tags": [
-              "GF"
-            ]
-          },
-          {
-            "name": "Prime Beef Nachos",
-            "description": "Cheese, jalapenos, sour cream and sweet chilli.",
-            "price": 23,
-            "tags": [
-              "GF"
-            ]
-          },
-          {
-            "name": "Vegetarian Nachos",
-            "description": "Beans, jalapenos, sweet chilli, sour cream and cheese.",
-            "price": 23,
-            "tags": [
-              "GF",
-              "VGA",
-              "V"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "kids",
-        "title": "Kids",
-        "note": "All $13 unless noted",
-        "items": [
-          {
-            "name": "Poached Egg, Toast and Sausage",
-            "description": "",
-            "price": 13,
-            "tags": []
-          },
-          {
-            "name": "Chicken Nuggets and Chips",
-            "description": "",
-            "price": 13,
-            "tags": []
-          },
-          {
-            "name": "Hot Dog and Chips",
-            "description": "",
-            "price": 13,
-            "tags": []
-          },
-          {
-            "name": "Mac and Cheese",
-            "description": "",
-            "price": 13,
-            "tags": [
-              "V"
-            ]
-          },
-          {
-            "name": "Pikelets",
-            "description": "Seasonal fruit, maple syrup and whipped cream.",
-            "price": 13,
-            "tags": [
-              "V"
-            ]
-          },
-          {
-            "name": "Kids Sundae",
-            "description": "Vanilla ice cream, chocolate sauce and marshmallows.",
-            "price": 6.5,
-            "tags": [
-              "V"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "sides",
-        "title": "Sides",
-        "note": "",
-        "items": [
-          {
-            "name": "Fries",
-            "description": "Aioli or tomato sauce.",
-            "price": 9,
-            "tags": [
-              "V"
-            ]
-          },
-          {
-            "name": "Sauteed Potatoes",
-            "description": "Aioli.",
-            "price": 8,
-            "tags": []
-          },
-          {
-            "name": "Side Salad",
-            "description": "Greens, cucumber, onion and vinaigrette.",
-            "price": 8,
-            "tags": []
-          },
-          {
-            "name": "Sourdough Bagel",
-            "description": "Cream cheese and jam.",
-            "price": 12,
-            "tags": [
-              "V"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "beverages",
-        "title": "Beverages",
-        "note": "Beverage prices are confirmed in the cafe.",
-        "items": [
-          {
-            "name": "Espresso coffee",
-            "description": "All double shot, made with L'Affare coffee.",
-            "price": null,
-            "tags": []
-          },
-          {
-            "name": "Tea",
-            "description": "English Breakfast, Earl Grey, Peppermint, China Jasmine, Chamomile, Chai, Lemongrass and Ginger, Pomegranate, Peach or Sencha.",
-            "price": null,
-            "tags": []
-          },
-          {
-            "name": "Smoothies",
-            "description": "Spirulina (banana, spirulina, orange juice, honey), Berries and Orange, or Banana (yoghurt, milk, vanilla).",
-            "price": null,
-            "tags": []
-          },
-          {
-            "name": "Iced drinks",
-            "description": "Iced Coffee, Iced Chocolate or Iced Mocha, blended with ice-cream; Iced Latte or Iced Chai over ice.",
-            "price": null,
-            "tags": []
-          }
-        ]
-      }
-    ],
-    "addons": {
-      "title": "Add-ons",
-      "note": "Add to any breakfast or lunch",
-      "items": [
-        {
-          "name": "Avocado",
-          "price": 4
-        },
-        {
-          "name": "Salmon",
-          "price": 8
-        },
-        {
-          "name": "Halloumi",
-          "price": 7
-        },
-        {
-          "name": "Field Mushroom",
-          "price": 5
-        },
-        {
-          "name": "Herb Roasted Tomatoes",
-          "price": 5
-        },
-        {
-          "name": "Bacon",
-          "price": 5
-        },
-        {
-          "name": "Double Bacon",
-          "price": 8
-        },
-        {
-          "name": "Kransky",
-          "price": 5
-        },
-        {
-          "name": "Egg",
-          "price": 3
-        },
-        {
-          "name": "Beans",
-          "price": 6
-        }
-      ]
-    }
-  }
-}
-;</script>
 <script>
-/* Harbour House Cafe demo.
-   All editable content lives in menu.json. See EDITING.md or open admin.html. */
+/* Harbour House Cafe demo — single data source: menu.json */
 (function () {
   "use strict";
 
@@ -1153,33 +982,64 @@ body { background: var(--cream); }
     kids: function (tags, sectionTitle) { return /kids/i.test(sectionTitle); }
   };
 
+  var motionQuery = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : null;
+  var reduceMotion = motionQuery ? motionQuery.matches : false;
+  var menuNavEl = null;
+  var menuNavLinks = [];
+  var menuSections = [];
+  var lastMenuNavCurrent = "";
+
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
     });
   }
+
   function price(p) {
     if (p === null || p === undefined) return "";
     return "$" + (Number.isInteger(p) ? p : p.toFixed(2));
   }
 
-  function openStatus(hours) {
-    var el = document.getElementById("open-status");
-    if (!el || !hours) return;
+  function formatTime12h(hhmm) {
+    var parts = String(hhmm || "").split(":");
+    var h = parseInt(parts[0], 10);
+    var m = parseInt(parts[1] || "0", 10);
+    if (isNaN(h)) return "";
+    var suffix = h >= 12 ? "pm" : "am";
+    var h12 = h % 12 || 12;
+    return m ? h12 + ":" + (m < 10 ? "0" + m : m) + suffix : h12 + suffix;
+  }
+
+  function openStatusText(hours) {
+    if (!hours || !hours.opens || !hours.closes) return "";
     try {
-      var now = new Date(new Date().toLocaleString("en-US", { timeZone: "Pacific/Auckland" }));
-      var mins = now.getHours() * 60 + now.getMinutes();
+      var parts = new Intl.DateTimeFormat("en-AU", {
+        timeZone: "Pacific/Auckland", hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+      }).formatToParts(new Date());
+      var hh = Number((parts.find(function (p) { return p.type === "hour"; }) || {}).value);
+      var mm = Number((parts.find(function (p) { return p.type === "minute"; }) || {}).value);
+      var mins = hh * 60 + mm;
       var open = parseInt(hours.opens.slice(0, 2), 10) * 60 + parseInt(hours.opens.slice(3), 10);
       var close = parseInt(hours.closes.slice(0, 2), 10) * 60 + parseInt(hours.closes.slice(3), 10);
-      el.textContent = mins >= open && mins < close ? "· Open now" : "· Opens 7am";
-    } catch (e) { /* keep quiet */ }
+      if (isNaN(open) || isNaN(close)) return "";
+      if (mins >= open && mins < close) {
+        return "Open now · until " + formatTime12h(hours.closes);
+      }
+      return "Closed · opens " + formatTime12h(hours.opens);
+    } catch (e) {
+      return "";
+    }
   }
 
   function itemHtml(item) {
     var tags = item.tags || [];
-    var tagText = tags.length ? ' <span class="menu-item-tags">' + esc(tags.join(" · ")) + "</span>" : "";
+    var tagRow = tags.length
+      ? '<div class="menu-item-tag-row">' + tags.map(function (t) {
+          return '<span class="menu-item-tags">' + esc(t) + "</span>";
+        }).join("") + "</div>"
+      : "";
     var html = '<div class="menu-item"><div class="menu-item-head">' +
-      '<span class="menu-item-name">' + esc(item.name) + tagText + "</span>" +
+      '<span class="menu-item-name">' + esc(item.name) + "</span>" +
       '<span class="menu-item-dots"></span>' +
       '<span class="menu-item-price">' + esc(price(item.price)) + "</span></div>";
     if (item.description) html += '<p class="menu-item-desc">' + esc(item.description) + "</p>";
@@ -1188,34 +1048,96 @@ body { background: var(--cream); }
         (v.label ? ' <span class="menu-item-tags">' + esc(v.label) + "</span>" : "") +
         '</span><span class="menu-item-dots"></span><span>' + esc(price(v.price)) + "</span></div>";
     });
-    return html + "</div>";
+    return html + tagRow + "</div>";
   }
 
-  function renderMenu(data, filter) {
+  function updateMenuNavFade() {
+    if (!menuNavEl) return;
+    var atEnd = menuNavEl.scrollWidth <= menuNavEl.clientWidth + 2 ||
+      menuNavEl.scrollLeft + menuNavEl.clientWidth >= menuNavEl.scrollWidth - 2;
+    menuNavEl.classList.toggle("at-end", atEnd);
+  }
+
+  function cacheMenuNav() {
+    menuNavEl = document.querySelector(".menu-nav");
+    menuNavLinks = Array.prototype.slice.call(document.querySelectorAll(".menu-nav a"));
+    menuSections = Array.prototype.slice.call(document.querySelectorAll(".menu-section[id]"));
+    lastMenuNavCurrent = "";
+    if (menuNavEl) {
+      menuNavEl.addEventListener("scroll", updateMenuNavFade, { passive: true });
+      updateMenuNavFade();
+    }
+  }
+
+  function menuNavSpy() {
+    if (!menuNavLinks.length || !menuSections.length) return;
+    var current = menuSections[0].id;
+    for (var i = 0; i < menuSections.length; i++) {
+      if (menuSections[i].getBoundingClientRect().top < 220) current = menuSections[i].id;
+    }
+    var activeLink = null;
+    for (var j = 0; j < menuNavLinks.length; j++) {
+      var isActive = menuNavLinks[j].getAttribute("href") === "#" + current;
+      menuNavLinks[j].classList.toggle("active", isActive);
+      if (isActive) activeLink = menuNavLinks[j];
+    }
+    if (lastMenuNavCurrent && lastMenuNavCurrent !== current && activeLink && menuNavEl &&
+        window.innerWidth <= 760 && menuNavEl.scrollWidth > menuNavEl.clientWidth) {
+      var linkRect = activeLink.getBoundingClientRect();
+      var navRect = menuNavEl.getBoundingClientRect();
+      var targetLeft = menuNavEl.scrollLeft +
+        (linkRect.left + linkRect.width / 2) - (navRect.left + navRect.width / 2);
+      var maxLeft = menuNavEl.scrollWidth - menuNavEl.clientWidth;
+      menuNavEl.scrollLeft = Math.max(0, Math.min(maxLeft, targetLeft));
+    }
+    lastMenuNavCurrent = current;
+  }
+
+  function renderMenu(data, filter, filterLabel) {
     var list = document.getElementById("menu-list");
     var test = FILTERS[filter] || FILTERS.all;
     var html = "";
+    var navItems = [];
+    var itemCount = 0;
+
     (data.menu.sections || []).forEach(function (section) {
       var items = (section.items || []).filter(function (item) {
         return test(item.tags || [], section.title || "");
       });
       if (!items.length) return;
-      var sid = "menu-" + section.title.toLowerCase().replace(/[^a-z]+/g, "-");
-      html += '<div class="menu-section" id="' + sid + '"><h3>' + esc(section.title) + "</h3>" +
+      itemCount += items.length;
+      var sid = "menu-" + esc(section.id || section.title.toLowerCase().replace(/[^a-z]+/g, "-"));
+      var note = section.note ? '<p class="menu-section-note">' + esc(section.note) + "</p>" : "";
+      navItems.push({ sid: sid, label: section.title.replace("All day breakfast", "Breakfast") });
+      html += '<div class="menu-section" id="' + sid + '"><h3>' + esc(section.title) + "</h3>" + note +
         '<div class="menu-items">' + items.map(itemHtml).join("") + "</div></div>";
     });
-    if (filter === "all" && data.menu.addons) {
+
+    if (filter === "all" && data.menu.addons && data.menu.addons.items && data.menu.addons.items.length) {
       var addons = data.menu.addons.items.map(function (a) {
         return esc(a.name) + " " + esc(price(a.price));
       }).join(" &nbsp;·&nbsp; ");
-      html += '<div class="menu-section"><h3>' + esc(data.menu.addons.title) + "</h3>" +
-        '<p class="addons-line">' + addons + "</p></div>";
+      var addonNote = data.menu.addons.note ? '<p class="menu-section-note">' + esc(data.menu.addons.note) + "</p>" : "";
+      navItems.push({ sid: "menu-addons", label: data.menu.addons.title || "Add-ons" });
+      html += '<div class="menu-section" id="menu-addons"><h3>' + esc(data.menu.addons.title) + "</h3>" + addonNote +
+        '<div class="addons-card"><p class="addons-line">' + addons + "</p></div></div>";
     }
-    var nav = '<nav class="menu-nav" aria-label="Menu sections">' + (data.menu.sections || []).map(function (sec) {
-      var sid = "menu-" + sec.title.toLowerCase().replace(/[^a-z]+/g, "-");
-      return '<a href="#' + sid + '">' + esc(sec.title.replace("All day breakfast", "Breakfast")) + "</a>";
-    }).join("") + "</nav>";
-    list.innerHTML = (html ? nav + html : "") || '<p class="loading">Nothing in this filter today. Ask us, we can usually adapt a dish.</p>';
+
+    var nav = navItems.length > 1
+      ? '<nav class="menu-nav" aria-label="Menu sections">' + navItems.map(function (s) {
+          return '<a href="#' + s.sid + '">' + esc(s.label) + "</a>";
+        }).join("") + "</nav>"
+      : "";
+
+    list.innerHTML = html ? nav + html : '<p class="loading">Nothing in this filter today. Ask us, we can usually adapt a dish.</p>';
+    cacheMenuNav();
+    menuNavSpy();
+
+    var status = document.getElementById("menu-status");
+    if (status) {
+      var label = filterLabel || filter;
+      status.textContent = itemCount + (itemCount === 1 ? " item" : " items") + " shown for " + label + ".";
+    }
   }
 
   function paragraphs(el, texts) {
@@ -1223,43 +1145,222 @@ body { background: var(--cream); }
     el.innerHTML = (texts || []).map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("");
   }
 
+  function wireBusinessAndHours(data) {
+    var tel = "";
+    if (data.business && data.business.phone) {
+      var rawPhone = String(data.business.phone);
+      tel = "+64 " + rawPhone.replace(/^0/, "").replace(/\s+/g, " ");
+      var telHref = "tel:" + tel.replace(/\s+/g, "");
+      document.querySelectorAll("[data-phone]").forEach(function (el) { el.textContent = rawPhone; });
+      document.querySelectorAll("[data-phone-link]").forEach(function (el) {
+        if (el.tagName === "A") el.href = telHref;
+      });
+    }
+
+    if (data.business && data.business.email) {
+      var email = String(data.business.email);
+      document.querySelectorAll("[data-email]").forEach(function (el) { el.textContent = email; });
+      document.querySelectorAll("[data-email-link]").forEach(function (el) {
+        if (el.tagName === "A") el.href = "mailto:" + email;
+      });
+    }
+
+    if (data.business && data.business.social) {
+      document.querySelectorAll("[data-social]").forEach(function (el) {
+        var key = el.getAttribute("data-social");
+        if (el.tagName === "A" && data.business.social[key]) {
+          el.href = data.business.social[key];
+        }
+      });
+    }
+
+    if (data.hours) {
+      var range = String(data.hours.display || "").replace(/\s*daily\s*/i, "").trim();
+      var place = document.getElementById("hero-place");
+      if (place) {
+        var live = openStatusText(data.hours);
+        place.innerHTML = "Whitianga &nbsp;·&nbsp; " +
+          (live ? '<span class="hero-status">' + esc(live) + "</span>" : "Open daily " + esc(range));
+      }
+      var hb = document.getElementById("hours-big");
+      if (hb) hb.innerHTML = esc(data.hours.days || "Monday – Sunday") + "<br>" + esc(range);
+      var hn = document.getElementById("hours-note");
+      if (hn) {
+        hn.innerHTML = esc(data.hours.kitchen || "") + ".<br>" + esc(data.hours.holidayNote || "");
+      }
+    }
+
+    var ld = document.getElementById("ld-business");
+    if (ld && data.business && data.hours) {
+      try {
+        var j = JSON.parse(ld.textContent);
+        if (tel) j.telephone = tel;
+        if (data.business.email) j.email = data.business.email;
+        if (j.openingHoursSpecification && j.openingHoursSpecification[0]) {
+          j.openingHoursSpecification[0].opens = data.hours.opens;
+          j.openingHoursSpecification[0].closes = data.hours.closes;
+        }
+        if (data.business.rating) {
+          j.aggregateRating = {
+            "@type": "AggregateRating",
+            "ratingValue": String(data.business.rating.value),
+            "reviewCount": String(data.business.rating.count)
+          };
+        }
+        ld.textContent = JSON.stringify(j);
+      } catch (e) { /* keep static fallback */ }
+    }
+  }
+
+  function findItem(data, name) {
+    var sections = (data.menu && data.menu.sections) || [];
+    for (var i = 0; i < sections.length; i++) {
+      var items = sections[i].items || [];
+      for (var j = 0; j < items.length; j++) {
+        if (items[j].name === name) return items[j];
+      }
+    }
+    var addons = (data.menu && data.menu.addons && data.menu.addons.items) || [];
+    for (var k = 0; k < addons.length; k++) {
+      if (addons[k].name === name) return addons[k];
+    }
+    return null;
+  }
+
+  function itemPriceText(item) {
+    if (!item) return "";
+    if (item.price !== null && item.price !== undefined) return price(item.price);
+    var prices = (item.variants || []).map(function (v) { return v.price; })
+      .filter(function (p) { return p !== null && p !== undefined; });
+    if (!prices.length) return "";
+    var min = Math.min.apply(null, prices);
+    var varies = prices.some(function (p) { return p !== min; });
+    return (varies ? "from " : "") + price(min);
+  }
+
   function render(data) {
-    openStatus(data.hours);
-    var w = document.getElementById("welcome-text"); if (data.welcome && w) w.textContent = data.welcome;
-    if (data.menu && data.menu.intro) document.getElementById("menu-intro").textContent = data.menu.intro;
+    wireBusinessAndHours(data);
+
+    var favGrid = document.getElementById("fav-grid");
+    if (favGrid && data.favourites && data.favourites.length) {
+      favGrid.innerHTML = data.favourites.map(function (fav) {
+        var p = itemPriceText(findItem(data, fav.name));
+        return '<a class="fav-card" href="' + esc(fav.href || "#menu") + '">' +
+          '<img src="' + esc(fav.image) + '" alt="' + esc(fav.alt || fav.name) + '"' +
+          (fav.width ? ' width="' + esc(fav.width) + '"' : "") +
+          (fav.height ? ' height="' + esc(fav.height) + '"' : "") +
+          ' loading="lazy" decoding="async">' +
+          '<span class="fav-card-meta"><span class="fav-name">' + esc(fav.name) + '</span>' +
+          '<span class="fav-price">' + esc(p) + "</span></span></a>";
+      }).join("");
+    }
+
+    if (data.gallery && data.gallery[0] && data.gallery[0].url) {
+      var heroCardSrc = document.getElementById("hero-card-source");
+      var heroCardImg = document.querySelector("#hero-card img");
+      if (heroCardSrc) heroCardSrc.setAttribute("srcset", data.gallery[0].url);
+      if (heroCardImg && data.gallery[0].alt) heroCardImg.alt = data.gallery[0].alt;
+    }
+
+    if (data.menu && data.menu.intro) {
+      var intro = document.getElementById("menu-intro");
+      if (intro) intro.textContent = data.menu.intro;
+    }
+
+    if (data.menu && data.menu.dietaryKey && data.menu.dietaryKey.length) {
+      var keyEl = document.getElementById("menu-key");
+      if (keyEl) {
+        keyEl.textContent = data.menu.dietaryKey.map(function (k) {
+          return k.tag + " " + k.label;
+        }).join(" · ") + ". Please tell staff about allergies or intolerances.";
+      }
+    }
+
+    if (data.about && data.about.image) {
+      var aboutPhoto = document.getElementById("about-photo");
+      var aboutCap = document.getElementById("about-caption");
+      if (aboutPhoto && data.about.image.url) {
+        aboutPhoto.src = data.about.image.url;
+        if (data.about.image.alt) aboutPhoto.alt = data.about.image.alt;
+      }
+      if (aboutCap) aboutCap.textContent = data.about.image.caption || "";
+    }
+
     paragraphs(document.getElementById("about-text"), data.about && data.about.paragraphs);
     paragraphs(document.getElementById("coffee-text"), data.coffee && data.coffee.paragraphs);
+
+    var coffeeNotes = document.getElementById("coffee-notes");
+    if (coffeeNotes && data.coffee && data.coffee.notes && data.coffee.notes.length) {
+      coffeeNotes.innerHTML = '<p class="coffee-notes">' + data.coffee.notes.map(esc).join(" &nbsp;·&nbsp; ") + "</p>";
+    }
+
+    var coffeeFeat = document.getElementById("coffee-feature");
+    if (coffeeFeat && data.coffee && data.coffee.image && data.coffee.image.url) {
+      coffeeFeat.innerHTML = '<figure class="coffee-feature"><img src="' + esc(data.coffee.image.url) +
+        '" alt="' + esc(data.coffee.image.alt || "") + '" loading="lazy" decoding="async">' +
+        (data.coffee.image.caption ? "<figcaption>" + esc(data.coffee.image.caption) + "</figcaption>" : "") +
+        "</figure>";
+    }
+
     if (data.functions) {
       var f = document.getElementById("functions-text");
-      f.innerHTML = "<p>" + esc(data.functions.intro || "") + "</p>" +
-        (data.functions.items || []).map(function (i) {
-          return "<p><strong>" + esc(i.title) + ".</strong> " + esc(i.text) + "</p>";
-        }).join("");
+      if (f) {
+        f.innerHTML = "<p>" + esc(data.functions.intro || "") + "</p>" +
+          (data.functions.items || []).map(function (i) {
+            return "<p><strong>" + esc(i.title) + ".</strong> " + esc(i.text) + "</p>";
+          }).join("");
+      }
     }
+
     var gallery = document.getElementById("gallery");
-    gallery.innerHTML = (data.gallery || []).slice(0, 6).map(function (g) {
-      return '<img src="' + esc(g.url) + '" alt="' + esc(g.alt) + '" loading="lazy">';
-    }).join("");
-    document.getElementById("reviews-list").innerHTML = (data.reviews || []).map(function (r) {
-      return '<div class="review"><p class="review-stars" aria-label="' + esc(r.rating) + ' out of 5 stars">★★★★★</p>' +
-        '<p class="review-text">“' + esc(r.text) + '”</p>' +
-        '<p class="review-name">' + esc(r.name) + " · " + esc(r.source) + (r.date ? " · " + esc(r.date) : "") + "</p></div>";
-    }).join("");
-    document.getElementById("faq-list").innerHTML = (data.faqs || []).map(function (f) {
-      return '<div class="faq-item"><h3>' + esc(f.question) + "</h3><p>" + esc(f.answer) + "</p></div>";
-    }).join("");
-    renderMenu(data, "all");
+    if (gallery) {
+      gallery.innerHTML = (data.gallery || []).slice(0, 4).map(function (g) {
+        return '<img src="' + esc(g.url) + '" alt="' + esc(g.alt || "") + '" loading="lazy" decoding="async">';
+      }).join("");
+    }
+
+    var revIntro = document.getElementById("reviews-intro");
+    if (revIntro && data.business && data.business.rating) {
+      var parts = [data.business.rating.value + " on " + (data.business.rating.source || "Google") + ", " + data.business.rating.count + " reviews."];
+      if (data.business.facebookRating) {
+        parts.push(
+          data.business.facebookRating.value + " on Facebook" +
+          (data.business.facebookRating.count ? ", " + data.business.facebookRating.count + " reviews." : ".")
+        );
+      }
+      revIntro.textContent = parts.join(" ");
+    }
+
+    var revList = document.getElementById("reviews-list");
+    if (revList) {
+      revList.innerHTML = (data.reviews || []).map(function (r) {
+        var rating = Math.max(0, Math.min(5, Math.round(Number(r.rating) || 5)));
+        var stars = "★".repeat(rating) + "☆".repeat(5 - rating);
+        return '<div class="review"><p class="review-stars" role="img" aria-label="Rated ' + rating + ' out of 5 stars"><span aria-hidden="true">' + stars + '</span></p>' +
+          '<p class="review-text">“' + esc(r.text) + '”</p>' +
+          '<p class="review-name">' + esc(r.name) + " · " + esc(r.source) + (r.date ? " · " + esc(r.date) : "") + "</p></div>";
+      }).join("");
+    }
+
+    var faqList = document.getElementById("faq-list");
+    if (faqList) {
+      faqList.innerHTML = (data.faqs || []).map(function (f) {
+        return '<div class="faq-item"><h3>' + esc(f.question) + "</h3><p>" + esc(f.answer) + "</p></div>";
+      }).join("");
+    }
+
+    renderMenu(data, "all", "All");
 
     document.querySelectorAll(".filters button").forEach(function (btn) {
       btn.addEventListener("click", function () {
         document.querySelectorAll(".filters button").forEach(function (b) {
           b.setAttribute("aria-pressed", b === btn ? "true" : "false");
         });
-        renderMenu(data, btn.getAttribute("data-filter"));
+        renderMenu(data, btn.getAttribute("data-filter"), btn.textContent.trim());
       });
     });
 
-    /* FAQ structured data, built from the same content. */
+    /* FAQ structured data — reuse single tag to avoid duplicates */
     var faqLd = {
       "@context": "https://schema.org",
       "@type": "FAQPage",
@@ -1268,100 +1369,146 @@ body { background: var(--cream); }
                  "acceptedAnswer": { "@type": "Answer", "text": f.answer } };
       })
     };
-    var script = document.createElement("script");
-    script.type = "application/ld+json";
+    var script = document.getElementById("ld-faq");
+    if (!script) {
+      script = document.createElement("script");
+      script.id = "ld-faq";
+      script.type = "application/ld+json";
+      document.head.appendChild(script);
+    }
     script.textContent = JSON.stringify(faqLd);
-    document.head.appendChild(script);
   }
 
+  /* Mobile burger menu: toggle, close on link click, click-outside, Escape */
   var burger = document.querySelector(".burger");
-  if (burger) burger.addEventListener("click", function () {
-    var nav = document.querySelector(".main-nav");
-    var open = nav.classList.toggle("open");
+  var mainNav = document.getElementById("main-nav");
+  function setNav(open) {
+    if (!mainNav || !burger) return;
+    mainNav.classList.toggle("open", open);
+    burger.textContent = open ? "×" : "☰";
     burger.setAttribute("aria-expanded", open ? "true" : "false");
+    burger.setAttribute("aria-label", open ? "Close menu" : "Menu");
+  }
+  if (burger) burger.addEventListener("click", function () { setNav(!mainNav.classList.contains("open")); });
+  if (mainNav) mainNav.addEventListener("click", function (e) { if (e.target.closest("a")) setNav(false); });
+  document.addEventListener("click", function (e) {
+    if (mainNav && mainNav.classList.contains("open") && !e.target.closest(".site-header")) {
+      setNav(false);
+    }
   });
-  /* Reveal on scroll + nav scrollspy + header shrink */
-  function initMotion() {
-    var targets = document.querySelectorAll(".section, .menu-section, .review, .faq-item, .gallery img, .wide-photo, .info-strip");
-    targets.forEach(function (el, i) {
-      el.classList.add("reveal");
-      el.style.transitionDelay = (i % 3) * 70 + "ms";
-    });
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
-      });
-    }, { threshold: 0.12 });
-    targets.forEach(function (el) { io.observe(el); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && mainNav && mainNav.classList.contains("open")) {
+      setNav(false);
+      if (burger) burger.focus();
+    }
+  });
 
-    var links = {};
-    document.querySelectorAll(".main-nav a").forEach(function (a) {
-      links[a.getAttribute("href").slice(1)] = a;
-    });
+  /* Main nav scrollspy across all sections */
+  var navLinksMap = {};
+  document.querySelectorAll(".main-nav a").forEach(function (a) {
+    navLinksMap[a.getAttribute("href").slice(1)] = a;
+  });
+  var navSectionMap = { coffee: "about" };
+  function clearMainNavActive() {
+    Object.keys(navLinksMap).forEach(function (k) { navLinksMap[k].classList.remove("active"); });
+  }
+  if ("IntersectionObserver" in window) {
     var spy = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
-        if (e.isIntersecting && links[e.target.id]) {
-          Object.values(links).forEach(function (a) { a.classList.remove("active"); });
-          links[e.target.id].classList.add("active");
-        }
+        if (!e.isIntersecting) return;
+        var target = navSectionMap[e.target.id] || e.target.id;
+        clearMainNavActive();
+        if (navLinksMap[target]) navLinksMap[target].classList.add("active");
       });
     }, { rootMargin: "-40% 0px -55% 0px" });
-    ["menu", "about", "functions", "hours", "contact"].forEach(function (id) {
+    ["top", "menu", "about", "coffee", "functions", "reviews", "faq", "hours", "contact"].forEach(function (id) {
       var el = document.getElementById(id);
       if (el) spy.observe(el);
     });
-
-    var header = document.querySelector(".site-header");
-    addEventListener("scroll", function () {
-      header.classList.toggle("scrolled", scrollY > 40);
-    }, { passive: true });
   }
-  document.addEventListener("DOMContentLoaded", function () { setTimeout(initMotion, 60); });
 
-  if (window.MENU_DATA) { render(window.MENU_DATA); return; }
+  /* Single rAF-throttled scroll handler: flush header, safe hero parallax, menu spy */
+  var demoLine = document.querySelector(".demo-line");
+  var header = document.querySelector(".site-header");
+  var heroPhoto = document.querySelector(".hero-photo");
+  var heroOverlay = document.querySelector(".hero-overlay");
+  var heroCard = document.querySelector(".hero-card");
+  var ticking = false;
+
+  function resetHeroMotion() {
+    if (heroPhoto) heroPhoto.style.transform = "";
+    if (heroOverlay) {
+      heroOverlay.style.transform = "";
+      heroOverlay.style.opacity = "";
+    }
+    if (heroCard) heroCard.style.opacity = "";
+  }
+
+  function onScrollFrame() {
+    var y = window.scrollY || window.pageYOffset || 0;
+    var demoH = demoLine ? demoLine.offsetHeight : 28;
+    var demoOffset = Math.max(0, demoH - y);
+    if (header) {
+      header.style.transform = "translateY(" + demoOffset + "px)";
+      header.classList.toggle("scrolled", y > demoH);
+    }
+
+    if (y < 200) clearMainNavActive();
+
+    var h = (heroPhoto && heroPhoto.offsetHeight) || window.innerHeight || 1;
+    if (!reduceMotion) {
+      /* scale(1.08) about 62% gives 4.96% top buffer; 0.04*1.08 = 4.32% max shift -> zero blank band */
+      if (y < h) {
+        var clampedY = Math.max(0, Math.min(y, h));
+        if (heroPhoto) heroPhoto.style.transform = "scale(1.08) translateY(" + (clampedY * 0.04) + "px)";
+        if (heroOverlay) {
+          heroOverlay.style.transform = "translateY(" + (clampedY * -0.1) + "px)";
+          heroOverlay.style.opacity = Math.max(0, 1 - clampedY / (h * 0.8));
+        }
+        if (heroCard) heroCard.style.opacity = Math.max(0, 1 - clampedY / (h * 0.5));
+      } else {
+        if (heroPhoto) heroPhoto.style.transform = "scale(1.08) translateY(" + (h * 0.04) + "px)";
+        if (heroOverlay) {
+          heroOverlay.style.transform = "translateY(" + (h * -0.1) + "px)";
+          heroOverlay.style.opacity = "0";
+        }
+        if (heroCard) heroCard.style.opacity = "0";
+      }
+    }
+
+    menuNavSpy();
+    ticking = false;
+  }
+
+  if (motionQuery) {
+    var onMotionChange = function (e) {
+      reduceMotion = e.matches;
+      if (reduceMotion) resetHeroMotion();
+      else onScrollFrame();
+    };
+    if (motionQuery.addEventListener) motionQuery.addEventListener("change", onMotionChange);
+    else if (motionQuery.addListener) motionQuery.addListener(onMotionChange);
+  }
+
+  window.addEventListener("scroll", function () {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(onScrollFrame);
+  }, { passive: true });
+  window.addEventListener("resize", updateMenuNavFade, { passive: true });
+  onScrollFrame();
+
+  /* Fetch single source menu.json */
   fetch("menu.json")
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(render)
     .catch(function () {
-      document.getElementById("menu-list").innerHTML =
-        '<p class="loading">Menu unavailable here. Please call <a href="tel:+6478665637">07 866 5637</a>.</p>';
+      var list = document.getElementById("menu-list");
+      if (list) {
+        list.innerHTML = '<p class="loading">Menu unavailable here. Please call <a href="tel:+6478665637">07 866 5637</a>.</p>';
+      }
     });
 })();
-
-  /* Hero parallax */
-  var heroPhoto = document.querySelector(".hero-photo");
-  var heroOverlay = document.querySelector(".hero-overlay");
-  var ticking = false;
-  window.addEventListener("scroll", function () {
-    if (ticking) return; ticking = true;
-    requestAnimationFrame(function () {
-      var y = window.scrollY;
-      if (y < window.innerHeight) {
-        if (heroPhoto) heroPhoto.style.transform = "scale(1.14) translateY(" + (y * 0.28) + "px)";
-        if (heroOverlay) { heroOverlay.style.transform = "translateY(" + (y * -0.12) + "px)"; heroOverlay.style.opacity = Math.max(0, 1 - y / (window.innerHeight * 0.75)); }
-        var heroCard = document.querySelector(".hero-card");
-        if (heroCard) heroCard.style.opacity = Math.max(0, 1 - y / (window.innerHeight * 0.45));
-      }
-      ticking = false;
-    });
-  }, { passive: true });
-
-  /* Menu nav active state */
-  function menuNavSpy() {
-    var links = document.querySelectorAll(".menu-nav a");
-    var secs = document.querySelectorAll(".menu-section[id]");
-    if (!links.length || !secs.length) return;
-    var current = secs[0].id;
-    secs.forEach(function (sec) {
-      if (sec.getBoundingClientRect().top < 220) current = sec.id;
-    });
-    links.forEach(function (a) {
-      a.classList.toggle("active", a.getAttribute("href") === "#" + current);
-    });
-  }
-  window.addEventListener("scroll", menuNavSpy, { passive: true });
-  setTimeout(menuNavSpy, 300);
-
 </script>
 </body>
 </html>

@@ -34,10 +34,6 @@
     "social": {
       "facebook": "https://www.facebook.com/harbourhousecafewhitianga/",
       "instagram": "https://www.instagram.com/harbourhousecafe/"
-    },
-    "images": {
-      "logo": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1583364595507-7R4IJA9H44G8DY0QYFWW/Harbour+House+Logo.png?format=750w",
-      "hero": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009908762-WLYJ3F8BDTYRSO84DTPG/Harbour+House+Cafe+Pine+Trees.jpeg?format=1500w"
     }
   },
   "hours": {
@@ -48,11 +44,6 @@
     "kitchen": "Kitchen and menu until 2:30pm",
     "holidayNote": "Public holidays may differ — check our Facebook or Instagram."
   },
-  "heroImage": {
-    "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009908762-WLYJ3F8BDTYRSO84DTPG/Harbour+House+Cafe+Pine+Trees.jpeg?format=1500w",
-    "alt": "Picnic tables on the sunlit deck at Harbour House Cafe, with palm trees and the Whitianga hills behind"
-  },
-  "welcome": "The Harbour House Cafe is a relaxed, family-friendly cafe on The Esplanade in Whitianga, overlooking the estuary. We serve breakfast and lunch every day from 7am until 2:30pm, with L'Affare coffee and a cabinet of fresh house-made food. Order at the counter, then find a seat inside or on the deck.",
   "about": {
     "paragraphs": [
       "The building is part of Whitianga's history. It was moved here from Opito Bay in 1947 and began life as a wartime radar station. Today it is a renovated villa cafe at the heart of town, beside Whitianga Wharf.",
@@ -77,27 +68,53 @@
       "Tell staff about allergies or intolerances"
     ],
     "image": {
-      "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/34bf8a9e-1fde-418c-94bf-e7a72e44ede4/Cinnamon+Brioche+Harbour+House+Cafe+Whitianga.jpg?format=1000w",
+      "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/34bf8a9e-1fde-418c-94bf-e7a72e44ede4/Cinnamon+Brioche+Harbour+House+Cafe+Whitianga.jpg?format=750w",
       "alt": "A cinnamon brioche bun topped with cream beside a flat white in a green cup on a sunny deck table",
       "caption": "Cinnamon brioche and a flat white"
     }
   },
   "gallery": [
     {
-      "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009873036-003ON3LIL0S7B8365V1E/Harbour+House+Cafe+Cake.jpeg?format=1000w",
+      "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009873036-003ON3LIL0S7B8365V1E/Harbour+House+Cafe+Cake.jpeg?format=500w",
       "alt": "Sliced chocolate cake topped with caramel, chocolate and chopped nuts on a blue plate"
     },
     {
-      "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009868784-E7EGHVGYEFPQUR1XKR9T/Harbour+House+Cafe+Donuts.jpeg?format=1000w",
+      "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009868784-E7EGHVGYEFPQUR1XKR9T/Harbour+House+Cafe+Donuts.jpeg?format=500w",
       "alt": "Cream-filled donuts topped with strawberry and passionfruit on a dark tray"
     },
     {
-      "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009860271-ZJJZMN66CJ6R8LANXLGW/Harbour+House+Cafe+Bread.jpeg?format=1000w",
+      "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009860271-ZJJZMN66CJ6R8LANXLGW/Harbour+House+Cafe+Bread.jpeg?format=500w",
       "alt": "Fresh seeded and floured loaves of bread on a wooden board"
     },
     {
-      "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009885227-EOQ6I5GHEEHH6HR20EDO/Harbour+House+Cafe+Bowl.jpeg?format=1000w",
+      "url": "https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009885227-EOQ6I5GHEEHH6HR20EDO/Harbour+House+Cafe+Bowl.jpeg?format=500w",
       "alt": "A colourful bowl of salmon, edamame, radish, greens and grains"
+    }
+  ],
+  "favourites": [
+    {
+      "name": "The Big Breakfast",
+      "href": "#menu-breakfast",
+      "image": "https://cdn.checkle.com/venuePhotos/-NxTX_dqSbon3qU4qMiw/d355cc1a-e958-45d1-b46e-cf4acadd854c_1200x1200",
+      "alt": "The Big Breakfast plate at Harbour House Cafe",
+      "width": 1200,
+      "height": 1200
+    },
+    {
+      "name": "Eggs Benedict",
+      "href": "#menu-breakfast",
+      "image": "https://images.allaboutwhitianga.co.nz/thumbnail/640x640s/16/00/ad/harbour-house-cafe-whitianga-49-1599790727.webp",
+      "alt": "Eggs Benedict plate at Harbour House Cafe",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "name": "Creamy Mushrooms",
+      "href": "#menu-breakfast",
+      "image": "https://itin-dev.wanderlogstatic.com/freeImage/VdT5ACJHqV1b9yPEPWZQwMUHhBrsNZqF",
+      "alt": "Creamy mushrooms on toast at Harbour House Cafe",
+      "width": 800,
+      "height": 600
     }
   ],
   "functions": {
@@ -200,13 +217,6 @@
   ],
   "menu": {
     "intro": "Breakfast and lunch are made fresh to order until 2:30pm. Cabinet food is also available — please tell our staff about any allergies or intolerances.",
-    "specials": [
-      {
-        "name": "Seasonal specials",
-        "description": "Ask at the counter or check our Facebook and Instagram for today's seasonal specials.",
-        "price": null
-      }
-    ],
     "dietaryKey": [
       {
         "tag": "GF",
@@ -239,8 +249,7 @@
             "name": "The Big Breakfast",
             "description": "Eggs, bacon, kransky, mushroom, beans, potato, tomato and sourdough.",
             "price": 26.5,
-            "tags": [],
-            "favourite": true
+            "tags": []
           },
           {
             "name": "Eggs Benedict",
@@ -263,10 +272,7 @@
                 "label": "V"
               }
             ],
-            "tags": [
-              "V"
-            ],
-            "favourite": true
+            "tags": []
           },
           {
             "name": "Brioche French Toast",
@@ -328,8 +334,7 @@
             "tags": [
               "GFA",
               "V"
-            ],
-            "favourite": true
+            ]
           },
           {
             "name": "Homemade Beans on Toast",
@@ -394,8 +399,8 @@
             "price": 23,
             "tags": [
               "GF",
-              "VGA",
-              "V"
+              "V",
+              "VGA"
             ]
           }
         ]
@@ -463,7 +468,7 @@
             ]
           },
           {
-            "name": "Sauteed Potatoes",
+            "name": "Sautéed Potatoes",
             "description": "Aioli.",
             "price": 8,
             "tags": []

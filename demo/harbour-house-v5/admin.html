@@ -5,262 +5,221 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Edit menu | Harbour House Cafe demo</title>
 <meta name="robots" content="noindex, nofollow">
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* Harbour House Cafe. Warm, clean, friendly. Their identity, done properly. */
 :root {
   --ink: #22302c;
   --green: #23423c;
-  --green-soft: #e9efec;
   --cream: #faf7f1;
-  --terra: #c2703d;
-  --grey: #6f7a75;
+  --terra: #a65728;
+  --terra-dark: #8c471e;
+  --grey: #57625d;
   --line: #e7dfd2;
   --card: #ffffff;
-  --radius: 18px;
-  --shadow: 0 10px 30px rgba(35, 66, 60, .08);
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
 body {
-  margin: 0; background: var(--cream); color: var(--ink);
-  font-family: Inter, -apple-system, "Segoe UI", sans-serif;
-  font-size: 17px; line-height: 1.7; font-weight: 400;
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: Jost, -apple-system, "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
 }
-img { max-width: 100%; display: block; }
 a { color: var(--green); }
 :focus-visible { outline: 2px solid var(--terra); outline-offset: 3px; }
 .demo-line {
-  margin: 0; padding: 8px 16px; text-align: center;
-  background: var(--green); color: #e9efec; font-size: 13px; letter-spacing: .03em;
+  margin: 0;
+  padding: 8px 16px;
+  text-align: center;
+  background: var(--green);
+  color: #f3ede2;
+  font-size: 12.5px;
+  letter-spacing: .04em;
 }
-.site-header {
-  position: sticky; top: 0; z-index: 20;
-  display: flex; align-items: center; justify-content: space-between; gap: 24px;
-  padding: 10px 36px; background: rgba(250, 247, 241, .92);
-  backdrop-filter: blur(10px); border-bottom: 1px solid var(--line);
+.admin {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 24px 20px 120px;
 }
-.logo img { width: 76px; height: auto; border-radius: 50%; }
-.main-nav { display: flex; gap: 34px; }
-.main-nav a {
-  text-decoration: none; color: var(--ink); font-family: Jost, Inter, sans-serif;
-  font-size: 14px; letter-spacing: .2em; text-transform: uppercase; padding: 8px 0;
-  border-bottom: 2px solid transparent;
+.back-link {
+  display: inline-block;
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
 }
-.main-nav a:hover { border-bottom-color: var(--terra); }
-.header-phone {
-  text-decoration: none; background: var(--green); color: #fff;
-  padding: 10px 22px; border-radius: 999px; font-weight: 500; font-size: 15px; white-space: nowrap;
-}
-.header-phone:hover { background: var(--terra); }
-main { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
-.hero { position: relative; margin: 24px 0 0; border-radius: 24px; overflow: hidden; box-shadow: var(--shadow); }
-.hero-photo { width: 100%; height: min(78vh, 700px); object-fit: cover; }
-.hero::after {
-  content: ""; position: absolute; inset: 0;
-  background: linear-gradient(100deg, rgba(20, 38, 34, .68) 0%, rgba(20, 38, 34, .38) 46%, rgba(20, 38, 34, 0) 75%);
-}
-.hero-overlay {
-  position: absolute; z-index: 2; left: clamp(24px, 6vw, 72px);
-  top: 50%; transform: translateY(-50%); color: #fff; max-width: 560px;
-}
-.hero-eyebrow {
-  font-family: Jost, sans-serif; letter-spacing: .34em; text-transform: uppercase;
-  font-size: 13px; margin: 0 0 14px; color: #f0d9c4;
-}
+.back-link:hover { text-decoration: underline; }
 h1 {
-  font-family: Fraunces, Georgia, serif; font-weight: 500;
-  font-size: clamp(44px, 7vw, 76px); line-height: 1.04; margin: 0 0 18px;
+  margin: 8px 0 8px;
+  font-size: clamp(30px, 5vw, 42px);
+  font-weight: 500;
+  color: var(--green);
+  text-align: center;
 }
-.hero-tagline { font-size: clamp(17px, 2.4vw, 21px); line-height: 1.55; margin: 0 0 30px; color: #f5f1e8; }
-.hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin: 0; }
-.button {
-  display: inline-block; padding: 14px 32px; min-height: 52px; border-radius: 999px;
-  background: var(--terra); color: #fff; text-decoration: none; font-weight: 600;
-  font-size: 15px; letter-spacing: .06em; border: 1px solid var(--terra);
+.intro {
+  text-align: center;
+  color: var(--grey);
+  margin: 0 auto 28px;
+  max-width: 600px;
 }
-.button:hover { background: #a85d30; }
-.button-light { background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.75); color: #fff; }
-.button-light:hover { background: #fff; color: var(--green); }
-.info-strip {
-  display: flex; flex-wrap: wrap; gap: 10px 34px; justify-content: center; align-items: center;
-  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
-  box-shadow: var(--shadow); padding: 18px 26px; margin: -34px 28px 0; position: relative; z-index: 3;
-  font-size: 15.5px;
-}
-.info-strip a { font-weight: 600; text-decoration: none; }
-.open-status { color: var(--terra); font-style: normal; font-weight: 600; }
-.section { padding: 84px 0 8px; }
 h2 {
-  font-family: Fraunces, Georgia, serif; font-weight: 500; text-align: center;
-  font-size: clamp(32px, 4.6vw, 44px); margin: 0 0 12px; color: var(--green);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--terra);
+  margin: 36px 0 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--line);
 }
-h2::after {
-  content: ""; display: block; width: 52px; height: 3px; border-radius: 2px;
-  background: var(--terra); margin: 16px auto 0;
+.row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
 }
-.section-intro { text-align: center; color: var(--grey); margin: 14px auto 36px; }
-.section p { max-width: 760px; margin-left: auto; margin-right: auto; }
-#functions p, #hours p, #contact p { text-align: center; }
-.welcome { padding-top: 64px; }
-.welcome p {
-  max-width: 800px; margin: 0 auto; text-align: center;
-  font-family: Fraunces, Georgia, serif; font-size: clamp(21px, 3vw, 27px);
-  line-height: 1.55; color: var(--green);
+.row label { flex: 1; color: var(--ink); }
+.row input[type="number"] {
+  width: 110px;
+  padding: 10px 12px;
+  min-height: 44px;
+  font: inherit;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card);
+  color: var(--ink);
 }
-.wide-photo {
-  width: 100%; height: min(58vh, 540px); object-fit: cover;
-  border-radius: 24px; box-shadow: var(--shadow); margin: 30px 0 38px;
+.row input[type="text"],
+.row input[type="time"] {
+  flex: 1;
+  max-width: 340px;
+  padding: 10px 12px;
+  min-height: 44px;
+  font: inherit;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card);
+  color: var(--ink);
 }
-.filters { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin: 6px 0 40px; }
-.filters button {
-  cursor: pointer; padding: 10px 22px; min-height: 46px; border-radius: 999px;
-  border: 1px solid var(--line); background: var(--card); color: var(--grey);
-  font-family: Jost, sans-serif; font-size: 13.5px; letter-spacing: .16em; text-transform: uppercase;
+.loading { text-align: center; color: var(--grey); padding: 24px 0; }
+.save-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--card);
+  padding: 14px 20px;
+  text-align: center;
+  border-top: 1px solid var(--line);
 }
-.filters button:hover { border-color: var(--green); color: var(--green); }
-.filters button[aria-pressed="true"] { background: var(--green); border-color: var(--green); color: #fff; }
-.menu-section {
-  background: var(--card); border: 1px solid var(--line); border-radius: 24px;
-  box-shadow: var(--shadow); padding: clamp(26px, 4vw, 44px); margin: 0 auto 26px; max-width: 920px;
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 28px;
+  min-height: 46px;
+  border-radius: 999px;
+  background: var(--terra);
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: .04em;
+  border: 1px solid var(--terra);
+  cursor: pointer;
+  transition: background .18s ease, border-color .18s ease;
 }
-.menu-section h3 {
-  font-family: Jost, sans-serif; font-weight: 500; font-size: 15px; letter-spacing: .3em;
-  text-transform: uppercase; text-align: center; color: var(--terra); margin: 0 0 24px;
-}
-.menu-item { padding: 14px 0; border-bottom: 1px solid #f0e9db; }
-.menu-item:last-child { border-bottom: 0; }
-.menu-item-head { display: flex; align-items: baseline; gap: 12px; }
-.menu-item-name { font-weight: 600; }
-.menu-item-dots { flex: 1; border-bottom: 1px dotted #d8cdb6; transform: translateY(-4px); }
-.menu-item-price { font-family: Fraunces, serif; font-size: 19px; color: var(--green); white-space: nowrap; }
-.menu-item-desc { color: var(--grey); font-size: 15px; margin: 3px 0 0; max-width: none; }
-.menu-item-tags {
-  color: var(--green); background: var(--green-soft); border-radius: 999px;
-  font-size: 11.5px; font-weight: 600; letter-spacing: .06em; padding: 2px 9px; vertical-align: 2px;
-}
-.menu-variant { display: flex; align-items: baseline; gap: 12px; padding: 4px 0 4px 18px; }
-.addons-line { text-align: center; line-height: 2; }
-.menu-key { text-align: center; color: var(--grey); font-size: 14px; margin-top: 18px; }
-.loading { text-align: center; color: var(--grey); }
-.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 38px; }
-.gallery img { width: 100%; height: 250px; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow); }
-#functions-text p strong { color: var(--green); }
-#reviews-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; margin-top: 36px; }
-.review {
-  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
-  box-shadow: var(--shadow); padding: 28px; text-align: left;
-}
-.review-stars { color: var(--terra); letter-spacing: .28em; margin: 0 0 12px; }
-.review-text { font-family: Fraunces, serif; font-size: 19px; line-height: 1.5; margin: 0 0 14px; max-width: none; }
-.review-name { color: var(--grey); font-size: 13px; letter-spacing: .12em; text-transform: uppercase; margin: 0; }
-.faq-item {
-  max-width: 800px; margin: 0 auto 14px; background: var(--card);
-  border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 28px;
-}
-.faq-item h3 { font-weight: 600; font-size: 17px; margin: 0 0 5px; color: var(--green); }
-.faq-item p { margin: 0; color: #3d4a45; max-width: none; }
-.hours-big { font-family: Fraunces, serif; font-size: clamp(28px, 4vw, 38px); color: var(--green); line-height: 1.45; }
-.contact-lines { font-size: 19px; }
-.social-links { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 24px; }
-.social-links a {
-  text-decoration: none; border: 1px solid var(--green); color: var(--green);
-  padding: 10px 24px; border-radius: 999px; font-family: Jost, sans-serif;
-  font-size: 13.5px; letter-spacing: .16em; text-transform: uppercase;
-}
-.social-links a:hover { background: var(--green); color: #fff; }
-.map { width: 100%; height: 400px; border: 0; border-radius: 24px; margin: 36px 0 84px; box-shadow: var(--shadow); }
-.site-footer { background: var(--green); color: #dfe8e3; text-align: center; padding: 54px 24px 60px; }
-.site-footer img { width: 92px; height: auto; margin: 0 auto 16px; border-radius: 50%; background: #fff; }
-.site-footer a { color: #fff; }
-.footer-small { font-size: 13px; color: #a9bcb3; }
-@media (max-width: 760px) {
-  body { font-size: 16px; }
-  .site-header { flex-wrap: wrap; justify-content: center; padding: 10px 14px; gap: 6px 16px; }
-  .logo img { width: 58px; }
-  .main-nav { order: 3; width: 100%; justify-content: center; gap: 17px; }
-  .main-nav a { font-size: 12px; letter-spacing: .12em; padding: 8px 0; }
-  .header-phone { padding: 8px 18px; font-size: 14px; }
-  main { padding: 0 16px; }
-  .hero { margin-top: 14px; border-radius: 18px; }
-  .hero-photo { height: 72vh; }
-  .hero::after { background: linear-gradient(180deg, rgba(20,38,34,.15) 0%, rgba(20,38,34,.72) 78%); }
-  .hero-overlay { left: 22px; right: 22px; top: auto; bottom: 28px; transform: none; }
-  .info-strip { margin: 16px 0 0; gap: 6px 18px; font-size: 14.5px; padding: 16px; }
-  .section { padding: 60px 0 4px; }
-  .gallery { grid-template-columns: repeat(2, 1fr); }
-  .gallery img { height: 165px; }
-  .menu-section { padding: 24px 20px; }
-}
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-
-</style>
-<style>
-  .admin { max-width: 820px; margin: 0 auto; padding: 0 24px 80px; }
-  .admin h1 { margin-top: 36px; }
-  .admin .intro { text-align: center; color: var(--grey); }
-  .admin h2 { text-align: left; font-size: 18px; margin: 44px 0 14px; }
-  .row { display: flex; gap: 12px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--line); }
-  .row label { flex: 1; }
-  .row input[type="number"] { width: 110px; padding: 10px; font: inherit; border: 1px solid var(--line); }
-  .row input[type="text"] { flex: 1; padding: 10px; font: inherit; border: 1px solid var(--line); }
-  .save-bar { position: sticky; bottom: 0; background: #fff; padding: 18px 0; text-align: center; border-top: 1px solid var(--line); }
-  .note { color: var(--grey); font-size: 14px; text-align: center; }
+.button:hover { background: var(--terra-dark); border-color: var(--terra-dark); }
+.note { color: var(--grey); font-size: 13px; margin: 8px auto 0; max-width: 560px; }
 </style>
 </head>
 <body>
 <p class="demo-line">Demo editor. Changes download an updated menu.json, nothing is published automatically.</p>
 <main class="admin">
+  <a class="back-link" href="index.html">← Back to site</a>
   <h1>Edit the menu</h1>
-  <p class="intro">Change a price or the hours, then download the updated file and replace menu.json on the site. That is all.</p>
+  <p class="intro">Change prices, add-ons, hours or phone, then download the updated file and replace <code>menu.json</code> on the site.</p>
   <div id="editor"><p class="loading">Loading menu…</p></div>
-  <div class="save-bar">
-    <button class="button" id="download" type="button">Download updated menu.json</button>
-    <p class="note">Production version: this editor can be connected so saving publishes directly, or linked to a Google Sheet.</p>
-  </div>
 </main>
+<div class="save-bar">
+  <button class="button" id="download" type="button">Download updated menu.json</button>
+  <p class="note">Production version: this editor can be connected so saving publishes directly, or linked to a Google Sheet.</p>
+</div>
 <script>
 (function () {
   "use strict";
   var data = null;
-  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
-    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
 
-  fetch("menu.json").then(function (r) { return r.json(); }).then(function (d) {
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+    });
+  }
+
+  fetch("menu.json").then(function (r) {
+    if (!r.ok) throw new Error(r.status);
+    return r.json();
+  }).then(function (d) {
     data = d;
-    var html = "<h2>Hours</h2>" +
+    var html = "<h2>Hours &amp; Phone</h2>" +
       '<div class="row"><label for="h-display">Hours shown</label>' +
       '<input type="text" id="h-display" value="' + esc(data.hours.display) + '"></div>' +
+      '<div class="row"><label for="h-opens">Opens (24h, for open-now status)</label>' +
+      '<input type="time" id="h-opens" value="' + esc(data.hours.opens) + '"></div>' +
+      '<div class="row"><label for="h-closes">Closes (24h, for open-now status)</label>' +
+      '<input type="time" id="h-closes" value="' + esc(data.hours.closes) + '"></div>' +
       '<div class="row"><label for="h-kitchen">Kitchen note</label>' +
       '<input type="text" id="h-kitchen" value="' + esc(data.hours.kitchen) + '"></div>' +
-      "<h2>Phone</h2>" +
       '<div class="row"><label for="b-phone">Phone</label>' +
       '<input type="text" id="b-phone" value="' + esc(data.business.phone) + '"></div>';
 
-    data.menu.sections.forEach(function (section, si) {
-      html += "<h2>" + esc(section.title) + "</h2>";
-      section.items.forEach(function (item, ii) {
+    (data.menu.sections || []).forEach(function (section, si) {
+      var sectionHtml = "";
+      (section.items || []).forEach(function (item, ii) {
         if (item.variants && item.variants.length) {
           item.variants.forEach(function (v, vi) {
-            html += '<div class="row"><label>' + esc(item.name) + ", " + esc(v.name) + "</label>" +
-              '<input type="number" step="0.5" min="0" value="' + (v.price == null ? "" : v.price) +
+            var id = "p-" + si + "-" + ii + "-" + vi;
+            sectionHtml += '<div class="row"><label for="' + id + '">' + esc(item.name) + ", " + esc(v.name) + "</label>" +
+              '<input type="number" id="' + id + '" step="0.5" min="0" value="' + (v.price == null ? "" : v.price) +
               '" data-s="' + si + '" data-i="' + ii + '" data-v="' + vi + '"></div>';
           });
-        } else {
-          html += '<div class="row"><label>' + esc(item.name) + "</label>" +
-            '<input type="number" step="0.5" min="0" value="' + (item.price == null ? "" : item.price) +
+        } else if (item.price != null) {
+          var id = "p-" + si + "-" + ii;
+          sectionHtml += '<div class="row"><label for="' + id + '">' + esc(item.name) + "</label>" +
+            '<input type="number" id="' + id + '" step="0.5" min="0" value="' + item.price +
             '" data-s="' + si + '" data-i="' + ii + '"></div>';
         }
       });
+      if (sectionHtml) {
+        html += "<h2>" + esc(section.title) + "</h2>" + sectionHtml;
+      }
     });
+
+    if (data.menu.addons && data.menu.addons.items && data.menu.addons.items.length) {
+      html += "<h2>" + esc(data.menu.addons.title || "Add-ons") + "</h2>";
+      data.menu.addons.items.forEach(function (addon, ai) {
+        var id = "a-" + ai;
+        html += '<div class="row"><label for="' + id + '">' + esc(addon.name) + "</label>" +
+          '<input type="number" id="' + id + '" step="0.5" min="0" value="' + (addon.price == null ? "" : addon.price) +
+          '" data-a="' + ai + '"></div>';
+      });
+    }
+
     document.getElementById("editor").innerHTML = html;
   }).catch(function () {
-    document.getElementById("editor").innerHTML = '<p class="loading">Could not load menu.json. Open this page from the website, not as a local file.</p>';
+    document.getElementById("editor").innerHTML =
+      '<p class="loading">Could not load menu.json. Open this page from the website or a local HTTP server (e.g. <code>python3 -m http.server</code>), not as a local file:// URL.</p>';
   });
 
   document.getElementById("download").addEventListener("click", function () {
     if (!data) return;
     data.hours.display = document.getElementById("h-display").value;
+    data.hours.opens = document.getElementById("h-opens").value;
+    data.hours.closes = document.getElementById("h-closes").value;
     data.hours.kitchen = document.getElementById("h-kitchen").value;
     data.business.phone = document.getElementById("b-phone").value;
     document.querySelectorAll("input[data-s]").forEach(function (input) {
@@ -268,6 +227,10 @@ h2::after {
       var value = input.value === "" ? null : parseFloat(input.value);
       if (input.dataset.v !== undefined) item.variants[+input.dataset.v].price = value;
       else item.price = value;
+    });
+    document.querySelectorAll("input[data-a]").forEach(function (input) {
+      var value = input.value === "" ? null : parseFloat(input.value);
+      data.menu.addons.items[+input.dataset.a].price = value;
     });
     var blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
     var a = document.createElement("a");
