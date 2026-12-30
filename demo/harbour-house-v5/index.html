@@ -810,7 +810,7 @@ h2::after {
   .hero-photo, .hero-overlay, .hero-card { transform: none; opacity: 1; }
   .button:hover, .hero-card:hover, .fav-card:hover img { transform: none; }
 }
-</style>
+#splash{position:fixed;inset:0;z-index:9999;background:#fff;display:grid;place-items:center;transition:opacity .35s ease}#splash.done{opacity:0;pointer-events:none}#splash img{width:150px;height:150px;animation:splashPulse 1.1s ease-in-out infinite}@keyframes splashPulse{0%,100%{opacity:.45;transform:scale(.97)}50%{opacity:1;transform:scale(1)}}@media(prefers-reduced-motion:reduce){#splash img{animation:none}}</style>
 <script id="ld-business" type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -845,7 +845,7 @@ h2::after {
 }
 </script>
 </head>
-<body>
+<body><div id="splash" aria-hidden="true"><img src="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1583364595507-7R4IJA9H44G8DY0QYFWW/Harbour+House+Logo.png?format=750w" alt=""></div>
 <a class="skip-link" href="#menu">Skip to menu</a>
 <p class="demo-line">Concept demo by Alexis Fiolleau, not the official site.</p>
 
@@ -877,7 +877,7 @@ h2::after {
     <a class="hero-card" id="hero-card" href="#coffee">
       <picture>
         <source id="hero-card-source" media="(min-width: 1021px)" srcset="https://images.squarespace-cdn.com/content/v1/5e6024cc4107252eb7acf133/1688009873036-003ON3LIL0S7B8365V1E/Harbour+House+Cafe+Cake.jpeg?format=500w">
-        <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="Sliced chocolate cake topped with caramel, chocolate and chopped nuts on a blue plate" width="500" height="667" loading="lazy" decoding="async">
+        <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="Sliced chocolate cake topped with caramel, chocolate and chopped nuts on a blue plate" width="500" height="667" loading="eager" decoding="async">
       </picture>
       <span>Cabinet cake daily</span>
     </a>
@@ -1522,5 +1522,5 @@ h2::after {
     });
 })();
 </script>
-</body>
+<script>(()=>{const splash=document.getElementById('splash');const hide=()=>{splash.classList.add('done');setTimeout(()=>splash.remove(),400)};const imgs=[document.querySelector('.logo img'),document.querySelector('.hero img, .hero picture img, img[src*="hero-"]')].filter(Boolean);const waits=imgs.map(img=>img.complete&&img.naturalWidth?Promise.resolve():new Promise(r=>{img.addEventListener('load',r,{once:true});img.addEventListener('error',r,{once:true})}));Promise.race([Promise.all(waits),new Promise(r=>setTimeout(r,3500))]).then(()=>requestAnimationFrame(hide))})();</script></body>
 </html>
