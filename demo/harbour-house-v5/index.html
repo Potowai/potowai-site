@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="hero-960.webp" imagesrcset="hero-640.webp 640w, hero-960.webp 960w, hero-1440.webp 1440w" imagesizes="100vw" fetchpriority="high">
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Satisfy&display=swap" rel="stylesheet">
 <style>
 /* Harbour House Cafe — single clean stylesheet */
 @font-face {
@@ -271,13 +271,22 @@ main { width: 100%; margin: 0; padding: 0; }
   translate: none;
 }
 h1 {
-  font-family: var(--font-sans);
-  font-weight: 500;
-  font-size: clamp(36px, 4.6vw, 58px);
-  line-height: 1.08;
-  letter-spacing: .04em;
+  font-family: Satisfy, "Segoe Script", cursive;
+  font-weight: 400;
+  font-size: clamp(52px, 6.4vw, 84px);
+  line-height: 1.12;
+  letter-spacing: 0;
   margin: 0 0 14px;
   white-space: nowrap;
+  text-shadow: 0 2px 22px rgba(20, 38, 34, .45);
+}
+h1 .h1-small {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: .24em;
+  letter-spacing: .34em;
+  text-transform: uppercase;
+  vertical-align: .9em;
 }
 h1 span { white-space: nowrap; }
 .hero-place {
@@ -759,8 +768,9 @@ h2::after {
   body { font-size: 16px; }
   .demo-line { font-size: 12px; justify-content: center; }
   .hero-overlay { bottom: 72px; left: 22px; right: 22px; }
-  h1 { font-size: 38px; white-space: normal; }
-  h1 span { display: block; }
+  h1 { font-size: clamp(46px, 13.5vw, 58px); white-space: normal; line-height: 1.15; }
+  h1 > span:last-child { display: block; }
+  h1 .h1-small { display: inline; }
   .hero-place { font-size: 12.5px; letter-spacing: .04em; }
   .section { padding: 56px 16px 4px; }
   .favourites { padding-top: 40px; }
@@ -856,7 +866,7 @@ h2::after {
   <section class="hero" id="top">
     <img class="hero-photo" src="hero-960.webp" srcset="hero-640.webp 640w, hero-960.webp 960w, hero-1440.webp 1440w" sizes="100vw" width="1440" height="1440" fetchpriority="high" decoding="async" alt="Morning sun over the deck at Harbour House Cafe, palm trees and the Whitianga estuary">
     <div class="hero-overlay">
-      <h1>The Harbour <span>House Cafe</span></h1>
+      <h1><span class="h1-small">The</span> Harbour <span>House <span class="h1-small">Cafe</span></span></h1>
       <p class="hero-place" id="hero-place">Whitianga &nbsp;·&nbsp; Open daily 7am – 3pm</p>
       <p class="hero-actions">
         <a class="button" href="#menu">View menu</a>
