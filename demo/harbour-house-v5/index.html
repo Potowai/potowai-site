@@ -289,6 +289,8 @@ h1 .h1-small {
   vertical-align: .9em;
 }
 h1 span { white-space: nowrap; }
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero-title-logo{display:block;width:min(430px,82vw);height:auto;filter:drop-shadow(0 2px 18px rgba(20,38,34,.45))}
 .hero-place {
   color: #f5f1e8;
   font-size: 16px;
@@ -866,7 +868,7 @@ h2::after {
   <section class="hero" id="top">
     <img class="hero-photo" src="hero-960.webp" srcset="hero-640.webp 640w, hero-960.webp 960w, hero-1440.webp 1440w" sizes="100vw" width="1440" height="1440" fetchpriority="high" decoding="async" alt="Morning sun over the deck at Harbour House Cafe, palm trees and the Whitianga estuary">
     <div class="hero-overlay">
-      <h1><span class="h1-small">The</span> Harbour <span>House <span class="h1-small">Cafe</span></span></h1>
+      <h1><span class="sr-only">The Harbour House Cafe</span><img class="hero-title-logo" src="hero-title-logo-white.png" alt="" width="536" height="454" fetchpriority="high"></h1>
       <p class="hero-place" id="hero-place">Whitianga &nbsp;·&nbsp; Open daily 7am – 3pm</p>
       <p class="hero-actions">
         <a class="button" href="#menu">View menu</a>
